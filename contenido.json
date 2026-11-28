@@ -869,22 +869,22 @@
     "revisar": true,
     "cifras": [
       {
-        "numero": "9.080",
+        "numero": "9.137",
         "sufijo": "km",
         "texto": "recorridos en 2026"
       },
       {
-        "numero": "176.069",
+        "numero": "177.090",
         "sufijo": "m",
-        "texto": "de desnivel positivo: más de 19 veces el Everest"
+        "texto": "de desnivel positivo: más de 20 veces el Everest"
       },
       {
-        "numero": "240",
+        "numero": "241",
         "sufijo": "",
         "texto": "salidas en bici este año"
       },
       {
-        "numero": "360",
+        "numero": "362",
         "sufijo": "h",
         "texto": "pedaleando en 2026"
       }
@@ -1008,9 +1008,18 @@
         "foto": ""
       }
     ],
-    "cifras_nota": "Datos de Strava del 1 de enero al 27 de noviembre de 2026.",
+    "cifras_nota": "Datos de Strava del 1 de enero al 28 de noviembre de 2026.",
     "ultimas_titulo": "Últimas salidas",
     "ultimas": [
+      {
+        "fecha": "28 nov 2026",
+        "nombre": "Rates 🐀 🐀 - Sa Creueta ✝️",
+        "km": "56,5",
+        "desnivel": "1.021",
+        "tiempo": "2 h 13 min",
+        "velocidad": "25,6",
+        "url": "https://www.strava.com/activities/21153218562"
+      },
       {
         "fecha": "27 nov 2026",
         "nombre": "🎱",
@@ -1028,19 +1037,10 @@
         "tiempo": "1 h 13 min",
         "velocidad": "24,4",
         "url": "https://www.strava.com/activities/21120989252"
-      },
-      {
-        "fecha": "23 nov 2026",
-        "nombre": "Postureo con allegreto!",
-        "km": "21,4",
-        "desnivel": "461",
-        "tiempo": "52 min",
-        "velocidad": "24,6",
-        "url": "https://www.strava.com/activities/21095892039"
       }
     ],
     "retos_titulo": "Marchas de 2026",
-    "datos_strava": "Fuente: Strava, consultado el 27 de noviembre de 2026.",
+    "datos_strava": "Fuente: Strava, consultado el 28 de noviembre de 2026.",
     "video_contacto": {
       "mp4": "media/video/rodillos.mp4",
       "poster": "media/video/rodillos.webp"
@@ -1250,7 +1250,7 @@
           "marcha",
           "marchas"
         ],
-        "texto": "La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 9.080 km y 176.069 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.",
+        "texto": "La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 9.137 km y 177.090 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.",
         "enlace": {
           "texto": "Ver la página Ciclista",
           "url": "/ciclista.html"
