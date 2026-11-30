@@ -1435,6 +1435,95 @@
         "texto": "Casi nadie lo sabe. Con Personal Finance PRO cada gasto cae en su partida, semana a semana, y al final del año ves cuánto se ha ido en cada cosa: del alquiler a la lata de atún."
       },
       "cta_url": "https://app.juanradomenech.com"
+    },
+    "personalmemory": {
+      "publicar": true,
+      "indexar": false,
+      "ruta": "personalmemory.html",
+      "menu": "PMP",
+      "etiqueta": "App · Nueva",
+      "nombre": "Personal Memory PRO",
+      "lema": "Que no se te olvide nada.",
+      "entradilla": "Escribes o dictas «llamar al gestor el jueves por la tarde», o haces una foto a una carta, y la IA lo coloca en su día. Personal Memory PRO reúne todo lo que tienes que hacer en una línea del tiempo muy visual, te avisa a tiempo y te deja compartir cada tarea con quien tenga que hacerla contigo.",
+      "captura_principal": {
+        "src": "media/apps/pmp-linea.webp",
+        "alt": "Línea del tiempo de Personal Memory PRO: tareas atrasadas, las de hoy con la marca de «ahora», los próximos días y las tareas sin fecha con un día propuesto por la IA",
+        "ancho": 1600,
+        "alto": 867
+      },
+      "pregunta": {
+        "titulo": "¿Cuántas cosas tienes apuntadas en un pósit, en WhatsApp y en la cabeza?",
+        "texto": "Y luego nunca están donde las buscas. Con Personal Memory PRO todo va al mismo sitio y colocado en su día: lo de hoy, lo que se ha quedado atrás y lo que viene."
+      },
+      "funciones_titulo": "Todo en su día, sin pensarlo",
+      "funciones": [
+        {
+          "titulo": "Dilo como lo dirías",
+          "texto": "Escribe o dicta en lenguaje normal: la IA entiende qué hay que hacer, el día, la hora, si es un plazo y si es importante. Si una frase trae varias tareas, las separa."
+        },
+        {
+          "titulo": "Fotos y PDF",
+          "texto": "Una carta del ayuntamiento, la cita del médico o una captura: la IA saca las tareas y sus fechas."
+        },
+        {
+          "titulo": "Una línea del tiempo que se entiende",
+          "texto": "Lo atrasado, hoy con la marca de «ahora», los próximos días y lo que viene. Zoom de hoy, semana, mes o trimestre."
+        },
+        {
+          "titulo": "Gestos rápidos",
+          "texto": "Desliza para completar o posponer, y arrastra una tarea a otro día. Si te equivocas, «Deshacer»."
+        },
+        {
+          "titulo": "Compartida con quien toque",
+          "texto": "Comparte una tarea con otra persona o con un grupo, como la familia o el equipo, decide quién se encarga y todos ven los cambios al momento."
+        },
+        {
+          "titulo": "Te avisa y te resume el día",
+          "texto": "Un aviso a la hora de cada tarea y un resumen con lo de hoy y lo atrasado. A lo que no tiene fecha, la IA le propone un día."
+        }
+      ],
+      "capturas": [
+        {
+          "src": "media/apps/pmp-compartir.webp",
+          "alt": "Tarea de Personal Memory PRO compartida con otra persona, con los grupos para compartir y quién se encarga",
+          "ancho": 1200,
+          "alto": 666,
+          "pie": "Compartir: con una persona o con un grupo, y quién se encarga."
+        },
+        {
+          "src": "media/apps/pmp-movil.webp",
+          "alt": "Personal Memory PRO en el móvil: línea del tiempo vertical con las tareas atrasadas y las de hoy",
+          "ancho": 585,
+          "alto": 1050,
+          "pie": "En el móvil: la línea en vertical y la barra para escribir o dictar."
+        }
+      ],
+      "para_quien": {
+        "etiqueta": "Para quién es",
+        "titulo": "Para tu día a día, solo o en compañía",
+        "texto": "Personal Memory PRO es para recordar y repartir lo que hay que hacer: recados, citas, papeleo y encargos. No pretende ser un gestor de proyectos.",
+        "si": [
+          "Recados, citas y papeleo personal",
+          "Lo que compartes con tu pareja o tu familia",
+          "Encargos sencillos de un equipo pequeño"
+        ],
+        "no": [
+          "Proyectos con fases y dependencias",
+          "Control de horas o facturación",
+          "Reservas o agenda de clientes"
+        ]
+      },
+      "precio_titulo": "Precio",
+      "precio_h2": "Gratis durante el lanzamiento",
+      "precio_texto": "Personal Memory PRO es gratis mientras está en lanzamiento. Entras con tu cuenta de Google o con tu correo: la misma cuenta que en Personal Finance PRO.",
+      "legal": [],
+      "cta": "Empieza gratis",
+      "cta_url": "https://app.juanradomenech.com/pmp/",
+      "tiendas": "Más adelante, también en Google Play y en la App Store.",
+      "cta_asunto": "Personal Memory PRO",
+      "cta_cuerpo": "Hola Juanra,\n\nQuiero probar Personal Memory PRO.\n\nNombre: \n",
+      "secundario": "",
+      "aviso": "Las capturas usan datos de ejemplo."
     }
   }
 }

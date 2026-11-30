@@ -8,7 +8,7 @@
   var APP = "https://app.juanradomenech.com";
   if (Date.now() > FIN) return;
   var ruta = location.pathname;
-  if (/personalfinance|condiciones|privacidad|aviso-legal|cookies/.test(ruta)) return;
+  if (/personalfinance|personalmemory|condiciones|privacidad|aviso-legal|cookies/.test(ruta)) return;
   try {
     if (sessionStorage.getItem(CLAVE)) return;
     var hasta = parseInt(localStorage.getItem(CLAVE) || "0", 10);

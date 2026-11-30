@@ -848,6 +848,10 @@ def app_pagina(clave):
                         for i, f in enumerate(a["funciones"], 1))
     capturas = "".join(f'''<figure class="app-captura app-captura--{"alta" if x["alto"] > x["ancho"] else "ancha"} aparece">{img(x)}<figcaption>{e(x["pie"])}</figcaption></figure>'''
                        for x in a["capturas"])
+    # Enlaces legales de la app (por defecto, los de PFP); una lista vacía no pone ninguno
+    enlaces_legal = a.get("legal", [["Condiciones de uso", "/pfp-condiciones.html"], ["Privacidad", "/pfp-privacidad.html"]])
+    legal = (f'<p class="app-condiciones">{" · ".join(f"<a href=\"{e(h)}\">{e(t)}</a>" for t, h in enlaces_legal)}</p>'
+             if enlaces_legal else "")
     agenda = co.get("agenda_url", "")
     destino_cta = a.get("cta_url") or url_mail
     boton_cta = f'<a class="boton boton--lg" href="{e(destino_cta)}">{e(a["cta"])}</a>' if lleno(a.get("cta")) else ""
@@ -888,7 +892,7 @@ def app_pagina(clave):
 {pregunta}<section class="parte parte--suave" aria-labelledby="t-funciones">
   <div class="wrap">
     <span class="etiqueta">Qué hace</span>
-    <h2 class="titulo aparece" id="t-funciones">Menos apuntar, más decidir</h2>
+    <h2 class="titulo aparece" id="t-funciones">{e(a.get("funciones_titulo", "Menos apuntar, más decidir"))}</h2>
     <ul class="app-funciones">{funciones}</ul>
     <div class="app-capturas">{capturas}</div>
   </div>
@@ -898,7 +902,7 @@ def app_pagina(clave):
     <div><span class="etiqueta">{e(a["precio_titulo"])}</span>
       <h2 class="titulo" id="t-precio">{e(a.get("precio_h2", "Sé de los primeros"))}</h2>
       <p>{e(a["precio_texto"])}</p>
-      <p class="app-condiciones"><a href="/pfp-condiciones.html">Condiciones de uso</a> · <a href="/pfp-privacidad.html">Privacidad</a></p></div>
+      {legal}</div>
     {boton_cta}
   </div>
 </section>'''
