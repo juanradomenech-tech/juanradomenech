@@ -174,7 +174,7 @@ GA = (C.get("analitica", {}).get("ga4_id") or "").strip()
 
 def scripts():
     extra = '\n<script src="/js/consentimiento.js" defer></script>' if GA else ""
-    return '<script src="/js/web.js" defer></script>' + extra + '\n<script src="/js/promo-pfp.js" defer></script>'
+    return '<script src="/js/web.js" defer></script>' + extra
 
 
 def asistente_html():
@@ -1002,8 +1002,8 @@ def pfp_condiciones():
   <p>Si contratas PRO dentro de la app descargada de Google Play o del App Store, el cobro, la renovación, las facturas y la cancelación los gestiona esa tienda con su propio sistema de pago y sus condiciones. El precio es el que muestra la tienda en el momento de la compra, y la suscripción se renueva automáticamente salvo que la canceles al menos 24 horas antes del final del periodo. Para cancelar, hazlo desde los ajustes de suscripciones de tu cuenta de Google o de Apple. Los reembolsos de esas compras se piden a la tienda. Puedes recuperar tu compra en otro dispositivo con «Restaurar compras».</p>
   <p>Si usas la app de iPhone, también se aplica el <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">contrato de licencia estándar de Apple</a>, en lo que no contradiga estas condiciones.</p>
 
-  <h2>7. Precio de lanzamiento Black Friday</h2>
-  <p>Quien contrate PRO en la web (app.juanradomenech.com) hasta el 30 de noviembre de 2026 a las 23:59 (hora peninsular) tiene un <strong>20 % de descuento para siempre</strong>: 1,59 € al mes o 15,99 € al año, IVA incluido. El descuento se mantiene en todas las renovaciones y si cambias entre mensual y anual, mientras la suscripción siga activa. Si la cancelas y vuelves a contratar más adelante, se aplicará el precio vigente en ese momento.</p>
+  <h2>7. Precio de lanzamiento Black Friday (promoción terminada)</h2>
+  <p>La promoción terminó el 30 de noviembre de 2026. Quien contrató PRO en la web (app.juanradomenech.com) durante la promoción tiene un <strong>20 % de descuento para siempre</strong>: 1,59 € al mes o 15,99 € al año, IVA incluido. El descuento se mantiene en todas las renovaciones y si cambias entre mensual y anual, mientras la suscripción siga activa. Si la cancelas y vuelves a contratar más adelante, se aplicará el precio vigente en ese momento.</p>
 
   <h2>8. Cancelar y cambiar de plan (web)</h2>
   <ul>
