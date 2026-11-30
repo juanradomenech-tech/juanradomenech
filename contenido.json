@@ -1441,7 +1441,7 @@
       "indexar": false,
       "ruta": "personalmemory.html",
       "menu": "PMP",
-      "etiqueta": "App · Nueva",
+      "etiqueta": "App · Gratis",
       "nombre": "Personal Memory PRO",
       "lema": "Que no se te olvide nada.",
       "entradilla": "Escribes o dictas «llamar al gestor el jueves por la tarde», o haces una foto a una carta, y la IA lo coloca en su día. Personal Memory PRO reúne todo lo que tienes que hacer en una línea del tiempo muy visual, te avisa a tiempo y te deja compartir cada tarea con quien tenga que hacerla contigo.",
@@ -1514,16 +1514,21 @@
         ]
       },
       "precio_titulo": "Precio",
-      "precio_h2": "Gratis durante el lanzamiento",
-      "precio_texto": "Personal Memory PRO es gratis mientras está en lanzamiento. Entras con tu cuenta de Google o con tu correo: la misma cuenta que en Personal Finance PRO.",
-      "legal": [],
+      "precio_h2": "Gratis, siempre",
+      "precio_texto": "Personal Memory PRO es gratis y lo seguirá siendo. Entras con tu cuenta de Google o con tu correo, la misma que en Personal Finance PRO: si además quieres llevar tus gastos y tu presupuesto con IA, ya tienes la cuenta hecha.",
       "cta": "Empieza gratis",
       "cta_url": "https://app.juanradomenech.com/pmp/",
       "tiendas": "Más adelante, también en Google Play y en la App Store.",
       "cta_asunto": "Personal Memory PRO",
       "cta_cuerpo": "Hola Juanra,\n\nQuiero probar Personal Memory PRO.\n\nNombre: \n",
       "secundario": "",
-      "aviso": "Las capturas usan datos de ejemplo."
+      "aviso": "Las capturas usan datos de ejemplo.",
+      "enlaces_precio": [
+        [
+          "Conoce Personal Finance PRO",
+          "/personalfinance.html"
+        ]
+      ]
     }
   }
 }

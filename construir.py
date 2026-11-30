@@ -848,8 +848,8 @@ def app_pagina(clave):
                         for i, f in enumerate(a["funciones"], 1))
     capturas = "".join(f'''<figure class="app-captura app-captura--{"alta" if x["alto"] > x["ancho"] else "ancha"} aparece">{img(x)}<figcaption>{e(x["pie"])}</figcaption></figure>'''
                        for x in a["capturas"])
-    # Enlaces legales de la app (por defecto, los de PFP); una lista vacía no pone ninguno
-    enlaces_legal = a.get("legal", [["Condiciones de uso", "/pfp-condiciones.html"], ["Privacidad", "/pfp-privacidad.html"]])
+    # Enlaces bajo el precio (por defecto, los legales de PFP); una lista vacía no pone ninguno
+    enlaces_legal = a.get("enlaces_precio", a.get("legal", [["Condiciones de uso", "/pfp-condiciones.html"], ["Privacidad", "/pfp-privacidad.html"]]))
     legal = (f'<p class="app-condiciones">{" · ".join(f"<a href=\"{e(h)}\">{e(t)}</a>" for t, h in enlaces_legal)}</p>'
              if enlaces_legal else "")
     agenda = co.get("agenda_url", "")
