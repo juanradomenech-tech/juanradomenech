@@ -1120,6 +1120,121 @@ def pfp_privacidad():
   <p>Si cambio algo importante de esta política, te avisaré por correo o dentro de la app.</p>""")
 
 
+def pmp_condiciones():
+    L = C["legal"]
+    c = e(L["correo_legal"])
+    return pagina("Personal Memory PRO · Condiciones de uso", "/pmp-condiciones.html", f"""
+  <p>Estas condiciones regulan el uso de Personal Memory PRO (en adelante, «la app»): la versión web en <a href="https://app.juanradomenech.com/pmp/">app.juanradomenech.com/pmp</a> y la app para iPhone. Al crear una cuenta o entrar con ella las aceptas. Cómo se tratan tus datos está en la <a href="/pmp-privacidad.html">política de privacidad</a>.</p>
+
+  <h2>1. Quién presta el servicio</h2>
+  <p>{e(L["titular"])}, NIF {e(L["nif"])}, con domicilio en {e(L["domicilio"])}. Correo de contacto y soporte: <a href="mailto:{c}">{c}</a>.</p>
+
+  <h2>2. Qué es la app</h2>
+  <p>Una herramienta para no olvidar las cosas que tienes que hacer: escribes, dictas, fotografías o reenvías por correo lo que tienes pendiente, y una inteligencia artificial lo convierte en tareas colocadas en una línea del tiempo, con su día, su hora y un aviso. Puedes compartir tareas con otras personas.</p>
+  <p>La IA puede equivocarse al interpretar una frase, una foto o un correo (por ejemplo, en una fecha o una hora). Revisa lo que importa y corrígelo tocando la tarea.</p>
+  <p>Los avisos dependen de que los permitas en tu dispositivo y de que este esté encendido. No uses la app como único recordatorio de citas médicas, plazos legales o cualquier cosa cuyo olvido pueda causarte un perjuicio grave.</p>
+
+  <h2>3. Precio</h2>
+  <p>Personal Memory PRO es <strong>gratis</strong>: no tiene planes de pago, ni compras dentro de la app, ni publicidad.</p>
+
+  <h2>4. Tu cuenta</h2>
+  <ul>
+    <li>Necesitas una cuenta: con tu correo y contraseña, o con Google o Apple. Es la misma cuenta de <a href="/personalfinance.html">Personal Finance PRO</a>. Es personal y debes tener al menos 14 años.</li>
+    <li>Guarda bien tu contraseña. Si crees que alguien ha entrado en tu cuenta, cámbiala y escríbeme.</li>
+    <li>Puedes borrar la cuenta cuando quieras en «Mi cuenta → Borrar mi cuenta». Al ser la misma cuenta, se borran también tus datos de Personal Finance PRO.</li>
+  </ul>
+
+  <h2>5. Compartir tareas</h2>
+  <p>Cuando compartes una tarea, las personas que añades ven esa tarea (título, fecha, notas y quién más la comparte) y pueden marcarla como hecha. Solo comparte con quien quieras que la vea. Esas personas reciben un correo avisándoles. Si alguien te comparte una tarea, puedes salir de ella.</p>
+
+  <h2>6. Tareas por correo</h2>
+  <p>Puedes crear una dirección propia en @pmp.juanradomenech.com y reenviarle correos para convertirlos en tareas. Solo se aceptan correos enviados desde tu propia dirección o desde las que autorices.</p>
+
+  <h2>7. Uso correcto</h2>
+  <p>No uses la app para fines ilegales, para molestar a otras personas compartiéndoles tareas o enviándoles avisos que no quieren, para subir contenido que no tengas derecho a subir, ni para intentar acceder a datos de otras personas, saturar el servicio o copiarlo. Si lo haces, podré suspender la cuenta. Hago un uso razonable de la IA: si una cuenta hiciera un uso claramente abusivo o automatizado, podría limitarla avisando antes por correo.</p>
+
+  <h2>8. Propiedad intelectual</h2>
+  <p>La app, su diseño, su código y su marca son de {e(L["titular"])}. Tus datos son tuyos: puedes descargarlos cuando quieras en «Mi cuenta → Descargar mis datos».</p>
+
+  <h2>9. App de iPhone</h2>
+  <p>Si usas la app de iPhone, también se aplica el <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">contrato de licencia estándar de Apple</a>, en lo que no contradiga estas condiciones.</p>
+
+  <h2>10. Disponibilidad y responsabilidad</h2>
+  <p>Pongo los medios razonables para que la app funcione bien y tus datos se guarden de forma segura, pero puede haber interrupciones por mantenimiento o por fallos de los proveedores. Nada de esto limita los derechos que te reconoce la ley como consumidor.</p>
+
+  <h2>11. Cambios en estas condiciones</h2>
+  <p>Si cambio algo importante, te avisaré por correo o dentro de la app con al menos 30 días de antelación. Si no estás de acuerdo, puedes dejar de usarla y borrar tu cuenta.</p>
+
+  <h2>12. Ley aplicable</h2>
+  <p>Se aplica la ley española. Si eres consumidor, son competentes los juzgados de tu domicilio.</p>""")
+
+
+def pmp_privacidad():
+    L = C["legal"]
+    c = e(L["correo_legal"])
+    return pagina("Personal Memory PRO · Política de privacidad", "/pmp-privacidad.html", f"""
+  <p>Esta política explica qué datos trata Personal Memory PRO («la app»: la web <a href="https://app.juanradomenech.com/pmp/">app.juanradomenech.com/pmp</a> y la app para iPhone), para qué y qué derechos tienes. Las condiciones del servicio están en las <a href="/pmp-condiciones.html">condiciones de uso</a>.</p>
+
+  <h2>1. Responsable</h2>
+  <p>{e(L["titular"])}, NIF {e(L["nif"])}, {e(L["domicilio"])}. Correo: <a href="mailto:{c}">{c}</a>.</p>
+
+  <h2>2. Qué datos tratamos</h2>
+  <ul>
+    <li><strong>Cuenta:</strong> tu nombre, tu correo y, si entras con Google o Apple, el identificador de esa cuenta y tu foto de perfil. Es la misma cuenta de Personal Finance PRO.</li>
+    <li><strong>Tus tareas:</strong> título, notas, día, hora, categoría, prioridad, aviso, las personas que mencionas y, si las compartes, el nombre y el correo de las personas con quien las compartes. También tus grupos para compartir.</li>
+    <li><strong>Lo que escribes, dictas o fotografías:</strong> el texto se envía a la IA para convertirlo en tareas. Las fotos y los PDF también se envían a la IA para leerlos, pero <strong>no se guardan</strong>: solo se guardan las tareas que salen de ellos.</li>
+    <li><strong>Tareas por correo</strong> (si creas tu dirección @pmp.juanradomenech.com): de los correos que le reenvías, el remitente, el asunto, el texto y los adjuntos. Se borran del servidor en cuanto la app los recoge y los convierte en tareas. También se guardan las direcciones que autorizas como remitentes.</li>
+    <li><strong>Técnicos:</strong> los datos que usan nuestros proveedores para proteger el servicio frente a abusos (por ejemplo, la verificación de que las peticiones vienen de la app) y el número de avisos por correo enviados cada día.</li>
+  </ul>
+  <p>La app no usa cookies de publicidad ni de analítica, ni rastrea lo que haces en otras apps o webs. Guarda una copia de tus tareas en el dispositivo para funcionar sin conexión.</p>
+
+  <h2>3. Para qué y con qué base</h2>
+  <ul>
+    <li><strong>Prestarte el servicio</strong> (guardar y mostrar tus tareas, convertir tus mensajes, fotos y correos en tareas con IA, avisarte, compartir tareas y avisar por correo a quien se las compartes, darte soporte): ejecución del contrato que aceptas al registrarte.</li>
+    <li><strong>Proteger el servicio</strong> frente a fraudes y abusos: interés legítimo.</li>
+  </ul>
+  <p>No se usan tus datos para publicidad ni se venden. No se toman decisiones automatizadas con efectos jurídicos sobre ti: lo que propone la IA son tareas que tú puedes cambiar o borrar.</p>
+
+  <h2>4. Quién más los trata</h2>
+  <p>Solo los proveedores que necesito para prestar el servicio, con contrato de encargo del tratamiento:</p>
+  <ul>
+    <li><strong>Google</strong> (Google Ireland Limited y Google LLC): Firebase para el acceso, la base de datos y las funciones del servidor; Gemini, la IA que convierte lo que escribes, dictas, fotografías o reenvías en tareas; y reCAPTCHA y App Check, para proteger la app frente a abusos.</li>
+    <li><strong>Resend</strong> (Resend, Inc.), en su región de la Unión Europea: recibir los correos que reenvías a tu dirección @pmp y enviar los avisos por correo a las personas con quien compartes una tarea.</li>
+    <li><strong>GitHub</strong> (GitHub, Inc.): alojamiento de la web de la app, que solo registra los datos técnicos de acceso.</li>
+  </ul>
+  <p>Las personas con quien compartes una tarea ven esa tarea y tu nombre. No se ceden datos a nadie más salvo obligación legal.</p>
+
+  <h2>5. Transferencias fuera del Espacio Económico Europeo</h2>
+  <p>Algunos de estos proveedores pueden tratar datos en Estados Unidos. Se hace con las garantías del RGPD: el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea. Tus tareas se guardan en servidores de Google en Europa.</p>
+
+  <h2>6. Cuánto tiempo</h2>
+  <ul>
+    <li>Mientras tengas la cuenta.</li>
+    <li>En «Mi cuenta → Borrar mis datos de PMP» puedes borrar tus tareas y grupos sin borrar la cuenta.</li>
+    <li>Si borras la cuenta en «Mi cuenta → Borrar mi cuenta», se eliminan al momento tus tareas, grupos, tu dirección @pmp, tus datos de Personal Finance PRO y tu usuario; de las tareas que otras personas te compartieron solo se te quita a ti. También puedes pedírmelo por correo y lo hago en un máximo de 30 días.</li>
+  </ul>
+
+  <h2>7. Permisos en el móvil</h2>
+  <ul>
+    <li><strong>Micrófono y reconocimiento de voz:</strong> solo cuando pulsas el micrófono, para dictar una tarea. La voz la convierte en texto el reconocimiento de voz de Apple (en la web, el de tu navegador); a la app solo llega el texto.</li>
+    <li><strong>Cámara y fotos:</strong> solo cuando pulsas la cámara, para hacer o elegir la foto de una carta, una cita o un documento.</li>
+    <li><strong>Notificaciones:</strong> para avisarte de tus tareas. Los avisos los programa tu propio teléfono.</li>
+  </ul>
+  <p>Puedes quitar estos permisos cuando quieras en los ajustes del teléfono.</p>
+
+  <h2>8. Seguridad</h2>
+  <p>Los datos viajan cifrados y se guardan en la nube de Google con acceso restringido: cada persona solo puede ver sus tareas y las que le comparten. Como administrador, solo consulto los datos cuando hace falta para dar soporte o mantener el servicio. Las claves de los servicios nunca están en tu dispositivo.</p>
+
+  <h2>9. Menores</h2>
+  <p>La app no está dirigida a menores de 14 años y no deben registrarse.</p>
+
+  <h2>10. Tus derechos</h2>
+  <p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a <a href="mailto:{c}">{c}</a>. Desde la app puedes descargar tus datos («Mi cuenta → Descargar mis datos») y borrar tu cuenta. Si crees que no se han respetado tus derechos, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>).</p>
+
+  <h2>11. Cambios</h2>
+  <p>Si cambio algo importante de esta política, te avisaré por correo o dentro de la app.</p>""")
+
+
 def cookies():
     if not GA:
         return pagina("Política de cookies", "/cookies.html", '''
@@ -1268,6 +1383,8 @@ def main():
         "condiciones-pfp.html": condiciones_pfp(),
         "pfp-condiciones.html": pfp_condiciones(),
         "pfp-privacidad.html": pfp_privacidad(),
+        "pmp-condiciones.html": pmp_condiciones(),
+        "pmp-privacidad.html": pmp_privacidad(),
         "404.html": error404(),
     }
     for clave, a in C.get("apps", {}).items():
@@ -1281,7 +1398,7 @@ def main():
     dom = C["sitio"]["dominio"].rstrip("/")
     (SALIDA / "favicon.svg").write_text(FAVICON, encoding="utf-8")
     (SALIDA / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {dom}/sitemap.xml\n", encoding="utf-8")
-    urls = ["/", "/consultor", "/ciclista", "/aviso-legal.html", "/privacidad.html", "/cookies.html", "/pfp-condiciones.html", "/pfp-privacidad.html"]
+    urls = ["/", "/consultor", "/ciclista", "/aviso-legal.html", "/privacidad.html", "/cookies.html", "/pfp-condiciones.html", "/pfp-privacidad.html", "/pmp-condiciones.html", "/pmp-privacidad.html"]
     (SALIDA / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{dom}{u}</loc><lastmod>{HOY.isoformat()}</lastmod></url>\n" for u in urls)
