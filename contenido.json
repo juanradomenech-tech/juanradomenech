@@ -869,22 +869,22 @@
     "revisar": true,
     "cifras": [
       {
-        "numero": "9.279",
+        "numero": "9.310",
         "sufijo": "km",
         "texto": "recorridos en 2026"
       },
       {
-        "numero": "180.074",
+        "numero": "180.752",
         "sufijo": "m",
         "texto": "de desnivel positivo: más de 20 veces el Everest"
       },
       {
-        "numero": "245",
+        "numero": "246",
         "sufijo": "",
         "texto": "salidas en bici este año"
       },
       {
-        "numero": "368",
+        "numero": "369",
         "sufijo": "h",
         "texto": "pedaleando en 2026"
       }
@@ -1008,9 +1008,18 @@
         "foto": ""
       }
     ],
-    "cifras_nota": "Datos de Strava del 1 de enero al 5 de diciembre de 2026.",
+    "cifras_nota": "Datos de Strava del 1 de enero al 7 de diciembre de 2026.",
     "ultimas_titulo": "Últimas salidas",
     "ultimas": [
+      {
+        "fecha": "7 dic 2026",
+        "nombre": "Recovery ❤️‍🩹",
+        "km": "30,5",
+        "desnivel": "678",
+        "tiempo": "1 h 19 min",
+        "velocidad": "23,2",
+        "url": "https://www.strava.com/activities/21259619900"
+      },
       {
         "fecha": "5 dic 2026",
         "nombre": "Surprise 😳!",
@@ -1028,15 +1037,6 @@
         "tiempo": "1 h 15 min",
         "velocidad": "24,2",
         "url": "https://www.strava.com/activities/21224949357"
-      },
-      {
-        "fecha": "30 nov 2026",
-        "nombre": "Un gran día, de los mejores que recuerdo!",
-        "km": "21,4",
-        "desnivel": "459",
-        "tiempo": "53 min",
-        "velocidad": "24,1",
-        "url": "https://www.strava.com/activities/21177939125"
       }
     ],
     "retos_titulo": "Marchas de 2026",
@@ -1250,7 +1250,7 @@
           "marcha",
           "marchas"
         ],
-        "texto": "La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 9.279 km y 180.074 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.",
+        "texto": "La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 9.310 km y 180.752 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.",
         "enlace": {
           "texto": "Ver la página Ciclista",
           "url": "/ciclista.html"
