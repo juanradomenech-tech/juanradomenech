@@ -216,7 +216,6 @@ def cabecera(activa=""):
         actual = ' class="activo" aria-current="page"' if clave == activa else ""
         return f'<a href="{href}"{actual}>{texto}</a>'
     menu = (enlace("/consultor.html", C["consultor"].get("rol", "Consultor"), "consultor") + enlace("/ciclista.html", "Ciclista", "ciclista")
-            + '<a href="#contacto">Contacto</a>'
             + "".join(enlace("/" + ap["ruta"], ap["menu"], k) for k, ap in C.get("apps", {}).items()
                       if ap.get("publicar") and lleno(ap.get("menu"))))
     return f'''<a class="saltar" href="#contenido">Saltar al contenido</a>
