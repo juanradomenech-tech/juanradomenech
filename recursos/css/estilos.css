@@ -658,7 +658,7 @@ a.marca:hover .marca-texto, a.marca:focus-visible .marca-texto { color: var(--wh
 }
 /* Insignia del App Store */
 .app-tienda { margin: 18px 0 0; }
-.tienda { display: inline-block; line-height: 0; border-radius: 9px; }
+.tienda { display: inline-block; line-height: 0; }
 .tienda img { height: 48px; width: auto; }
 .app-condiciones { margin-top: 12px; font-size: 13px; }
 .app-condiciones a { color: var(--orange); text-decoration: underline; }

@@ -857,7 +857,7 @@ def app_pagina(clave):
     boton_cta = f'<a class="boton boton--lg" href="{e(destino_cta)}">{e(a["cta"])}</a>' if lleno(a.get("cta")) else ""
     # Insignia del App Store (archivo que facilitó Juanra): solo si la app tiene enlace al App Store
     tienda = (f'''<a class="tienda" href="{e(a["app_store"])}" target="_blank" rel="noopener">'''
-              '''<img src="media/tiendas/app-store.png" alt="Disponible en App Store" height="48" decoding="async"></a>''') if lleno(a.get("app_store")) else ""
+              '''<img src="media/tiendas/app-store-blanco.svg" alt="Disponible en App Store" width="144" height="48" decoding="async"></a>''') if lleno(a.get("app_store")) else ""
     pg = a.get("pregunta")
     pregunta = (f'''<section class="parte app-pregunta" aria-labelledby="t-pregunta">
   <div class="wrap aparece">
