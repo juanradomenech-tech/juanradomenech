@@ -1123,8 +1123,8 @@ def pfp_privacidad():
 def pmp_condiciones():
     L = C["legal"]
     c = e(L["correo_legal"])
-    return pagina("Personal Memory PRO · Condiciones de uso", "/pmp-condiciones.html", f"""
-  <p>Estas condiciones regulan el uso de Personal Memory PRO (en adelante, «la app»): la versión web en <a href="https://app.juanradomenech.com/pmp/">app.juanradomenech.com/pmp</a> y la app para iPhone. Al crear una cuenta o entrar con ella las aceptas. Cómo se tratan tus datos está en la <a href="/pmp-privacidad.html">política de privacidad</a>.</p>
+    return pagina("Personal Memory · Condiciones de uso", "/pmp-condiciones.html", f"""
+  <p>Estas condiciones regulan el uso de Personal Memory (en adelante, «la app»): la versión web en <a href="https://app.juanradomenech.com/pmp/">app.juanradomenech.com/pmp</a> y la app para iPhone. Al crear una cuenta o entrar con ella las aceptas. Cómo se tratan tus datos está en la <a href="/pmp-privacidad.html">política de privacidad</a>.</p>
 
   <h2>1. Quién presta el servicio</h2>
   <p>{e(L["titular"])}, NIF {e(L["nif"])}, con domicilio en {e(L["domicilio"])}. Correo de contacto y soporte: <a href="mailto:{c}">{c}</a>.</p>
@@ -1135,7 +1135,7 @@ def pmp_condiciones():
   <p>Los avisos dependen de que los permitas en tu dispositivo y de que este esté encendido. No uses la app como único recordatorio de citas médicas, plazos legales o cualquier cosa cuyo olvido pueda causarte un perjuicio grave.</p>
 
   <h2>3. Precio</h2>
-  <p>Personal Memory PRO es <strong>gratis</strong>: no tiene planes de pago, ni compras dentro de la app, ni publicidad.</p>
+  <p>Personal Memory es <strong>gratis</strong>: no tiene planes de pago, ni compras dentro de la app, ni publicidad.</p>
 
   <h2>4. Tu cuenta</h2>
   <ul>
@@ -1172,8 +1172,8 @@ def pmp_condiciones():
 def pmp_privacidad():
     L = C["legal"]
     c = e(L["correo_legal"])
-    return pagina("Personal Memory PRO · Política de privacidad", "/pmp-privacidad.html", f"""
-  <p>Esta política explica qué datos trata Personal Memory PRO («la app»: la web <a href="https://app.juanradomenech.com/pmp/">app.juanradomenech.com/pmp</a> y la app para iPhone), para qué y qué derechos tienes. Las condiciones del servicio están en las <a href="/pmp-condiciones.html">condiciones de uso</a>.</p>
+    return pagina("Personal Memory · Política de privacidad", "/pmp-privacidad.html", f"""
+  <p>Esta política explica qué datos trata Personal Memory («la app»: la web <a href="https://app.juanradomenech.com/pmp/">app.juanradomenech.com/pmp</a> y la app para iPhone), para qué y qué derechos tienes. Las condiciones del servicio están en las <a href="/pmp-condiciones.html">condiciones de uso</a>.</p>
 
   <h2>1. Responsable</h2>
   <p>{e(L["titular"])}, NIF {e(L["nif"])}, {e(L["domicilio"])}. Correo: <a href="mailto:{c}">{c}</a>.</p>
