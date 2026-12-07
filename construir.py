@@ -855,6 +855,9 @@ def app_pagina(clave):
     agenda = co.get("agenda_url", "")
     destino_cta = a.get("cta_url") or url_mail
     boton_cta = f'<a class="boton boton--lg" href="{e(destino_cta)}">{e(a["cta"])}</a>' if lleno(a.get("cta")) else ""
+    # Insignia del App Store (archivo que facilitó Juanra): solo si la app tiene enlace al App Store
+    tienda = (f'''<a class="tienda" href="{e(a["app_store"])}" target="_blank" rel="noopener">'''
+              '''<img src="media/tiendas/app-store.png" alt="Disponible en App Store" height="48" decoding="async"></a>''') if lleno(a.get("app_store")) else ""
     pg = a.get("pregunta")
     pregunta = (f'''<section class="parte app-pregunta" aria-labelledby="t-pregunta">
   <div class="wrap aparece">
@@ -882,8 +885,9 @@ def app_pagina(clave):
     <h1 class="app-nombre" id="t-app">{e(a["nombre"])}</h1>
     <p class="app-lema">{e(a["lema"])}</p>
     <p class="entradilla">{e(a["entradilla"])}</p>
-    <p class="app-acciones">{boton_cta}
-      {f'<a class="boton boton--lg boton--linea" href="{e(agenda)}" target="_blank" rel="noopener">{e(a["secundario"])}</a>' if lleno(agenda) and lleno(a.get("secundario")) else ""}</p>
+    {f"""<p class="app-acciones">{boton_cta}
+      {f'<a class="boton boton--lg boton--linea" href="{e(agenda)}" target="_blank" rel="noopener">{e(a["secundario"])}</a>' if lleno(agenda) and lleno(a.get("secundario")) else ""}</p>""" if boton_cta else ""}
+    {f'<p class="app-tienda">{tienda}</p>' if tienda else ""}
     {f'<p class="app-tiendas">{e(a["tiendas"])}</p>' if lleno(a.get("tiendas")) else ""}
     {marco(a["captura_principal"])}
     <p class="app-aviso">{e(a["aviso"])}</p>
@@ -902,11 +906,12 @@ def app_pagina(clave):
     <div><span class="etiqueta">{e(a["precio_titulo"])}</span>
       <h2 class="titulo" id="t-precio">{e(a.get("precio_h2", "Sé de los primeros"))}</h2>
       <p>{e(a["precio_texto"])}</p>
-      {legal}</div>
+      {legal}{f'<p class="app-tienda">{tienda}</p>' if tienda else ""}</div>
     {boton_cta}
   </div>
 </section>'''
-    return head(f"{a['nombre']} · {a['lema']}", a["entradilla"][:155], "/" + a["ruta"].replace(".html", ""), a.get("indexar", False)) + f'''</head>
+    banner_ios = f'<meta name="apple-itunes-app" content="app-id={e(a["apple_app_id"])}">\n' if lleno(a.get("apple_app_id")) else ""
+    return head(f"{a['nombre']} · {a['lema']}", a.get("descripcion") or a["entradilla"][:155], "/" + a["ruta"].replace(".html", ""), a.get("indexar", False)) + banner_ios + f'''</head>
 <body>
 {cabecera(clave)}
 <main id="contenido" class="app-pagina">

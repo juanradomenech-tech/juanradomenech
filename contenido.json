@@ -1408,7 +1408,7 @@
       "precio_titulo": "Precio",
       "precio_texto": "Empieza gratis, con el panel y 100 créditos de IA. PRO lo activa todo por 1,99 € al mes o 19,99 € al año, IVA incluido. Se contrata desde la propia app.",
       "cta": "Empieza gratis",
-      "tiendas": "En los próximos días, también en Google Play y en la App Store.",
+      "tiendas": "En los próximos días, también en Google Play.",
       "cta_asunto": "Lista de espera Personal Finance PRO",
       "cta_cuerpo": "Hola Juanra,\n\nQuiero apuntarme a la lista de espera de Personal Finance PRO.\n\nNombre: \n",
       "secundario": "",
@@ -1434,7 +1434,9 @@
         "titulo": "¿Sabes cuánto te gastas al año en atún? ¿Y en cerveza?...",
         "texto": "Casi nadie lo sabe. Con Personal Finance PRO cada gasto cae en su partida, semana a semana, y al final del año ves cuánto se ha ido en cada cosa: del alquiler a la lata de atún."
       },
-      "cta_url": "https://app.juanradomenech.com"
+      "cta_url": "https://app.juanradomenech.com",
+      "app_store": "https://apps.apple.com/es/app/id6838653582",
+      "apple_app_id": "6838653582"
     },
     "personalmemory": {
       "publicar": true,
@@ -1518,16 +1520,13 @@
       "precio_texto": "Personal Memory es gratis y lo seguirá siendo. Entras con tu cuenta de Google o con tu correo, la misma que en Personal Finance PRO: si además quieres llevar tus gastos y tu presupuesto con IA, ya tienes la cuenta hecha.",
       "cta": "Empieza gratis",
       "cta_url": "https://app.juanradomenech.com/pmp/",
-      "tiendas": "Más adelante, también en Google Play y en la App Store.",
+      "app_store": "https://apps.apple.com/es/app/id6841341930",
+      "tiendas": "Más adelante, también en Google Play.",
       "cta_asunto": "Personal Memory",
       "cta_cuerpo": "Hola Juanra,\n\nQuiero probar Personal Memory.\n\nNombre: \n",
       "secundario": "",
       "aviso": "Las capturas usan datos de ejemplo.",
       "enlaces_precio": [
-        [
-          "Descárgala en el App Store",
-          "https://apps.apple.com/es/app/id6841341930"
-        ],
         [
           "Conoce Personal Finance PRO",
           "/personalfinance.html"
@@ -1540,7 +1539,112 @@
           "Privacidad",
           "/pmp-privacidad.html"
         ]
-      ]
+      ],
+      "apple_app_id": "6841341930"
+    },
+    "quedapp": {
+      "publicar": true,
+      "indexar": false,
+      "ruta": "quedapp.html",
+      "menu": "QuedApp",
+      "etiqueta": "App · Gratis · iPhone",
+      "nombre": "QuedApp",
+      "lema": "Quedar con tus amig@s, sin mil mensajes.",
+      "entradilla": "Creas una QuedApp, invitas a tu gente y cada uno marca las fechas que le van bien. La que más coincide gana: eso es un Match. Con el chat del grupo, el sitio en Google Maps y su teléfono a mano para reservar.",
+      "descripcion": "Propón fechas, cada uno marca las que le van bien y QuedApp elige la que más coincide. Con chat del grupo, el sitio en Google Maps y un botón para reservar. Gratis para iPhone.",
+      "captura_principal": {
+        "src": "media/apps/qa-tres.webp",
+        "alt": "Tres pantallas de QuedApp: la lista de quedadas, una quedada con la fecha que va ganando y el chat del grupo",
+        "ancho": 1600,
+        "alto": 867
+      },
+      "pregunta": {
+        "titulo": "¿Cuántos mensajes hacen falta para quedar un sábado?",
+        "texto": "«¿Os va el 14?», «yo el 14 no», «¿y el 21?», «yo trabajo»… y al final nadie sabe qué día era. Con QuedApp cada uno marca sus fechas una vez y la app te dice cuál le va bien a más gente."
+      },
+      "funciones_titulo": "De «a ver cuándo» a «el sábado a las 9»",
+      "funciones": [
+        {
+          "titulo": "Propón fechas",
+          "texto": "Pon un título, el sitio y las fechas que se te ocurran, con hora o sin ella. Cualquiera del grupo puede proponer más."
+        },
+        {
+          "titulo": "Match: gana la que más coincide",
+          "texto": "Cada uno marca las que le van bien. QuedApp cuenta las coincidencias y, al cerrar el plazo, fija la fecha ganadora."
+        },
+        {
+          "titulo": "Invita sin complicaciones",
+          "texto": "Elige a tus contactos, escribe un número o comparte un enlace. Quien no tenga la app puede unirse igual."
+        },
+        {
+          "titulo": "El chat del grupo",
+          "texto": "Cada QuedApp tiene su propio chat, así no se mezcla con el resto del grupo de WhatsApp."
+        },
+        {
+          "titulo": "El sitio, listo para reservar",
+          "texto": "Busca el sitio en Google Maps y tendrás su teléfono a mano para reservar, o el botón «Reservar» si lo admite."
+        },
+        {
+          "titulo": "Te avisa de lo importante",
+          "texto": "Un aviso cuando te invitan, cuando hay fechas nuevas, cuando hay Match y cuando te escriben."
+        }
+      ],
+      "capturas": [
+        {
+          "src": "media/apps/qa-invitar.webp",
+          "alt": "QuedApp: añadir participantes desde las personas con las que ya has quedado y una quedada con la fecha ya fijada",
+          "ancho": 1200,
+          "alto": 666,
+          "pie": "Invita a quien ya conoces y la fecha queda fijada para todos."
+        },
+        {
+          "src": "media/apps/qa-movil.webp",
+          "alt": "Chat del grupo de una QuedApp, con los mensajes de los amigos",
+          "ancho": 585,
+          "alto": 1050,
+          "pie": "El chat de cada quedada, sin ruido."
+        }
+      ],
+      "para_quien": {
+        "etiqueta": "Para quién es",
+        "titulo": "Para quedar con tu gente",
+        "texto": "QuedApp es para ponerse de acuerdo en una fecha con amigos, familia o compañeros, y no perderla en un grupo de mensajes. No es una agenda ni una app de reservas.",
+        "si": [
+          "Cenas, cumpleaños y escapadas con amigos",
+          "Comidas familiares y reuniones de antiguos compañeros",
+          "Partidos, salidas en bici y planes de grupo"
+        ],
+        "no": [
+          "Agenda de trabajo o citas con clientes",
+          "Reservas o pagos de un negocio",
+          "Eventos con venta de entradas"
+        ]
+      },
+      "precio_titulo": "Precio",
+      "precio_h2": "Gratis",
+      "precio_texto": "QuedApp es gratis, sin anuncios. Entras con tu número de móvil y un código por SMS: no hace falta correo ni contraseña.",
+      "cta": "",
+      "app_store": "https://apps.apple.com/es/app/id6841859607",
+      "apple_app_id": "6841859607",
+      "tiendas": "Más adelante, también en Android.",
+      "aviso": "Las capturas usan datos de ejemplo.",
+      "enlaces_precio": [
+        [
+          "Ayuda",
+          "https://quedapp.juanradomenech.com/ayuda.html"
+        ],
+        [
+          "Condiciones de uso",
+          "https://quedapp.juanradomenech.com/condiciones.html"
+        ],
+        [
+          "Privacidad",
+          "https://quedapp.juanradomenech.com/privacidad.html"
+        ]
+      ],
+      "cta_asunto": "QuedApp",
+      "cta_cuerpo": "",
+      "secundario": ""
     }
   }
 }
