@@ -869,22 +869,22 @@
     "revisar": true,
     "cifras": [
       {
-        "numero": "9.197",
+        "numero": "9.279",
         "sufijo": "km",
         "texto": "recorridos en 2026"
       },
       {
-        "numero": "178.390",
+        "numero": "180.074",
         "sufijo": "m",
         "texto": "de desnivel positivo: más de 20 veces el Everest"
       },
       {
-        "numero": "243",
+        "numero": "245",
         "sufijo": "",
         "texto": "salidas en bici este año"
       },
       {
-        "numero": "365",
+        "numero": "368",
         "sufijo": "h",
         "texto": "pedaleando en 2026"
       }
@@ -1008,9 +1008,27 @@
         "foto": ""
       }
     ],
-    "cifras_nota": "Datos de Strava del 1 de enero al 30 de noviembre de 2026.",
+    "cifras_nota": "Datos de Strava del 1 de enero al 5 de diciembre de 2026.",
     "ultimas_titulo": "Últimas salidas",
     "ultimas": [
+      {
+        "fecha": "5 dic 2026",
+        "nombre": "Surprise 😳!",
+        "km": "52,0",
+        "desnivel": "1.022",
+        "tiempo": "2 h 6 min",
+        "velocidad": "24,8",
+        "url": "https://www.strava.com/activities/21236687389"
+      },
+      {
+        "fecha": "4 dic 2026",
+        "nombre": "The Rain 🌧️ - The Cult",
+        "km": "30,2",
+        "desnivel": "662",
+        "tiempo": "1 h 15 min",
+        "velocidad": "24,2",
+        "url": "https://www.strava.com/activities/21224949357"
+      },
       {
         "fecha": "30 nov 2026",
         "nombre": "Un gran día, de los mejores que recuerdo!",
@@ -1019,28 +1037,10 @@
         "tiempo": "53 min",
         "velocidad": "24,1",
         "url": "https://www.strava.com/activities/21177939125"
-      },
-      {
-        "fecha": "29 nov 2026",
-        "nombre": "Sunny ☀️ Slow Ride",
-        "km": "39,0",
-        "desnivel": "841",
-        "tiempo": "1 h 41 min",
-        "velocidad": "23,2",
-        "url": "https://www.strava.com/activities/21164905920"
-      },
-      {
-        "fecha": "28 nov 2026",
-        "nombre": "Rates 🐀 🐀 - Sa Creueta ✝️",
-        "km": "56,5",
-        "desnivel": "1.021",
-        "tiempo": "2 h 13 min",
-        "velocidad": "25,6",
-        "url": "https://www.strava.com/activities/21153218562"
       }
     ],
     "retos_titulo": "Marchas de 2026",
-    "datos_strava": "Fuente: Strava, consultado el 30 de noviembre de 2026.",
+    "datos_strava": "Fuente: Strava, consultado el 7 de diciembre de 2026.",
     "video_contacto": {
       "mp4": "media/video/rodillos.mp4",
       "poster": "media/video/rodillos.webp"
@@ -1250,7 +1250,7 @@
           "marcha",
           "marchas"
         ],
-        "texto": "La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 9.197 km y 178.390 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.",
+        "texto": "La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 9.279 km y 180.074 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.",
         "enlace": {
           "texto": "Ver la página Ciclista",
           "url": "/ciclista.html"
