@@ -268,10 +268,10 @@ def head(titulo, descripcion, ruta="/", indexar=True):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg?v=7" type="image/svg+xml">
-<link rel="icon" href="/img/favicon-32.png?v=7" type="image/png" sizes="32x32">
-<link rel="icon" href="/img/favicon-192.png?v=7" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=7">
+<link rel="icon" href="/favicon.svg?v=8" type="image/svg+xml">
+<link rel="icon" href="/img/favicon-32.png?v=8" type="image/png" sizes="32x32">
+<link rel="icon" href="/img/favicon-192.png?v=8" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=8">
 <link rel="preload" href="/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/estilos.css">
@@ -1274,7 +1274,7 @@ def error404():
 
 
 # ---------------------------------------------------------------- otros archivos
-FAVICON = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><radialGradient id="b" cx="34%" cy="28%" r="78%"><stop offset="0" stop-color="#5a5a5a"/><stop offset=".45" stop-color="#161616"/><stop offset="1" stop-color="#000"/></radialGradient></defs><circle cx="32" cy="32" r="31" fill="url(#b)"/><circle cx="29.5" cy="27.5" r="14" fill="#f4f4f4"/><text x="29.5" y="35.2" text-anchor="middle" font-family="Arial Narrow, Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#000">8</text><ellipse cx="18" cy="15" rx="6.5" ry="3.4" fill="#fff" opacity=".35" transform="rotate(-30 18 15)"/></svg>'''
+FAVICON = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><radialGradient id="b" cx="34%" cy="28%" r="80%"><stop offset="0" stop-color="#a8a8a8"/><stop offset=".42" stop-color="#4a4a4a"/><stop offset="1" stop-color="#1e1e1e"/></radialGradient></defs><circle cx="32" cy="32" r="31.5" fill="url(#b)"/><circle cx="30" cy="28.5" r="16.5" fill="#fff"/><text x="30" y="37.3" text-anchor="middle" font-family="Arial Narrow, Helvetica, Arial, sans-serif" font-weight="700" font-size="25" fill="#000">8</text><ellipse cx="17.5" cy="14" rx="6.5" ry="3.2" fill="#fff" opacity=".45" transform="rotate(-30 17.5 14)"/></svg>'''
 
 REDIRECTS = """# www -> dominio principal
 https://www.juanradomenech.com/*  https://juanradomenech.com/:splat  301!
