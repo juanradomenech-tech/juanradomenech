@@ -41,7 +41,7 @@
         '</div>' +
         '<a class="promo-pfp-boton" href="' + APP + '">Empieza gratis</a>' +
         '<p class="promo-pfp-nota">Plan gratis con 100 créditos de IA. PRO con 14 días gratis; cancela cuando quieras.</p>' +
-        '<a class="promo-pfp-mas" href="/personalfinance.html">Ver cómo funciona</a>' +
+        '<a class="promo-pfp-mas" href="/personalfinance">Ver cómo funciona</a>' +
       '</div>';
     document.body.appendChild(v);
     document.documentElement.classList.add("promo-pfp-abierta");

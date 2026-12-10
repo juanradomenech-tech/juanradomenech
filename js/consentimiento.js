@@ -51,7 +51,7 @@
     barra.setAttribute("aria-label", "Aviso de cookies");
     barra.innerHTML =
       '<p>Uso cookies de Google Analytics para saber cuántas personas visitan la web y qué páginas leen. Solo se activan si las aceptas. ' +
-      '<a href="/cookies.html">Más información</a>.</p>' +
+      '<a href="/cookies">Más información</a>.</p>' +
       '<div class="aviso-cookies-botones">' +
       '<button type="button" class="boton boton--linea" data-rechazar>Rechazar</button>' +
       '<button type="button" class="boton" data-aceptar>Aceptar</button></div>';
