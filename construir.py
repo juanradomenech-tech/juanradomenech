@@ -246,7 +246,7 @@ def pie(activa=""):
 
 def head(titulo, descripcion, ruta="/", indexar=True):
     s = C["sitio"]
-    url = s["dominio"].rstrip("/") + ruta
+    url = s["dominio"].rstrip("/") + (ruta[:-5] if ruta.endswith(".html") else ruta)  # URL limpia, sin .html
     robots = "" if indexar else '<meta name="robots" content="noindex">'
     return f'''<!DOCTYPE html>
 <html lang="es"{f' data-ga="{e(GA)}"' if GA else ""}>
@@ -256,7 +256,7 @@ def head(titulo, descripcion, ruta="/", indexar=True):
 <title>{e(titulo)}</title>
 <meta name="description" content="{e(descripcion)}">
 {robots}
-<link rel="canonical" href="{e(url)}">
+{"" if ruta == "/404.html" else f'<link rel="canonical" href="{e(url)}">'}
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
@@ -817,7 +817,7 @@ def ciclista():
 
 
 # ---------------------------------------------------------------- legales
-def pagina(titulo, ruta, cuerpo, indexar=True):
+def pagina(titulo, ruta, cuerpo, indexar=False):  # legales: noindex, fuera del sitemap
     return head(f"{titulo} · Juanra Doménech", f"{titulo} de juanradomenech.com", ruta, indexar) + f'''</head>
 <body>
 {cabecera()}
@@ -1380,6 +1380,20 @@ def version_local():
         (LOCAL / f.name).write_text(h, encoding="utf-8")
 
 
+def urls_limpias():
+    """Enlaces internos sin .html (/consultor, /ciclista, /), las mismas URL que el canonical y el sitemap.
+    GitHub Pages sirve /consultor desde consultor.html."""
+    patron = re.compile(r'(href="|"url": ")/?([a-z0-9-]+)\.html(#[^"]*)?"')
+    def cambio(m):
+        ruta = "/" if m.group(2) == "index" else "/" + m.group(2)
+        return f'{m.group(1)}{ruta}{m.group(3) or ""}"'
+    for f in list(SALIDA.glob("*.html")) + list((SALIDA / "js").glob("*.js")):
+        t = f.read_text(encoding="utf-8")
+        n = patron.sub(cambio, t)
+        if n != t:
+            f.write_text(n, encoding="utf-8")
+
+
 def main():
     if SALIDA.exists():
         shutil.rmtree(SALIDA)
@@ -1411,7 +1425,7 @@ def main():
     dom = C["sitio"]["dominio"].rstrip("/")
     (SALIDA / "favicon.svg").write_text(FAVICON, encoding="utf-8")
     (SALIDA / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {dom}/sitemap.xml\n", encoding="utf-8")
-    urls = ["/", "/consultor", "/ciclista", "/aviso-legal.html", "/privacidad.html", "/cookies.html", "/pfp-condiciones.html", "/pfp-privacidad.html", "/pmp-condiciones.html", "/pmp-privacidad.html"]
+    urls = ["/", "/consultor", "/ciclista"] + ["/" + a["ruta"].replace(".html", "") for a in C.get("apps", {}).values() if a.get("publicar") and a.get("indexar")]
     (SALIDA / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{dom}{u}</loc><lastmod>{HOY.isoformat()}</lastmod></url>\n" for u in urls)
@@ -1428,6 +1442,7 @@ def main():
         for r, v in ver.items():
             h = h.replace(f'"{r}"', f'"{r}?v={v}"').replace(f'"/{r}"', f'"/{r}?v={v}"')
         f.write_text(h, encoding="utf-8")
+    urls_limpias()
     avisos = comprobar()
     print(f"Web generada en {SALIDA}")
     for a in avisos:
