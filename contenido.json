@@ -1542,6 +1542,105 @@
       ],
       "apple_app_id": "6841341930"
     },
+    "personalhealth": {
+      "publicar": true,
+      "indexar": false,
+      "ruta": "personalhealth.html",
+      "menu": "PH",
+      "etiqueta": "App · En piloto",
+      "nombre": "Personal Health",
+      "lema": "Llega a la consulta con tus datos.",
+      "entradilla": "Tu Whoop, tu Garmin o tu Apple Watch saben cómo duermes, cómo se recupera tu corazón y cuánto entrenas. Con Personal Health se lo cuentas a tu médico antes de la cita: eliges qué datos compartes y tu médico recibe un informe que se lee en cinco minutos.",
+      "descripcion": "Comparte con tu médico los datos de tu wearable antes de la cita. Tu médico recibe un informe que se lee en 5 minutos. En piloto con Whoop.",
+      "captura_principal": {
+        "src": "media/apps/ph-informe.webp",
+        "alt": "Informe pre-consulta de Personal Health para el médico: motivo de la paciente, los cambios de sueño, HRV y frecuencia en reposo frente a su media, y una gráfica del sueño con el viaje marcado",
+        "ancho": 1600,
+        "alto": 1300
+      },
+      "pregunta": {
+        "titulo": "¿Cuántos meses de datos llevas en la muñeca que tu médico nunca ha visto?",
+        "texto": "En la consulta hay pocos minutos y enseñar gráficas en el móvil no ayuda. Personal Health convierte esos meses en lo que de verdad ha cambiado, con tu contexto, y se lo envía a tu médico antes de que entres."
+      },
+      "funciones_titulo": "Menos datos, mejor contados",
+      "funciones": [
+        {
+          "titulo": "Tus dispositivos, juntos",
+          "texto": "Empieza con Whoop; Garmin, Oura y Apple Health llegarán después. Conectas una vez y listo."
+        },
+        {
+          "titulo": "Tú decides qué se comparte",
+          "texto": "Eliges los datos y el médico, y ves hasta cuándo puede verlos. Revocas el acceso cuando quieras."
+        },
+        {
+          "titulo": "Con tu contexto",
+          "texto": "Antes de enviar, cuentas en un minuto el motivo de la consulta y lo que ha pasado: un viaje, más trabajo, un cambio de medicación."
+        },
+        {
+          "titulo": "Ves lo que verá tu médico",
+          "texto": "Una vista previa del informe tal cual le llegará. Puedes quitar cualquier dato antes de enviarlo."
+        },
+        {
+          "titulo": "Un informe de cinco minutos",
+          "texto": "El médico ve los cambios más grandes frente a tu propia media, una gráfica con tus eventos y la calidad del dato. Puede anotarlo y exportarlo en PDF."
+        },
+        {
+          "titulo": "Tus datos, en Europa",
+          "texto": "Cifrados, guardados en Madrid y nunca vendidos. El informe describe cambios: no diagnostica."
+        }
+      ],
+      "capturas": [
+        {
+          "src": "media/apps/ph-consentimiento.webp",
+          "alt": "Pantalla de Personal Health para compartir datos con la doctora: qué datos, periodo, quién lo ve y hasta cuándo",
+          "ancho": 585,
+          "alto": 1266,
+          "pie": "Eliges qué compartes, con quién y hasta cuándo."
+        },
+        {
+          "src": "media/apps/ph-vista-previa.webp",
+          "alt": "Vista previa del informe en Personal Health: motivo y contexto, y los cambios de sueño, HRV y frecuencia en reposo con casillas para incluirlos",
+          "ancho": 585,
+          "alto": 1266,
+          "pie": "Antes de enviar, ves lo que recibirá tu médico."
+        }
+      ],
+      "para_quien": {
+        "etiqueta": "Para quién es",
+        "titulo": "Para preparar la consulta, no para sustituirla",
+        "texto": "Personal Health es para pacientes que ya miden su salud con un wearable y para médicos que quieren llegar a la cita con contexto: medicina del deporte, cardiología preventiva, unidades de sueño y chequeos.",
+        "si": [
+          "Preparar una cita con tus datos y tu contexto",
+          "Seguimiento entre consultas con tu médico",
+          "Clínicas que quieren recibir datos ordenados"
+        ],
+        "no": [
+          "Diagnósticos ni alertas médicas",
+          "Urgencias",
+          "Sustituir a tu médico"
+        ]
+      },
+      "precio_titulo": "Piloto",
+      "precio_h2": "¿Eres médico?",
+      "precio_texto": "Estoy buscando médicos y clínicas para probar Personal Health con sus pacientes. Es gratis durante el piloto. Si te interesa, escríbeme y te cuento cómo funciona.",
+      "cta": "Escríbeme",
+      "cta_solo_precio": true,
+      "cta_url": "",
+      "cta_asunto": "Piloto Personal Health",
+      "cta_cuerpo": "Hola Juanra,\n\nMe interesa el piloto de Personal Health.\n\nNombre: \nEspecialidad y centro: \n",
+      "secundario": "",
+      "aviso": "Capturas con datos de ejemplo.",
+      "enlaces_precio": [
+        [
+          "Condiciones de uso",
+          "/ph-condiciones.html"
+        ],
+        [
+          "Privacidad",
+          "/ph-privacidad.html"
+        ]
+      ]
+    },
     "quedapp": {
       "publicar": true,
       "indexar": false,

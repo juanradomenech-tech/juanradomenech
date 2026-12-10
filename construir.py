@@ -878,14 +878,16 @@ def app_pagina(clave):
   </div>
 </section>
 ''' if pq else "")
+    # «cta_solo_precio»: el botón sale solo en el bloque de precio (p. ej. «Escríbeme» para médicos en PH)
+    cta_hero = "" if a.get("cta_solo_precio") else boton_cta
     contenido = f'''<section class="parte app-hero" aria-labelledby="t-app">
   <div class="wrap">
     <span class="etiqueta">{e(a["etiqueta"])}</span>
     <h1 class="app-nombre" id="t-app">{e(a["nombre"])}</h1>
     <p class="app-lema">{e(a["lema"])}</p>
     <p class="entradilla">{e(a["entradilla"])}</p>
-    {f"""<p class="app-acciones">{boton_cta}
-      {f'<a class="boton boton--lg boton--linea" href="{e(agenda)}" target="_blank" rel="noopener">{e(a["secundario"])}</a>' if lleno(agenda) and lleno(a.get("secundario")) else ""}</p>""" if boton_cta else ""}
+    {f"""<p class="app-acciones">{cta_hero}
+      {f'<a class="boton boton--lg boton--linea" href="{e(agenda)}" target="_blank" rel="noopener">{e(a["secundario"])}</a>' if lleno(agenda) and lleno(a.get("secundario")) else ""}</p>""" if cta_hero else ""}
     {f'<p class="app-tienda">{tienda}</p>' if tienda else ""}
     {f'<p class="app-tiendas">{e(a["tiendas"])}</p>' if lleno(a.get("tiendas")) else ""}
     {marco(a["captura_principal"])}
@@ -1282,6 +1284,132 @@ def error404():
 '''
 
 
+
+def ph_condiciones():
+    return pagina("Personal Health · Condiciones de uso", "/ph-condiciones.html", """
+
+  <p>Estas condiciones regulan el uso de Personal Health (en adelante, «la app»): la versión web en <a href="https://app.juanradomenech.com/ph/">app.juanradomenech.com/ph</a> y la app para iPhone. Al crear una cuenta o entrar con ella las aceptas. Cómo se tratan tus datos está en la <a href="/ph-privacidad.html">política de privacidad</a>.</p>
+
+  <h2>1. Quién presta el servicio</h2>
+  <p>Juan Ramón Doménech Casanova, NIF 21663949L, con domicilio en Omet, 3 · 03810 Benilloba (Alicante). Correo de contacto y soporte: <a href="mailto:juanra.domenech@gmail.com">juanra.domenech@gmail.com</a>.</p>
+
+  <h2>2. Qué es la app</h2>
+  <p>Una herramienta para que el paciente comparta con su médico, antes de la consulta, un resumen de los datos de su wearable. El médico invita al paciente a una cita; el paciente conecta su cuenta de Whoop, revisa el informe, elige qué compartir, añade el motivo y el contexto, y lo envía. El médico recibe un informe que se lee en pocos minutos.</p>
+
+  <h2>3. Lo que la app no es</h2>
+  <ul>
+    <li><strong>No es un producto sanitario ni hace diagnósticos.</strong> El informe solo describe cómo han cambiado tus datos frente a tu propia media. No interpreta, no da alertas y no prioriza pacientes.</li>
+    <li><strong>No sustituye la consulta médica</strong> ni sirve para urgencias. Si te encuentras mal, llama al 112 o acude a tu centro de salud.</li>
+    <li>Los datos vienen de tu wearable, que puede medir con error o tener días sin datos. El informe indica cuántos días tienen datos.</li>
+    <li>El médico decide si usa o no el informe y cómo, según su criterio profesional.</li>
+  </ul>
+
+  <h2>4. Precio y fase de piloto</h2>
+  <p>Personal Health es <strong>gratis</strong> durante el piloto: no tiene planes de pago, ni compras dentro de la app, ni publicidad. El piloto es por invitación y con plazas limitadas. Si en el futuro la app tuviera un precio, te lo diría antes y podrías decidir si sigues.</p>
+
+  <h2>5. Tu cuenta</h2>
+  <ul>
+    <li>Necesitas una cuenta: con tu correo y contraseña, o con Google o Apple. Es personal y debes tener al menos 18 años.</li>
+    <li>Al crearla eliges si eres paciente o médico, y no se puede cambiar después.</li>
+    <li>Si eres médico, declaras que eres un profesional sanitario colegiado y que usarás los informes solo para atender a los pacientes que te los envían, con el secreto profesional que te obliga.</li>
+    <li>Guarda bien tu contraseña. Si crees que alguien ha entrado en tu cuenta, cámbiala y escríbeme.</li>
+    <li>Puedes borrar la cuenta cuando quieras en «Mi cuenta → Borrar mi cuenta».</li>
+  </ul>
+
+  <h2>6. Conexión con Whoop</h2>
+  <p>Para preparar el informe, autorizas a la app a leer tus datos de Whoop (solo lectura). Necesitas tener tu propia cuenta de Whoop, que se rige por sus condiciones. Puedes desconectar Whoop desde la app cuando quieras.</p>
+
+  <h2>7. Compartir un informe</h2>
+  <p>Un informe solo llega al médico que te invitó y solo cuando tú pulsas «Enviar». Antes ves exactamente lo que verá. El médico puede verlo hasta 30 días después de la cita. Puedes retirarle el acceso cuando quieras, aunque lo que ya haya anotado o guardado en su consulta queda bajo su responsabilidad.</p>
+
+  <h2>8. Uso correcto</h2>
+  <p>No uses la app para fines ilegales, para hacerte pasar por un médico o por otra persona, para invitar a quien no es tu paciente, para intentar acceder a datos de otras personas, ni para saturar o copiar el servicio. Si lo haces, podré suspender la cuenta.</p>
+
+  <h2>9. Propiedad intelectual</h2>
+  <p>La app, su diseño, su código y su marca son de Juan Ramón Doménech Casanova. Tus datos son tuyos.</p>
+
+  <h2>10. App de iPhone</h2>
+  <p>Si usas la app de iPhone, también se aplica el <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">contrato de licencia estándar de Apple</a>, en lo que no contradiga estas condiciones.</p>
+
+  <h2>11. Disponibilidad y responsabilidad</h2>
+  <p>Pongo los medios razonables para que la app funcione bien y tus datos se guarden de forma segura, pero puede haber interrupciones por mantenimiento o por fallos de los proveedores (incluido Whoop). Nada de esto limita los derechos que te reconoce la ley como consumidor.</p>
+
+  <h2>12. Cambios en estas condiciones</h2>
+  <p>Si cambio algo importante, te avisaré por correo o dentro de la app con al menos 30 días de antelación. Si no estás de acuerdo, puedes dejar de usarla y borrar tu cuenta.</p>
+
+  <h2>13. Ley aplicable</h2>
+  <p>Se aplica la ley española. Si eres consumidor, son competentes los juzgados de tu domicilio.</p>
+""")
+
+
+def ph_privacidad():
+    return pagina("Personal Health · Política de privacidad", "/ph-privacidad.html", """
+
+  <p>Esta política explica qué datos trata Personal Health («la app»: la web <a href="https://app.juanradomenech.com/ph/">app.juanradomenech.com/ph</a> y la app para iPhone), para qué y qué derechos tienes. La app trata <strong>datos de salud</strong>, que la ley protege de forma especial, y por eso solo los trata con tu consentimiento expreso. Las condiciones del servicio están en las <a href="/ph-condiciones.html">condiciones de uso</a>.</p>
+  <p>Personal Health está en fase de piloto, con un número reducido de pacientes y médicos invitados.</p>
+
+  <h2>1. Responsable</h2>
+  <p>Juan Ramón Doménech Casanova, NIF 21663949L, Omet, 3 · 03810 Benilloba (Alicante). Correo: <a href="mailto:juanra.domenech@gmail.com">juanra.domenech@gmail.com</a>.</p>
+  <p>Cuando un médico abre tu informe, toma notas o lo guarda en PDF para su consulta, ese médico (o su centro) es responsable de lo que hace con esa información según sus propias obligaciones profesionales y de protección de datos.</p>
+
+  <h2>2. Qué datos tratamos</h2>
+  <p><strong>Si eres paciente:</strong></p>
+  <ul>
+    <li><strong>Cuenta:</strong> tu nombre, tu correo y, si entras con Google o Apple, el identificador de esa cuenta. Es una cuenta propia de Personal Health, separada de las demás apps de juanradomenech.com.</li>
+    <li><strong>Conexión con Whoop:</strong> la autorización que das a la app para leer tus datos de Whoop (se guarda solo en el servidor, nunca en tu dispositivo) y tu nombre en Whoop.</li>
+    <li><strong>Datos de salud que lee la app de Whoop:</strong> de los últimos 146 días, tu sueño (duración y fases), variabilidad de la frecuencia cardiaca, frecuencia cardiaca en reposo, recuperación y carga diaria. La app los lee, calcula medias y <strong>no guarda los datos diarios</strong>: solo guarda el informe resultante (medias semanales de las 8 últimas semanas y tu media de los 90 días anteriores).</li>
+    <li><strong>Lo que añades al informe:</strong> qué métricas decides compartir, el motivo de la consulta y el contexto que escribas (por ejemplo, un viaje o una lesión, con sus fechas).</li>
+    <li><strong>Invitaciones:</strong> el código de la invitación de tu médico y la fecha de la cita.</li>
+  </ul>
+  <p><strong>Si eres médico:</strong> tu nombre, correo, especialidad y centro; las invitaciones que creas (nombre del paciente, correo si lo pones y fecha de la cita) y las notas que escribes sobre cada informe.</p>
+  <p><strong>Técnicos:</strong> los datos que usan nuestros proveedores para proteger el servicio frente a abusos y los registros técnicos de acceso.</p>
+  <p>La app no usa cookies de publicidad ni de analítica, ni rastrea lo que haces en otras apps o webs. No usa inteligencia artificial para analizar tus datos.</p>
+
+  <h2>3. Para qué y con qué base</h2>
+  <ul>
+    <li><strong>Preparar tu informe y enviárselo al médico que elijas:</strong> tu <strong>consentimiento expreso</strong> (artículos 6.1.a y 9.2.a del RGPD). Lo das al conectar Whoop y, para cada informe, al pulsar «Enviar». Puedes retirarlo cuando quieras: desconectando Whoop, retirando el acceso a un informe o borrando tu cuenta.</li>
+    <li><strong>Gestionar tu cuenta y darte soporte:</strong> ejecución del contrato que aceptas al registrarte.</li>
+    <li><strong>Proteger el servicio</strong> frente a fraudes y abusos: interés legítimo.</li>
+  </ul>
+  <p>El informe describe cómo han cambiado tus datos frente a tu propia media. <strong>No hace diagnósticos, no da alertas y no clasifica pacientes.</strong> No se toman decisiones automatizadas sobre ti. Tus datos no se usan para publicidad, no se venden y no se usan para entrenar modelos de IA.</p>
+
+  <h2>4. Quién ve tus datos</h2>
+  <ul>
+    <li><strong>Tu médico:</strong> solo el informe que tú le envías, tal como lo ves en la vista previa, y solo hasta 30 días después de la cita o hasta que retires el acceso, lo que ocurra antes. No ve tus datos de Whoop directamente ni otros informes.</li>
+    <li><strong>Proveedores</strong>, con contrato de encargo del tratamiento:
+      <ul>
+        <li><strong>Google</strong> (Google Ireland Limited): Firebase para el acceso, la base de datos y las funciones del servidor. La base de datos y el servidor están en <strong>Madrid (región europe-southwest1)</strong>.</li>
+        <li><strong>GitHub</strong> (GitHub, Inc.): alojamiento de la web de la app, que solo registra los datos técnicos de acceso.</li>
+      </ul>
+    </li>
+    <li><strong>Whoop</strong> (WHOOP, Inc.) es la fuente de los datos: la app solo lee lo que autorizas. Lo que Whoop hace con tus datos se rige por tu relación con Whoop y su política de privacidad.</li>
+  </ul>
+  <p>No se ceden datos a nadie más salvo obligación legal.</p>
+
+  <h2>5. Transferencias fuera del Espacio Económico Europeo</h2>
+  <p>Tus informes, invitaciones y la autorización de Whoop se guardan en Madrid. Algunos datos de la cuenta (correo e identificador de acceso) y los registros técnicos pueden tratarse en Estados Unidos por Google y GitHub, con las garantías del RGPD: el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea.</p>
+
+  <h2>6. Cuánto tiempo</h2>
+  <ul>
+    <li><strong>Datos diarios de Whoop:</strong> no se guardan; se leen para calcular el informe y se descartan.</li>
+    <li><strong>Informes:</strong> mientras tengas la cuenta. El médico deja de verlos 30 días después de la cita o cuando retires el acceso.</li>
+    <li><strong>Autorización de Whoop:</strong> hasta que desconectes Whoop desde la app (se revoca también en Whoop) o borres tu cuenta.</li>
+    <li>Si borras la cuenta en «Mi cuenta → Borrar mi cuenta», se eliminan al momento tus informes, tu perfil, la autorización de Whoop y tu usuario. Si eres médico, se borran también tus invitaciones y los informes que te enviaron, con tus notas. También puedes pedírmelo por correo y lo hago en un máximo de 30 días.</li>
+  </ul>
+
+  <h2>7. Seguridad</h2>
+  <p>Los datos viajan cifrados y se guardan cifrados en la nube de Google, con reglas de acceso que impiden que nadie vea un informe que no le pertenece o que no le han enviado. La autorización de Whoop solo la puede usar el servidor. Como administrador, solo consulto los datos cuando hace falta para dar soporte o mantener el servicio.</p>
+
+  <h2>8. Menores</h2>
+  <p>La app está dirigida a mayores de 18 años. Los menores no deben registrarse.</p>
+
+  <h2>9. Tus derechos</h2>
+  <p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad, y retirar tu consentimiento en cualquier momento sin que eso afecte a lo tratado antes, escribiendo a <a href="mailto:juanra.domenech@gmail.com">juanra.domenech@gmail.com</a>. Desde la app puedes retirar el acceso a cada informe, desconectar Whoop y borrar tu cuenta. Si crees que no se han respetado tus derechos, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>).</p>
+
+  <h2>10. Cambios</h2>
+  <p>Si cambio algo importante de esta política, te avisaré por correo o dentro de la app y, si afecta a lo que consentiste, te pediré de nuevo tu consentimiento.</p>
+""")
+
 # ---------------------------------------------------------------- otros archivos
 FAVICON = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><radialGradient id="b" cx="34%" cy="28%" r="80%"><stop offset="0" stop-color="#a8a8a8"/><stop offset=".42" stop-color="#4a4a4a"/><stop offset="1" stop-color="#1e1e1e"/></radialGradient></defs><circle cx="32" cy="32" r="31.5" fill="url(#b)"/><circle cx="30" cy="28.5" r="16.5" fill="#fff"/><text x="30" y="37.3" text-anchor="middle" font-family="Arial Narrow, Helvetica, Arial, sans-serif" font-weight="700" font-size="25" fill="#000">8</text><ellipse cx="17.5" cy="14" rx="6.5" ry="3.2" fill="#fff" opacity=".45" transform="rotate(-30 17.5 14)"/></svg>'''
 
@@ -1412,6 +1540,8 @@ def main():
         "pfp-privacidad.html": pfp_privacidad(),
         "pmp-condiciones.html": pmp_condiciones(),
         "pmp-privacidad.html": pmp_privacidad(),
+        "ph-condiciones.html": ph_condiciones(),
+        "ph-privacidad.html": ph_privacidad(),
         "404.html": error404(),
     }
     for clave, a in C.get("apps", {}).items():
