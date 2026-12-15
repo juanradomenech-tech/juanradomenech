@@ -132,7 +132,7 @@ Licenciado en Marketing & Business Administration (ESIC), MBA (EAE), Máster en 
 
 ### ¿Cómo es tu lado ciclista?
 
-La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 9.500 km y 184.684 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.
+La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 9.522 km y 185.152 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.
 
 
 ## Contacto
