@@ -22,6 +22,21 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") cerrar(); });
   }
 
+  /* Submenú «Apps»: clic o teclado (en ordenador también al pasar el ratón) */
+  var apps = document.querySelector(".menu-apps");
+  if (apps) {
+    var bApps = apps.querySelector(".menu-apps-boton");
+    var cerrarApps = function () { apps.classList.remove("abierto"); bApps.setAttribute("aria-expanded", "false"); };
+    bApps.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var ab = apps.classList.toggle("abierto");
+      bApps.setAttribute("aria-expanded", ab ? "true" : "false");
+    });
+    document.addEventListener("click", function (e) { if (!apps.contains(e.target)) cerrarApps(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") cerrarApps(); });
+    apps.addEventListener("focusout", function (e) { if (!apps.contains(e.relatedTarget)) cerrarApps(); });
+  }
+
   /* Menú activo según la sección visible */
   var enlaces = document.querySelectorAll(".menu a[href^='#']");
   if ("IntersectionObserver" in window && enlaces.length) {

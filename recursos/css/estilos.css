@@ -52,6 +52,24 @@ h1, h2, h3 { margin: 0; font-family: var(--font-condensed); font-weight: 700; te
 .menu { display: flex; gap: 40px; }
 .menu a { font-family: var(--font-condensed); font-weight: 700; font-size: 14px; letter-spacing: 4px; text-transform: uppercase; color: var(--white-40); transition: color .2s; }
 .menu a:hover, .menu a.activo { color: var(--white); }
+/* Submenú «Apps» */
+.menu { align-items: center; }
+.menu-apps { position: relative; }
+.menu-apps-boton { display: inline-flex; align-items: center; gap: 8px; border: 0; background: none; padding: 0; cursor: pointer; font-family: var(--font-condensed); font-weight: 700; font-size: 14px; letter-spacing: 4px; text-transform: uppercase; color: var(--white-40); transition: color .2s; }
+.menu-apps-boton svg { width: 10px; height: 6px; transition: transform .25s var(--ease); }
+.menu-apps-boton:hover, .menu-apps-boton.activo, .menu-apps.abierto .menu-apps-boton { color: var(--white); }
+.menu-apps.abierto .menu-apps-boton svg { transform: rotate(180deg); }
+.submenu-apps { position: absolute; top: 100%; right: -22px; padding-top: 18px; min-width: 250px; opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .2s, transform .25s var(--ease), visibility .2s; }
+.submenu-apps::before { content: ""; position: absolute; inset: 18px 0 0 0; background: rgba(0, 0, 0, .96); border: 1px solid var(--white-10); border-top: 2px solid var(--orange); z-index: -1; }
+.menu-apps.abierto .submenu-apps { opacity: 1; visibility: visible; transform: none; }
+@media (hover: hover) {
+  .menu-apps:hover .submenu-apps { opacity: 1; visibility: visible; transform: none; }
+  .menu-apps:hover .menu-apps-boton { color: var(--white); }
+  .menu-apps:hover .menu-apps-boton svg { transform: rotate(180deg); }
+}
+.submenu-apps a { display: block; padding: 14px 22px; letter-spacing: 3px; white-space: nowrap; }
+.submenu-apps a + a { border-top: 1px solid var(--white-10); }
+.submenu-apps a:hover, .submenu-apps a.activo { color: var(--orange); }
 .menu-boton { display: none; width: 44px; height: 44px; border: 0; background: none; color: var(--white); cursor: pointer; padding: 10px; }
 .menu-boton span { display: block; height: 2px; background: currentColor; margin: 6px 0; transition: transform .3s var(--ease), opacity .2s; }
 .menu-abierto .menu-boton span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
@@ -60,6 +78,11 @@ h1, h2, h3 { margin: 0; font-family: var(--font-condensed); font-weight: 700; te
 
 .menu-movil { position: fixed; inset: 0; z-index: 40; background: var(--black); display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: var(--header-h) var(--pad) 32px; opacity: 0; visibility: hidden; transition: opacity .3s var(--ease), visibility .3s; }
 .menu-abierto .menu-movil { opacity: 1; visibility: visible; }
+.menu-movil { overflow-y: auto; }
+.menu-movil-apps { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; padding-left: 18px; border-left: 2px solid var(--orange); }
+.menu-movil-titulo { font-family: var(--font-condensed); font-weight: 700; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: var(--orange); }
+.menu-movil-apps a { font-family: var(--font-condensed); font-weight: 700; font-size: 26px; letter-spacing: 2px; text-transform: uppercase; color: var(--white-70); }
+.menu-movil-apps a.activo, .menu-movil-apps a:hover { color: var(--white); }
 .menu-movil > a { font-family: var(--font-condensed); font-weight: 700; font-size: 44px; letter-spacing: 4px; text-transform: uppercase; }
 .menu-movil .menu-pie { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 20px; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--white-40); }
 
