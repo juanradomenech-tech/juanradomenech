@@ -36,6 +36,8 @@ jobs:
 
       - name: Generar
         working-directory: fuente
+        env:
+          WEB_PUBLICADA: ${{ github.workspace }}/web
         run: python3 construir.py
 
       - name: Copiar a la web publicada

@@ -1,0 +1,33 @@
+# Genera la web de una rama «prueba-*» sin publicarla: deja el resultado como artefacto para revisarlo.
+name: Probar la web (sin publicar)
+
+on:
+  push:
+    branches: ["prueba-*"]
+  workflow_dispatch:
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: fuente
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: web
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generar
+        working-directory: fuente
+        env:
+          WEB_PUBLICADA: ${{ github.workspace }}/web
+        run: python3 construir.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web-generada
+          path: fuente/publicar
+          include-hidden-files: true
+          retention-days: 3

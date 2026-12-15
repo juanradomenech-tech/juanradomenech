@@ -1351,7 +1351,7 @@
   "apps": {
     "personalfinance": {
       "publicar": true,
-      "indexar": false,
+      "indexar": true,
       "ruta": "personalfinance.html",
       "etiqueta": "App · Ya disponible",
       "nombre": "Personal Finance PRO",
@@ -1440,7 +1440,7 @@
     },
     "personalmemory": {
       "publicar": true,
-      "indexar": false,
+      "indexar": true,
       "ruta": "personalmemory.html",
       "menu": "PM",
       "etiqueta": "App · Gratis",
@@ -1643,7 +1643,7 @@
     },
     "quedapp": {
       "publicar": true,
-      "indexar": false,
+      "indexar": true,
       "ruta": "quedapp.html",
       "menu": "QuedApp",
       "etiqueta": "App · Gratis · iPhone",

@@ -249,7 +249,7 @@ def pie(activa=""):
 </footer>'''
 
 
-def head(titulo, descripcion, ruta="/", indexar=True):
+def head(titulo, descripcion, ruta="/", indexar=True, og="og.png", md=""):
     s = C["sitio"]
     url = s["dominio"].rstrip("/") + (ruta[:-5] if ruta.endswith(".html") else ruta)  # URL limpia, sin .html
     robots = "" if indexar else '<meta name="robots" content="noindex">'
@@ -269,10 +269,11 @@ def head(titulo, descripcion, ruta="/", indexar=True):
 <meta property="og:title" content="{e(titulo)}">
 <meta property="og:description" content="{e(descripcion)}">
 <meta property="og:url" content="{e(url)}">
-<meta property="og:image" content="{e(s['dominio'].rstrip('/'))}/img/og.png">
+<meta property="og:image" content="{e(s['dominio'].rstrip('/'))}/img/{og}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+{f'<link rel="alternate" type="text/markdown" href="{md}">' if md else ""}
 <link rel="icon" href="/favicon.svg?v=8" type="image/svg+xml">
 <link rel="icon" href="/img/favicon-32.png?v=8" type="image/png" sizes="32x32">
 <link rel="icon" href="/img/favicon-192.png?v=8" type="image/png" sizes="192x192">
@@ -304,16 +305,52 @@ def carrusel(id_, etiqueta, tarjetas_html):
 
 
 # ---------------------------------------------------------------- páginas
+def alt_foto(clave):
+    if clave == "consultor":
+        return f'Juanra Doménech, {C["consultor"].get("rol") or C["consultor"]["titulo"]}'
+    if clave == "ciclista":
+        return "Juanra Doménech, ciclista de carretera"
+    return "Juanra Doménech"
+
+
+def persona_ld():
+    """La misma Person (con @id) en la portada, /consultor y /ciclista."""
+    s, co = C["sitio"], C["consultor"]
+    dom = s["dominio"].rstrip("/")
+    il = co.get("ilumya", {})
+    centros = []
+    for g in (co.get("formacion") if isinstance(co.get("formacion"), list) else []):
+        for it in g.get("items", []):
+            c = (it.get("centro") or "").strip()
+            if c and c not in centros:
+                centros.append(c)
+    return {
+        "@type": "Person", "@id": f"{dom}/#persona", "name": s["nombre"], "url": dom + "/",
+        "jobTitle": co["titulo"] + (" · Fundador de iLumya" if il.get("mostrar") else ""),
+        **({"worksFor": {"@type": "Organization", "name": "iLumya Technologies", "url": il["url"]}} if il.get("mostrar") else {}),
+        "description": s["descripcion"],
+        "knowsAbout": ["Diseño de producto", "Inteligencia artificial", "Software", "Transformación digital", "Ciclismo"],
+        **({"alumniOf": [{"@type": "CollegeOrUniversity", "name": c} for c in centros]} if centros else {}),
+        "sameAs": [u for u in (C["contacto"].get(k) for k in ("linkedin", "instagram", "strava")) if lleno(u)],
+    }
+
+
+def perfil_ld(ruta):
+    dom = C["sitio"]["dominio"].rstrip("/")
+    d = {"@context": "https://schema.org", "@type": "ProfilePage", "url": dom + ruta, "inLanguage": "es", "mainEntity": persona_ld()}
+    return f'<script type="application/ld+json">{json.dumps(d, ensure_ascii=False)}</script>\n'
+
+
 def panel(clave, num, arte, destino, etiqueta="h2", clase="panel"):
     d = C["portada"][clave]
     foto = d.get("foto", "")
-    fondo = (f'<img class="foto foto--{clave}" src="/{e(foto)}" alt="" loading="eager">'
+    fondo = (f'<img class="foto foto--{clave}" src="/{e(foto)}" alt="{e(alt_foto(clave))}" loading="eager">'
              if lleno(foto) and (BASE / foto).exists() else arte)
     return f'''<a class="{clase}" href="{destino}">
     {fondo}
     <span class="panel-num">{num}</span>
     <div class="panel-texto">
-      <{etiqueta}>{e(d["titulo"])}<span>{e(d["subtitulo"])}</span></{etiqueta}>
+      <{etiqueta}>{e(d["titulo"])} <span>{e(d["subtitulo"])}</span></{etiqueta}>
       <p>{e(d["frase"])}</p>
       <span class="ver-mas">Ver más <i>→</i></span>
     </div>
@@ -322,14 +359,14 @@ def panel(clave, num, arte, destino, etiqueta="h2", clase="panel"):
 
 def portada_pagina(clave, num, arte, foto=""):
     d = C["portada"][clave]
-    fondo = (f'<img class="foto foto--cabecera" src="/{e(foto)}" alt="" fetchpriority="high">'
+    fondo = (f'<img class="foto foto--cabecera" src="/{e(foto)}" alt="{e(alt_foto(clave))}" fetchpriority="high">'
              if lleno(foto) and (BASE / foto).exists() else arte)
     return f'''<section class="portada portada--pagina" aria-labelledby="t-{clave}">
   <div class="panel panel--fijo">
     {fondo}
     <span class="panel-num">{num}</span>
     <div class="panel-texto">
-      <h1 id="t-{clave}">{e(d["titulo"])}<span>{e(d["subtitulo"])}</span></h1>
+      <h1 id="t-{clave}">{e(d["titulo"])} <span>{e(d["subtitulo"])}</span></h1>
       <p>{e(d["frase"])}</p>
     </div>
   </div>
@@ -441,17 +478,7 @@ def cuerpo(activa, contenido):
 
 def index():
     s = C["sitio"]
-    persona = {
-        "@context": "https://schema.org", "@type": "Person", "name": s["nombre"],
-        "url": s["dominio"], "jobTitle": "AI Officer para pymes",
-        **({"worksFor": {"@type": "Organization", "name": "iLumya", "url": C["consultor"]["ilumya"]["url"]}}
-           if C["consultor"].get("ilumya", {}).get("mostrar") else {}),
-        "description": s["descripcion"],
-        "knowsAbout": ["Diseño de producto", "Inteligencia artificial", "Software", "Transformación digital", "Ciclismo"],
-        **({"worksFor": {"@type": "Organization", "name": "iLumya Technologies", "url": C["consultor"]["ilumya"]["url"]},
-            "jobTitle": C["consultor"]["titulo"] + " · Fundador de iLumya"} if C["consultor"].get("ilumya", {}).get("mostrar") else {}),
-        "sameAs": [u for u in (C["contacto"].get(k) for k in ("linkedin", "instagram", "strava")) if lleno(u)],
-    }
+    persona = {"@context": "https://schema.org", **persona_ld()}
     contenido = f'''<section class="portada" id="inicio" aria-label="Dos partes: consultor y ciclista">
   <h1 class="sr-only">Juanra Doménech, {e(C["consultor"]["titulo"])} y ciclista</h1>
   {panel("consultor", "01", arte_reticula(7), "/consultor.html")}
@@ -654,7 +681,8 @@ def consultor():
   {carrusel("trayectoria", "Trayectoria profesional", tray)}
   <div class="wrap">{formacion}</div>
 </section>'''
-    return head(f'{co["titulo"]} · Juanra Doménech', co["entradilla"][:155], "/consultor") + cuerpo("consultor", contenido)
+    return (head(f'{co["titulo"]} · Juanra Doménech', co["entradilla"][:155], "/consultor", og="og-consultor.png", md="/consultor.md")
+            + perfil_ld("/consultor") + cuerpo("consultor", contenido))
 
 
 def marcas_html(ci):
@@ -818,7 +846,8 @@ def ciclista():
 {ultimas_html(ci)}
 {hitos_html(ci)}
 {marcas_html(ci)}'''
-    return head("Ciclista · Juanra Doménech", (ci["titulo"] + ". " + ci["entradilla"])[:155], "/ciclista") + cuerpo("ciclista", contenido)
+    return (head("Ciclista · Juanra Doménech", (ci["titulo"] + ". " + ci["entradilla"])[:155], "/ciclista", og="og-ciclista.png", md="/ciclista.md")
+            + perfil_ld("/ciclista") + cuerpo("ciclista", contenido))
 
 
 # ---------------------------------------------------------------- legales
@@ -1528,6 +1557,200 @@ def urls_limpias():
             f.write_text(n, encoding="utf-8")
 
 
+# ---------------------------------------------------------------- agentes de IA y SEO técnico
+PREGUNTAS_ASISTENTE = {
+    "servicios": "¿A qué te dedicas?", "formacion-equipos": "¿Das formación para equipos?", "ilumya": "¿Qué es iLumya?",
+    "precios": "¿Cuánto cuesta?", "trayectoria": "¿Cuál es tu trayectoria?", "estudios": "¿Qué has estudiado?",
+    "ciclismo": "¿Cómo es tu lado ciclista?",
+}
+
+
+def md_texto(t):
+    return re.sub(r"\s+", " ", str(t or "")).strip()
+
+
+def md_cifras(lista):
+    return "".join(f"- **{md_texto(c['numero'])}{md_texto(c.get('sufijo', ''))}** {md_texto(c['texto'])}\n"
+                   for c in lista if lleno(c.get("numero")))
+
+
+def md_contacto():
+    co, l = C["contacto"], []
+    if lleno(co.get("agenda_url")):
+        l.append(f"- [{md_texto(co.get('agenda_texto') or 'Reservar una reunión')}]({co['agenda_url']})")
+    for k, n in (("linkedin", "LinkedIn"), ("strava", "Strava"), ("instagram", "Instagram")):
+        if lleno(co.get(k)):
+            l.append(f"- [{n}]({co[k]})")
+    return "\n".join(l) + "\n"
+
+
+def consultor_md():
+    co, dom = C["consultor"], C["sitio"]["dominio"].rstrip("/")
+    p = [f"# {md_texto(co['titulo'])} · Juanra Doménech\n", f"> {md_texto(co['entradilla'])}\n",
+         f"Versión en Markdown de {dom}/consultor\n"]
+    if lleno(co.get("lema")):
+        p.append(f"**{md_texto(co['lema'])}**\n")
+    if co.get("cifras"):
+        p.append(md_cifras(co["cifras"]))
+    il = co.get("ilumya", {})
+    if il.get("mostrar"):
+        p.append(f"## {md_texto(il.get('titulo', 'iLumya'))}\n\n{md_texto(il.get('frase'))} {md_texto(il.get('texto'))} Web: {il['url']}\n")
+    m = co.get("metodo")
+    if m:
+        p.append(f"## {md_texto(m['titulo'])}\n\n{md_texto(m['intro'])}\n\n" + "".join(
+            f"{i}. **{md_texto(x['titulo'])}.** {md_texto(x['texto'])} Te llevas: {md_texto(x['entregable'])}\n" for i, x in enumerate(m["pasos"], 1)))
+    pi = co.get("piramide")
+    if pi:
+        p.append(f"## {md_texto(pi['titulo'])}\n\n{md_texto(pi['intro'])}\n\n"
+                 + "".join(f"- **{md_texto(c['texto'])}:** {md_texto(c['detalle'])}\n" for c in pi["capas"])
+                 + "".join(f"- **{md_texto(v['titulo'])}.** {md_texto(v['texto'])}\n" for v in pi.get("ventajas", [])))
+    cr = co.get("comparativa_rol")
+    if cr:
+        p.append(f"## {md_texto(cr['titulo'])}\n\n{md_texto(cr['intro'])}\n\n" + "".join(
+            f"### {md_texto(c['nombre'])}\n\n" + "".join(f"- {md_texto(x)}\n" for x in c["puntos"]) + "\n" for c in cr["columnas"]))
+    pr = co.get("productos")
+    if pr:
+        p.append(f"## {md_texto(pr['titulo'])}\n\n{md_texto(pr['intro'])}\n\n" + "".join(
+            f"- **{md_texto(x['nombre'])}** ({md_texto(x['anos'])}{', ' + md_texto(x['tipo']) if lleno(x.get('tipo')) else ''}): {md_texto(x['texto'])}\n" for x in pr["items"]))
+    if co.get("familias") and co.get("mostrar_servicios", True):
+        p.append(f"## {md_texto(co.get('servicios_titulo', 'Servicios'))}\n\n{md_texto(co.get('servicios_intro'))}\n\n" + "".join(
+            f"### {md_texto(f['nombre'])}: {md_texto(f['pregunta'])}\n\n" + "".join(f"- **{md_texto(s['titulo'])}.** {md_texto(s['frase'])}\n" for s in f["servicios"]) + "\n"
+            for f in co["familias"]))
+    tray = [t for t in co.get("trayectoria", []) if lleno(t.get("nombre"))]
+    if tray:
+        p.append("## Trayectoria\n\n" + "".join(f"- **{md_texto(t['anos'])} · {md_texto(t['nombre'])}.** {md_texto(t['texto'])}\n" for t in tray))
+    fm = co.get("formacion")
+    if isinstance(fm, list) and fm:
+        p.append(f"## {md_texto(co.get('formacion_titulo', 'Formación'))}\n\n" + "".join(
+            f"### {md_texto(g['grupo'])}\n\n" + "".join(f"- {md_texto(i['anos'])} · {md_texto(i['titulo'])}, {md_texto(i['centro'])}\n" for i in g["items"]) + "\n" for g in fm))
+    temas = [t for t in (C.get("asistente") or {}).get("temas", []) if t.get("id") in PREGUNTAS_ASISTENTE and lleno(t.get("texto"))]
+    if temas:
+        p.append("## Preguntas frecuentes\n\n" + "".join(f"### {PREGUNTAS_ASISTENTE[t['id']]}\n\n{md_texto(t['texto'])}\n\n" for t in temas))
+    p.append("## Contacto\n\n" + md_contacto())
+    return "\n".join(p)
+
+
+def ciclista_md():
+    ci, dom = C["ciclista"], C["sitio"]["dominio"].rstrip("/")
+    p = [f"# Ciclista · Juanra Doménech\n", f"> {md_texto(ci['titulo'])}. {md_texto(ci['entradilla'])}\n",
+         f"Versión en Markdown de {dom}/ciclista\n"]
+    if ci.get("parrafos"):
+        p.append("".join(f"{md_texto(x)}\n\n" for x in ci["parrafos"]))
+    if lleno(ci.get("cita")):
+        p.append(f"> {md_texto(ci['cita'])}\n")
+    if ci.get("cifras"):
+        p.append("## Temporada\n\n" + md_cifras(ci["cifras"]) + (f"\n{md_texto(ci['cifras_nota'])}\n" if lleno(ci.get("cifras_nota")) else ""))
+    hitos = [h for h in ci.get("hitos", []) if lleno(h.get("titulo"))]
+    if hitos:
+        p.append(f"## {md_texto(ci.get('hitos_titulo', 'Competición'))}\n\n" + "".join(
+            f"- **{md_texto(h['titulo'])}** ({md_texto(h.get('etiqueta'))}{', ' + md_texto(h['lugar']) if lleno(h.get('lugar')) else ''}). {md_texto(h.get('texto'))}\n" for h in hitos))
+    retos = [r for r in ci.get("retos", []) if lleno(r.get("nombre"))]
+    if retos:
+        p.append(f"## {md_texto(ci.get('retos_titulo', 'Retos y marchas'))}\n\n" + "".join(
+            f"- **{md_texto(r['nombre'])}**{' (' + md_texto(r.get('ano')) + ')' if lleno(r.get('ano')) else ''}{': ' + md_texto(r['dato']) if lleno(r.get('dato')) else ''}. {md_texto(r.get('texto'))}\n" for r in retos))
+    ult = [u for u in ci.get("ultimas", []) if lleno(u.get("nombre"))]
+    if ult:
+        p.append(f"## {md_texto(ci.get('ultimas_titulo', 'Últimas salidas'))}\n\n" + "".join(
+            f"- {md_texto(u['fecha'])} · [{md_texto(u['nombre'])}]({u['url']}): {md_texto(u['km'])} km, {md_texto(u['desnivel'])} m de desnivel, {md_texto(u['tiempo'])}, {md_texto(u['velocidad'])} km/h de media\n" for u in ult)
+            + (f"\n{md_texto(ci['datos_strava'])}\n" if lleno(ci.get("datos_strava")) else ""))
+    marcas = [m["nombre"] for m in ci.get("marcas", []) if lleno(m.get("nombre"))]
+    if marcas:
+        p.append(f"## {md_texto(ci.get('marcas_titulo', 'Marcas'))}\n\n" + ", ".join(md_texto(m) for m in marcas) + ".\n")
+    p.append("## Contacto\n\n" + md_contacto())
+    return "\n".join(p)
+
+
+def llms_txt():
+    s, co, dom = C["sitio"], C["consultor"], C["sitio"]["dominio"].rstrip("/")
+    il = co.get("ilumya", {})
+    apps = [a for a in C.get("apps", {}).values() if a.get("publicar") and a.get("indexar")]
+    t = [f"# {s['nombre']}\n",
+         f"> {md_texto(co['titulo'])} y ciclista de carretera. {md_texto(s['descripcion'])}"
+         + (f" Fundador de iLumya Technologies ({il['url']})." if il.get("mostrar") else "") + "\n",
+         "## Páginas\n",
+         f"- [{md_texto(co['titulo'])}]({dom}/consultor) ([Markdown]({dom}/consultor.md)): {md_texto(co['entradilla'])}",
+         f"- [Ciclista]({dom}/ciclista) ([Markdown]({dom}/ciclista.md)): {md_texto(C['ciclista']['titulo'])}\n"]
+    if apps:
+        t.append("## Apps\n")
+        t += [f"- [{md_texto(a['nombre'])}]({dom}/{a['ruta'].replace('.html', '')}): {md_texto(a.get('lema'))}. {md_texto(a.get('descripcion') or a.get('entradilla'))[:200]}" for a in apps]
+        t.append("")
+    t.append("## Contacto\n\n" + md_contacto())
+    return "\n".join(t)
+
+
+def dims_imagen(ruta):
+    """Ancho y alto de una imagen (WebP, PNG o JPEG) sin librerías externas."""
+    import struct
+    b = ruta.read_bytes()
+    if b[:4] == b"RIFF" and b[8:12] == b"WEBP":
+        k = b[12:16]
+        if k == b"VP8X":
+            return 1 + int.from_bytes(b[24:27], "little"), 1 + int.from_bytes(b[27:30], "little")
+        if k == b"VP8 ":
+            w, h = struct.unpack("<HH", b[26:30])
+            return w & 0x3FFF, h & 0x3FFF
+        if k == b"VP8L":
+            v = int.from_bytes(b[21:25], "little")
+            return (v & 0x3FFF) + 1, ((v >> 14) & 0x3FFF) + 1
+    if b[:8] == b"\x89PNG\r\n\x1a\n":
+        return struct.unpack(">II", b[16:24])
+    if b[:2] == b"\xff\xd8":
+        i = 2
+        while i < len(b) - 9:
+            if b[i] != 0xFF:
+                i += 1
+                continue
+            m = b[i + 1]
+            if m in (0xC0, 0xC1, 0xC2):
+                h, w = struct.unpack(">HH", b[i + 5:i + 9])
+                return w, h
+            i += 2 + struct.unpack(">H", b[i + 2:i + 4])[0]
+    return None
+
+
+def medidas_imagenes():
+    """width y height en las imágenes que no los llevan: evita saltos al cargar (CLS)."""
+    def poner(m):
+        tag = m.group(0)
+        if " width=" in tag:
+            return tag
+        src = re.search(r'src="/?([^"?#]+)"', tag)
+        f = SALIDA / src.group(1) if src else None
+        d = dims_imagen(f) if f and f.exists() and f.is_file() else None
+        return tag[:-1] + f' width="{d[0]}" height="{d[1]}">' if d else tag
+    for f in SALIDA.glob("*.html"):
+        h = f.read_text(encoding="utf-8")
+        n = re.sub(r"<img\b[^>]*>", poner, h)
+        if n != h:
+            f.write_text(n, encoding="utf-8")
+
+
+def sitemap_y_robots():
+    """lastmod real: si la página no ha cambiado respecto a la publicada (carpeta en la variable WEB_PUBLICADA),
+    se mantiene su fecha anterior; si ha cambiado, la de hoy."""
+    import os
+    dom = C["sitio"]["dominio"].rstrip("/")
+    (SALIDA / "robots.txt").write_text(
+        f"User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\n\nSitemap: {dom}/sitemap.xml\n", encoding="utf-8")
+    pub = Path(os.environ["WEB_PUBLICADA"]) if os.environ.get("WEB_PUBLICADA") else None
+    antes = {}
+    if pub and (pub / "sitemap.xml").exists():
+        antes = dict(re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", (pub / "sitemap.xml").read_text(encoding="utf-8")))
+    limpia = lambda t: re.sub(r"\?v=[0-9a-f]{8}", "", t)
+    urls = ["/", "/consultor", "/ciclista"] + ["/" + a["ruta"].replace(".html", "") for a in C.get("apps", {}).values() if a.get("publicar") and a.get("indexar")]
+    filas = []
+    for u in urls:
+        archivo = "index.html" if u == "/" else u.strip("/") + ".html"
+        fecha = HOY.isoformat()
+        if pub and (pub / archivo).exists() and dom + u in antes:
+            if limpia((pub / archivo).read_text(encoding="utf-8")) == limpia((SALIDA / archivo).read_text(encoding="utf-8")):
+                fecha = antes[dom + u]
+        filas.append(f"  <url><loc>{dom}{u}</loc><lastmod>{fecha}</lastmod></url>\n")
+    (SALIDA / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(filas) + "</urlset>\n", encoding="utf-8")
+
+
 def main():
     if SALIDA.exists():
         shutil.rmtree(SALIDA)
@@ -1560,12 +1783,10 @@ def main():
         (SALIDA / nombre).write_text(contenido, encoding="utf-8")
     dom = C["sitio"]["dominio"].rstrip("/")
     (SALIDA / "favicon.svg").write_text(FAVICON, encoding="utf-8")
-    (SALIDA / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {dom}/sitemap.xml\n", encoding="utf-8")
-    urls = ["/", "/consultor", "/ciclista"] + ["/" + a["ruta"].replace(".html", "") for a in C.get("apps", {}).values() if a.get("publicar") and a.get("indexar")]
-    (SALIDA / "sitemap.xml").write_text(
-        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{dom}{u}</loc><lastmod>{HOY.isoformat()}</lastmod></url>\n" for u in urls)
-        + "</urlset>\n", encoding="utf-8")
+    (SALIDA / ".nojekyll").write_text("", encoding="utf-8")  # sin esto GitHub Pages convertiría los .md en HTML
+    (SALIDA / "llms.txt").write_text(llms_txt(), encoding="utf-8")
+    (SALIDA / "consultor.md").write_text(consultor_md(), encoding="utf-8")
+    (SALIDA / "ciclista.md").write_text(ciclista_md(), encoding="utf-8")
     (SALIDA / "_redirects").write_text(REDIRECTS, encoding="utf-8")
     (SALIDA / "_headers").write_text(cabeceras(), encoding="utf-8")
 
@@ -1579,6 +1800,8 @@ def main():
             h = h.replace(f'"{r}"', f'"{r}?v={v}"').replace(f'"/{r}"', f'"/{r}?v={v}"')
         f.write_text(h, encoding="utf-8")
     urls_limpias()
+    medidas_imagenes()
+    sitemap_y_robots()
     avisos = comprobar()
     print(f"Web generada en {SALIDA}")
     for a in avisos:
