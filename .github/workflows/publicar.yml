@@ -1,0 +1,58 @@
+# Genera la web con construir.py y la publica en la rama main (GitHub Pages)
+# cada vez que cambia la rama «fuente». También se puede lanzar a mano.
+name: Generar y publicar la web
+
+on:
+  push:
+    branches: [fuente]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-web
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Código de la web (rama fuente)
+        uses: actions/checkout@v4
+        with:
+          ref: fuente
+          path: fuente
+
+      - name: Web publicada (rama main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: web
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar
+        working-directory: fuente
+        run: python3 construir.py
+
+      - name: Copiar a la web publicada
+        run: |
+          cp -r fuente/publicar/. web/
+          rm -f web/_headers web/_redirects
+          git -C web checkout -- CNAME 2>/dev/null || true
+
+      - name: Publicar
+        working-directory: web
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sin cambios que publicar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Web generada desde fuente@${GITHUB_SHA::7}"
+          git push origin HEAD:main
