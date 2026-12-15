@@ -681,7 +681,7 @@ def consultor():
   {carrusel("trayectoria", "Trayectoria profesional", tray)}
   <div class="wrap">{formacion}</div>
 </section>'''
-    return (head(f'{co["titulo"]} · Juanra Doménech', co["entradilla"][:155], "/consultor", og="og-consultor.png", md="/consultor.md")
+    return (head(f'{co["titulo"]} · Juanra Doménech', co["entradilla"][:155], "/consultor", og="og-consultor.png", md=C["sitio"]["dominio"].rstrip("/") + "/consultor.md")
             + perfil_ld("/consultor") + cuerpo("consultor", contenido))
 
 
@@ -846,7 +846,7 @@ def ciclista():
 {ultimas_html(ci)}
 {hitos_html(ci)}
 {marcas_html(ci)}'''
-    return (head("Ciclista · Juanra Doménech", (ci["titulo"] + ". " + ci["entradilla"])[:155], "/ciclista", og="og-ciclista.png", md="/ciclista.md")
+    return (head("Ciclista · Juanra Doménech", (ci["titulo"] + ". " + ci["entradilla"])[:155], "/ciclista", og="og-ciclista.png", md=C["sitio"]["dominio"].rstrip("/") + "/ciclista.md")
             + perfil_ld("/ciclista") + cuerpo("ciclista", contenido))
 
 
@@ -1570,8 +1570,17 @@ def md_texto(t):
 
 
 def md_cifras(lista):
-    return "".join(f"- **{md_texto(c['numero'])}{md_texto(c.get('sufijo', ''))}** {md_texto(c['texto'])}\n"
-                   for c in lista if lleno(c.get("numero")))
+    def cifra(c):
+        suf = md_texto(c.get("sufijo", ""))
+        return md_texto(c["numero"]) + ((" " if suf[:1].isalpha() else "") + suf if suf else "")
+    return "".join(f"- **{cifra(c)}** {md_texto(c['texto'])}\n" for c in lista if lleno(c.get("numero")))
+
+
+def primera_frase(t, maximo=220):
+    t = md_texto(t)
+    m = re.match(r"(.+?[.!?])(\s|$)", t)
+    f = m.group(1) if m else t
+    return f if len(f) <= maximo else f[:maximo].rsplit(" ", 1)[0] + "…"
 
 
 def md_contacto():
@@ -1664,15 +1673,16 @@ def llms_txt():
     s, co, dom = C["sitio"], C["consultor"], C["sitio"]["dominio"].rstrip("/")
     il = co.get("ilumya", {})
     apps = [a for a in C.get("apps", {}).values() if a.get("publicar") and a.get("indexar")]
+    ci = C["ciclista"]
     t = [f"# {s['nombre']}\n",
-         f"> {md_texto(co['titulo'])} y ciclista de carretera. {md_texto(s['descripcion'])}"
-         + (f" Fundador de iLumya Technologies ({il['url']})." if il.get("mostrar") else "") + "\n",
+         f"> {md_texto(s['descripcion'])}" + (f" Fundador de iLumya Technologies ({il['url']})." if il.get("mostrar") else "") + "\n",
+         f"{md_texto(co['entradilla'])}\n",
          "## Páginas\n",
-         f"- [{md_texto(co['titulo'])}]({dom}/consultor) ([Markdown]({dom}/consultor.md)): {md_texto(co['entradilla'])}",
-         f"- [Ciclista]({dom}/ciclista) ([Markdown]({dom}/ciclista.md)): {md_texto(C['ciclista']['titulo'])}\n"]
+         f"- [{md_texto(co['titulo'])}]({dom}/consultor) ([Markdown]({dom}/consultor.md)): método de trabajo, producto concebido, servicios, trayectoria, formación y preguntas frecuentes",
+         f"- [Ciclista]({dom}/ciclista) ([Markdown]({dom}/ciclista.md)): {md_texto(ci['titulo'])}. Temporada, competición, retos y últimas salidas\n"]
     if apps:
         t.append("## Apps\n")
-        t += [f"- [{md_texto(a['nombre'])}]({dom}/{a['ruta'].replace('.html', '')}): {md_texto(a.get('lema'))}. {md_texto(a.get('descripcion') or a.get('entradilla'))[:200]}" for a in apps]
+        t += [f"- [{md_texto(a['nombre'])}]({dom}/{a['ruta'].replace('.html', '')}): {md_texto(a.get('lema')).rstrip('.')}. {primera_frase(a.get('descripcion') or a.get('entradilla'))}" for a in apps]
         t.append("")
     t.append("## Contacto\n\n" + md_contacto())
     return "\n".join(t)
