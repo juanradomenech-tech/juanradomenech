@@ -220,9 +220,9 @@ def cabecera(activa=""):
     app_activa = any(k == activa for k, _ in apps)
     base = enlace("/consultor.html", C["consultor"].get("rol", "Consultor"), "consultor") + enlace("/ciclista.html", "Ciclista", "ciclista")
     flecha = '<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
-    menu = base + (f'<div class="menu-apps"><button type="button" class="menu-apps-boton{" activo" if app_activa else ""}" aria-expanded="false" aria-controls="submenu-apps">Apps{flecha}</button>'
+    menu = base + (f'<div class="menu-apps"><button type="button" class="menu-apps-boton{" activo" if app_activa else ""}" aria-expanded="false" aria-controls="submenu-apps">AI Apps{flecha}</button>'
                    f'<div class="submenu-apps" id="submenu-apps">{enlaces_apps}</div></div>' if apps else "")
-    menu_movil = base + (f'<div class="menu-movil-apps"><span class="menu-movil-titulo">Apps</span>{enlaces_apps}</div>' if apps else "")
+    menu_movil = base + (f'<div class="menu-movil-apps"><span class="menu-movil-titulo">AI Apps</span>{enlaces_apps}</div>' if apps else "")
     return f'''<a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="cabecera">
   <a class="logo" href="/" aria-label="Juanra Doménech, inicio"><svg class="logo-bola" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><defs><radialGradient id="bola8" cx="34%" cy="28%" r="78%"><stop offset="0" stop-color="#5a5a5a"/><stop offset=".45" stop-color="#161616"/><stop offset="1" stop-color="#000"/></radialGradient></defs><circle cx="16" cy="16" r="15.2" fill="url(#bola8)" stroke="rgba(255,255,255,.28)" stroke-width=".8"/><circle cx="14.6" cy="13.6" r="6.6" fill="#f4f4f4"/><text x="14.6" y="17.1" text-anchor="middle" font-family="Barlow Condensed, Arial, sans-serif" font-weight="800" font-size="10" fill="#000">8</text><ellipse cx="9.2" cy="7.6" rx="3.2" ry="1.7" fill="#fff" opacity=".35" transform="rotate(-30 9.2 7.6)"/></svg><span class="logo-nombre">Juanra <span>Doménech</span></span></a>
