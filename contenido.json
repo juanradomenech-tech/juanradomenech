@@ -869,22 +869,22 @@
     "revisar": true,
     "cifras": [
       {
-        "numero": "9.522",
+        "numero": "9.545",
         "sufijo": "km",
         "texto": "recorridos en 2026"
       },
       {
-        "numero": "185.152",
+        "numero": "185.656",
         "sufijo": "m",
         "texto": "de desnivel positivo: más de 20 veces el Everest"
       },
       {
-        "numero": "253",
+        "numero": "254",
         "sufijo": "",
         "texto": "salidas en bici este año"
       },
       {
-        "numero": "378",
+        "numero": "379",
         "sufijo": "h",
         "texto": "pedaleando en 2026"
       }
@@ -1008,9 +1008,18 @@
         "foto": ""
       }
     ],
-    "cifras_nota": "Datos de Strava del 1 de enero al 15 de diciembre de 2026.",
+    "cifras_nota": "Datos de Strava del 1 de enero al 16 de diciembre de 2026.",
     "ultimas_titulo": "Últimas salidas",
     "ultimas": [
+      {
+        "fecha": "16 dic 2026",
+        "nombre": "Positioning 🚴🏻‍♂️",
+        "km": "23,0",
+        "desnivel": "504",
+        "tiempo": "58 min",
+        "velocidad": "23,7",
+        "url": "https://www.strava.com/activities/21367176765"
+      },
       {
         "fecha": "15 dic 2026",
         "nombre": "Simple Ride 🚴🏻‍♂️",
@@ -1028,19 +1037,10 @@
         "tiempo": "1 h 16 min",
         "velocidad": "23,9",
         "url": "https://www.strava.com/activities/21343377114"
-      },
-      {
-        "fecha": "12 dic 2026",
-        "nombre": "Lact Test",
-        "km": "22,7",
-        "desnivel": "495",
-        "tiempo": "56 min",
-        "velocidad": "24,2",
-        "url": "https://www.strava.com/activities/21316850822"
       }
     ],
     "retos_titulo": "Marchas de 2026",
-    "datos_strava": "Fuente: Strava, consultado el 15 de diciembre de 2026.",
+    "datos_strava": "Fuente: Strava, consultado el 16 de diciembre de 2026.",
     "video_contacto": {
       "mp4": "media/video/rodillos.mp4",
       "poster": "media/video/rodillos.webp"
@@ -1250,7 +1250,7 @@
           "marcha",
           "marchas"
         ],
-        "texto": "La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 9.522 km y 185.152 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.",
+        "texto": "La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 9.545 km y 185.656 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.",
         "enlace": {
           "texto": "Ver la página Ciclista",
           "url": "/ciclista.html"
