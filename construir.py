@@ -1465,6 +1465,108 @@ HEADERS = """/*
 """
 
 
+
+# ───────── Beauty Date (reservas de la peluquería H&G) ─────────
+def bd_privacidad():
+    return pagina("Beauty Date · Política de privacidad", "/bd-privacidad.html", """
+  <p>Esta política explica qué datos trata Beauty Date («la app»: la web <a href="https://juanradomenech-tech.github.io/beauty-date/bd-7k2m9x/">de reservas</a> y la app para iPhone), para qué y qué derechos tienes. Beauty Date sirve para reservar citas en la peluquería <strong>H&amp;G</strong>. Las condiciones del servicio están en las <a href="/bd-condiciones.html">condiciones de uso</a>.</p>
+
+  <h2>1. Responsable</h2>
+  <p>Juan Ramón Doménech Casanova, NIF 21663949L, Omet, 3 · 03810 Benilloba (Alicante). Correo: <a href="mailto:juanra.domenech@gmail.com">juanra.domenech@gmail.com</a>.</p>
+
+  <h2>2. Qué datos tratamos</h2>
+  <ul>
+    <li><strong>Cuenta:</strong> tu número de móvil (con él entras, con un código por SMS), tu nombre y, si lo pones, tu correo.</li>
+    <li><strong>Tus citas:</strong> día y hora, servicios y productos elegidos, precio, descuentos y cupones aplicados, la nota que escribas para la peluquera y el estado de cada cita (confirmada, cambiada, cancelada, atendida…).</li>
+    <li><strong>Favoritos:</strong> los servicios y productos que guardes.</li>
+    <li><strong>Avisos:</strong> los mensajes sobre tus citas (confirmaciones, cambios, anulaciones y recordatorios) y, si lo permites en el iPhone, el identificador para enviarte notificaciones.</li>
+    <li><strong>Si eres la peluquera:</strong> además, los datos de las clientas que atiendes y las citas que creas o cambias.</li>
+    <li><strong>Técnicos:</strong> los registros de acceso que guardan nuestros proveedores para que el servicio funcione y sea seguro.</li>
+  </ul>
+  <p>La app no usa cookies de publicidad ni de analítica, no rastrea lo que haces en otras apps o webs y no pide tu ubicación. No hay pagos en la app: los servicios y productos se pagan en la peluquería.</p>
+
+  <h2>3. Para qué y con qué base</h2>
+  <ul>
+    <li><strong>Gestionar tu cuenta y tus reservas</strong> (reservar, cambiar o cancelar citas, avisarte de cambios y recordártelas): ejecución del contrato que aceptas al registrarte.</li>
+    <li><strong>Enviarte avisos de tus citas</strong> por notificación o, si no tienes la app del iPhone, por SMS: ejecución del contrato. Las notificaciones las puedes desactivar en los ajustes del iPhone.</li>
+    <li><strong>Proteger el servicio</strong> frente a fraudes y abusos: interés legítimo.</li>
+  </ul>
+  <p>No enviamos publicidad ni usamos tus datos para elaborar perfiles.</p>
+
+  <h2>4. Quién ve tus datos</h2>
+  <ul>
+    <li><strong>La peluquería H&amp;G</strong> ve tu nombre, tu móvil y tus citas para poder atenderte, cambiar o anular una cita y avisarte.</li>
+    <li><strong>Proveedores</strong> que nos prestan el servicio y solo tratan los datos siguiendo nuestras instrucciones: Supabase (base de datos y servidor, en Fráncfort, Alemania), Twilio (envío de los códigos y avisos por SMS), Apple (notificaciones del iPhone) y GitHub (alojamiento de la web).</li>
+    <li>Autoridades, solo si la ley nos obliga.</li>
+  </ul>
+  <p>No vendemos ni cedemos tus datos a nadie más.</p>
+
+  <h2>5. Transferencias fuera del Espacio Económico Europeo</h2>
+  <p>Los datos se guardan en la Unión Europea. Twilio, Apple y GitHub son empresas de Estados Unidos y pueden tratar algunos datos allí (por ejemplo, tu número para enviarte un SMS). Lo hacen con las garantías del RGPD: el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea.</p>
+
+  <h2>6. Cuánto tiempo</h2>
+  <p>Mientras tengas cuenta. Puedes borrarla cuando quieras desde la app (Cuenta → «Borrar mi cuenta»): se borran al momento tu perfil, tus citas, tus favoritos y tus avisos. Aunque no la borres, los avisos se borran solos a los 90 días.</p>
+
+  <h2>7. Seguridad</h2>
+  <p>La conexión va cifrada, cada persona solo puede ver sus propios datos (y la peluquera, los de su peluquería) y el acceso a la cuenta exige un código enviado por SMS a tu móvil.</p>
+
+  <h2>8. Menores</h2>
+  <p>Para crear una cuenta hay que tener al menos 14 años. Si eres menor de 14, pide a tu madre, padre o tutor que reserve por ti.</p>
+
+  <h2>9. Tus derechos</h2>
+  <p>Puedes acceder a tus datos, rectificarlos, borrarlos, oponerte a su tratamiento o limitarlo y pedir su portabilidad escribiendo a <a href="mailto:juanra.domenech@gmail.com">juanra.domenech@gmail.com</a>. Respondemos en un mes como máximo. Tu nombre y tu correo los puedes cambiar tú en la app, y borrar tu cuenta también. Si crees que no hemos tratado bien tus datos, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>).</p>
+
+  <h2>10. Cambios</h2>
+  <p>Si cambiamos esta política de forma importante, te avisaremos en la app. Última actualización: 17 de diciembre de 2026.</p>
+""")
+
+
+def bd_condiciones():
+    return pagina("Beauty Date · Condiciones de uso", "/bd-condiciones.html", """
+  <p>Estas condiciones regulan el uso de Beauty Date («la app»): la web <a href="https://juanradomenech-tech.github.io/beauty-date/bd-7k2m9x/">de reservas</a> y la app para iPhone. Al crear una cuenta o entrar con ella las aceptas. Cómo se tratan tus datos está en la <a href="/bd-privacidad.html">política de privacidad</a>.</p>
+
+  <h2>1. Quién presta el servicio</h2>
+  <p>Juan Ramón Doménech Casanova, NIF 21663949L, con domicilio en Omet, 3 · 03810 Benilloba (Alicante). Correo de contacto y soporte: <a href="mailto:juanra.domenech@gmail.com">juanra.domenech@gmail.com</a>.</p>
+
+  <h2>2. Qué es la app</h2>
+  <p>Una app para reservar citas en la peluquería <strong>H&amp;G</strong>: eliges uno o varios servicios (y, si quieres, productos que te preparan para ese día), el día y la hora, y la reserva queda confirmada al momento. La peluquera gestiona las citas desde su panel y puede cambiarlas o anularlas; si lo hace, te avisamos en la app o por SMS.</p>
+
+  <h2>3. Cuenta</h2>
+  <ul>
+    <li>Entras con tu número de móvil y un código que te llega por SMS. Tienes que tener al menos 14 años.</li>
+    <li>Los datos que pongas (nombre, correo) tienen que ser tuyos y correctos. Eres responsable de lo que se haga con tu cuenta.</li>
+    <li>Puedes borrar tu cuenta cuando quieras desde la app (Cuenta → «Borrar mi cuenta»).</li>
+  </ul>
+
+  <h2>4. Reservas, cambios y cancelaciones</h2>
+  <ul>
+    <li>La duración y el precio de la cita son los de los servicios que elijas. Algunos precios son «desde» y pueden variar según el pelo; te lo confirmará la peluquera.</li>
+    <li>Puedes cambiar o cancelar tu cita desde la app hasta el plazo que indique (normalmente, 24 horas antes). Después, llama a la peluquería.</li>
+    <li>Como máximo puedes tener 3 citas pendientes a la vez.</li>
+    <li>La peluquería puede cambiar o anular una cita por causas justificadas (por ejemplo, un cierre imprevisto). Si cambia la hora, puedes aceptar el cambio o cancelar la cita.</li>
+    <li>Si no te presentas a una cita sin avisar, la peluquería puede tenerlo en cuenta en tus próximas reservas.</li>
+  </ul>
+
+  <h2>5. Precios, promociones y pagos</h2>
+  <ul>
+    <li>La app es gratuita. No hay pagos dentro de la app: los servicios y los productos se pagan en la peluquería.</li>
+    <li>Los descuentos, packs y cupones se aplican según sus condiciones (fechas, servicios a los que se aplican, usos máximos). Si a algo le corresponden dos descuentos, se aplica el mejor. Un cupón no se puede cambiar por dinero.</li>
+    <li>Los productos se reservan para recogerlos en tu cita y dependen de que haya existencias.</li>
+  </ul>
+
+  <h2>6. Uso correcto</h2>
+  <p>No puedes usar la app para hacer reservas falsas, molestar a otras personas o intentar acceder a datos que no son tuyos. Si lo haces, podemos suspender tu cuenta.</p>
+
+  <h2>7. Disponibilidad y responsabilidad</h2>
+  <p>Intentamos que la app funcione siempre, pero puede haber interrupciones por mantenimiento o fallos técnicos. El servicio de peluquería lo presta la peluquería H&amp;G, que es responsable de él. No respondemos de daños indirectos derivados del uso de la app, salvo en los casos en que la ley no permita limitar esa responsabilidad.</p>
+
+  <h2>8. Cambios en estas condiciones</h2>
+  <p>Si las cambiamos de forma importante, te avisaremos en la app antes de que se apliquen.</p>
+
+  <h2>9. Ley aplicable</h2>
+  <p>Se aplica la ley española. Si eres consumidor, puedes reclamar ante los juzgados de tu domicilio. Última actualización: 17 de diciembre de 2026.</p>
+""")
+
 def cabeceras():
     if not GA:
         return HEADERS
@@ -1781,6 +1883,8 @@ def main():
         "pmp-privacidad.html": pmp_privacidad(),
         "ph-condiciones.html": ph_condiciones(),
         "ph-privacidad.html": ph_privacidad(),
+        "bd-condiciones.html": bd_condiciones(),
+        "bd-privacidad.html": bd_privacidad(),
         "404.html": error404(),
     }
     for clave, a in C.get("apps", {}).items():
