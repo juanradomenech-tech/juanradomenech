@@ -1466,14 +1466,14 @@ HEADERS = """/*
 
 
 
-# ───────── Beauty Date (reservas en peluquerías) ─────────
+# ───────── Glam Date (reservas en peluquerías) ─────────
 def bd_privacidad():
-    return pagina("Beauty Date · Política de privacidad", "/bd-privacidad.html", """
-  <p>Esta política explica qué datos trata Beauty Date («la app»: la web <a href="https://juanradomenech-tech.github.io/beauty-date/bd-7k2m9x/">de reservas</a> y la app para iPhone), para qué y qué derechos tienes. Beauty Date sirve para reservar citas en las peluquerías (y barberías, centros de estética…) que se dan de alta en ella. Las condiciones del servicio están en las <a href="/bd-condiciones.html">condiciones de uso</a>.</p>
+    return pagina("Glam Date · Política de privacidad", "/bd-privacidad.html", """
+  <p>Esta política explica qué datos trata Glam Date («la app»: la web <a href="https://juanradomenech-tech.github.io/beauty-date/bd-7k2m9x/">de reservas</a> y la app para iPhone), para qué y qué derechos tienes. Glam Date sirve para reservar citas en las peluquerías (y barberías, centros de estética…) que se dan de alta en ella. Las condiciones del servicio están en las <a href="/bd-condiciones.html">condiciones de uso</a>.</p>
 
   <h2>1. Responsables</h2>
   <p><strong>De la app y de tu cuenta:</strong> Juan Ramón Doménech Casanova, NIF 21663949L, Omet, 3 · 03810 Benilloba (Alicante). Correo: <a href="mailto:juanra.domenech@gmail.com">juanra.domenech@gmail.com</a>.</p>
-  <p><strong>De tus citas en cada peluquería:</strong> la peluquería con la que reservas (su nombre, dirección y teléfono salen en la app). Ella decide cómo te atiende y qué apunta en tu ficha. Para esos datos, Beauty Date es su encargado del tratamiento: los guarda y los trata solo para dar el servicio de reservas, siguiendo sus instrucciones. Puedes ejercer tus derechos ante la peluquería o escribiéndonos, y se lo haremos llegar.</p>
+  <p><strong>De tus citas en cada peluquería:</strong> la peluquería con la que reservas (su nombre, dirección y teléfono salen en la app). Ella decide cómo te atiende y qué apunta en tu ficha. Para esos datos, Glam Date es su encargado del tratamiento: los guarda y los trata solo para dar el servicio de reservas, siguiendo sus instrucciones. Puedes ejercer tus derechos ante la peluquería o escribiéndonos, y se lo haremos llegar.</p>
 
   <h2>2. Qué datos tratamos</h2>
   <ul>
@@ -1507,7 +1507,7 @@ def bd_privacidad():
   <p>Los datos se guardan en la Unión Europea. Twilio, Apple y GitHub son empresas de Estados Unidos y pueden tratar algunos datos allí (por ejemplo, tu número para enviarte un SMS). Lo hacen con las garantías del RGPD: el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea.</p>
 
   <h2>6. Cuánto tiempo</h2>
-  <p>Mientras tengas cuenta. Puedes borrarla cuando quieras desde la app (Cuenta → «Borrar mi cuenta»): se borran al momento tu perfil, tus citas en todas las peluquerías, tu lista de peluquerías, tus favoritos y tus avisos. Aunque no la borres, los avisos se borran solos a los 90 días. Si una peluquería deja Beauty Date, sus datos y los de sus citas se borran.</p>
+  <p>Mientras tengas cuenta. Puedes borrarla cuando quieras desde la app (Cuenta → «Borrar mi cuenta»): se borran al momento tu perfil, tus citas en todas las peluquerías, tu lista de peluquerías, tus favoritos y tus avisos. Aunque no la borres, los avisos se borran solos a los 90 días. Si una peluquería deja Glam Date, sus datos y los de sus citas se borran.</p>
 
   <h2>7. Seguridad</h2>
   <p>La conexión va cifrada, cada persona solo puede ver sus propios datos (y cada peluquera, solo los de su peluquería) y el acceso a la cuenta exige un código enviado por SMS a tu móvil.</p>
@@ -1524,15 +1524,15 @@ def bd_privacidad():
 
 
 def bd_condiciones():
-    return pagina("Beauty Date · Condiciones de uso", "/bd-condiciones.html", """
-  <p>Estas condiciones regulan el uso de Beauty Date («la app»): la web <a href="https://juanradomenech-tech.github.io/beauty-date/bd-7k2m9x/">de reservas</a> y la app para iPhone. Al crear una cuenta o entrar con ella las aceptas. Cómo se tratan tus datos está en la <a href="/bd-privacidad.html">política de privacidad</a>.</p>
+    return pagina("Glam Date · Condiciones de uso", "/bd-condiciones.html", """
+  <p>Estas condiciones regulan el uso de Glam Date («la app»): la web <a href="https://juanradomenech-tech.github.io/beauty-date/bd-7k2m9x/">de reservas</a> y la app para iPhone. Al crear una cuenta o entrar con ella las aceptas. Cómo se tratan tus datos está en la <a href="/bd-privacidad.html">política de privacidad</a>.</p>
 
   <h2>1. Quién presta el servicio</h2>
   <p>Juan Ramón Doménech Casanova, NIF 21663949L, con domicilio en Omet, 3 · 03810 Benilloba (Alicante). Correo de contacto y soporte: <a href="mailto:juanra.domenech@gmail.com">juanra.domenech@gmail.com</a>.</p>
 
   <h2>2. Qué es la app</h2>
   <p>Una app para reservar citas en peluquerías, barberías y centros de estética. Buscas tu peluquería (o entras con su enlace o su QR), eliges uno o varios servicios (y, si quieres, productos que te preparan para ese día), el día y la hora, y la reserva queda confirmada al momento. Cada peluquera gestiona las citas de su peluquería desde su panel y puede cambiarlas o anularlas; si lo hace, te avisamos en la app o por SMS.</p>
-  <p>Beauty Date solo pone en contacto a la clienta con la peluquería: el servicio de peluquería lo presta cada peluquería, que es responsable de él, de sus precios y de sus promociones.</p>
+  <p>Glam Date solo pone en contacto a la clienta con la peluquería: el servicio de peluquería lo presta cada peluquería, que es responsable de él, de sus precios y de sus promociones.</p>
 
   <h2>3. Cuenta</h2>
   <ul>
@@ -1564,11 +1564,11 @@ def bd_condiciones():
   <p>Intentamos que la app funcione siempre, pero puede haber interrupciones por mantenimiento o fallos técnicos. El servicio de peluquería lo presta cada peluquería, que es responsable de él. No respondemos de daños indirectos derivados del uso de la app, salvo en los casos en que la ley no permita limitar esa responsabilidad.</p>
 
   <h2 id="peluquerias">8. Condiciones para peluquerías</h2>
-  <p>Si das de alta una peluquería (o una barbería, un centro de estética…) en Beauty Date, además de lo anterior:</p>
+  <p>Si das de alta una peluquería (o una barbería, un centro de estética…) en Glam Date, además de lo anterior:</p>
   <ul>
-    <li><strong>Alta y aprobación.</strong> Tienes que ser la titular de la peluquería o estar autorizada por ella, y los datos que pongas tienen que ser ciertos. La peluquería no sale en el buscador ni admite reservas hasta que Beauty Date la aprueba. Podemos pedirte que lo acredites y no aprobar, o poner en pausa, una peluquería con datos falsos, que suplante a otra o que incumpla estas condiciones; te avisaremos en la app y podrás escribirnos.</li>
+    <li><strong>Alta y aprobación.</strong> Tienes que ser la titular de la peluquería o estar autorizada por ella, y los datos que pongas tienen que ser ciertos. La peluquería no sale en el buscador ni admite reservas hasta que Glam Date la aprueba. Podemos pedirte que lo acredites y no aprobar, o poner en pausa, una peluquería con datos falsos, que suplante a otra o que incumpla estas condiciones; te avisaremos en la app y podrás escribirnos.</li>
     <li><strong>Tu servicio.</strong> Eres responsable de los servicios, precios, horarios, productos y promociones que publicas, de cumplirlos con tus clientas y de la normativa que te aplica como negocio (precios con IVA, información al consumidor, hojas de reclamaciones…).</li>
-    <li><strong>Datos de tus clientas.</strong> Eres responsable del tratamiento de los datos de tus clientas y de sus citas contigo. Beauty Date es tu encargado del tratamiento (artículo 28 del RGPD) y se compromete a: tratarlos solo para darte el servicio de reservas y avisos, y siguiendo tus instrucciones; mantenerlos en secreto y que solo accedan quienes lo necesiten; protegerlos con las medidas de seguridad descritas en la política de privacidad; usar solo los proveedores que allí se indican (Supabase, Twilio, Apple y GitHub), con las mismas obligaciones; ayudarte a atender los derechos de tus clientas y avisarte sin demora de cualquier fallo de seguridad que les afecte; y, si dejas Beauty Date, borrar sus datos o devolvértelos si lo pides antes. En las notas privadas de tus clientas no apuntes datos de salud ni otros datos sensibles salvo que sea imprescindible (por ejemplo, una alergia a un tinte).</li>
+    <li><strong>Datos de tus clientas.</strong> Eres responsable del tratamiento de los datos de tus clientas y de sus citas contigo. Glam Date es tu encargado del tratamiento (artículo 28 del RGPD) y se compromete a: tratarlos solo para darte el servicio de reservas y avisos, y siguiendo tus instrucciones; mantenerlos en secreto y que solo accedan quienes lo necesiten; protegerlos con las medidas de seguridad descritas en la política de privacidad; usar solo los proveedores que allí se indican (Supabase, Twilio, Apple y GitHub), con las mismas obligaciones; ayudarte a atender los derechos de tus clientas y avisarte sin demora de cualquier fallo de seguridad que les afecte; y, si dejas Glam Date, borrar sus datos o devolvértelos si lo pides antes. En las notas privadas de tus clientas no apuntes datos de salud ni otros datos sensibles salvo que sea imprescindible (por ejemplo, una alergia a un tinte).</li>
     <li><strong>Avisos por SMS.</strong> Los avisos y recordatorios a tus clientas sin la app del iPhone se envían por SMS en nombre de tu peluquería.</li>
     <li><strong>Baja.</strong> Puedes pedir la baja de tu peluquería cuando quieras escribiendo a <a href="mailto:juanra.domenech@gmail.com">juanra.domenech@gmail.com</a>.</li>
   </ul>
