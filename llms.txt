@@ -14,6 +14,7 @@ Concibo y diseño producto de software. Parto de un diagnóstico de cómo trabaj
 - [Personal Finance PRO](https://juanradomenech.com/personalfinance): Tu presupuesto, al ritmo de un mensaje. Apuntas «15 € en taxi» o haces una foto al ticket, y la IA lo coloca en su sitio.
 - [Personal Memory](https://juanradomenech.com/personalmemory): Que no se te olvide nada. Dictas «llamar al gestor el jueves por la tarde», o haces una foto a una carta, y la IA lo coloca en su día.
 - [QuedApp](https://juanradomenech.com/quedapp): Quedar con tus amig@s, sin mil mensajes. Propón fechas, cada uno marca las que le van bien y QuedApp elige la que más coincide.
+- [Glam Date](https://juanradomenech.com/glamdate): Reserva en tu peluquería, sin llamar. Reserva cita en tu peluquería, barbería o centro de estética: eliges servicios, día y hora y queda confirmada al momento.
 
 ## Contacto
 
