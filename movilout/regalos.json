@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-21",
+  "locales": [
+    {
+      "id": "prueba-movil-out",
+      "nombre": "Local de prueba Móvil Out",
+      "tipo": "Prueba",
+      "ciudad": "—",
+      "codigoHash": "c30b5aaef01967b290523758c5be97cbd905691716b515f07b38665f17836500",
+      "prueba": true,
+      "premios": [
+        {
+          "id": "postre",
+          "titulo": "Postre para la mesa (prueba)",
+          "detalle": "Solo para probar el canjeo",
+          "outs": 100,
+          "soloMesa": true
+        },
+        {
+          "id": "cafe",
+          "titulo": "Café gratis (prueba)",
+          "detalle": "Solo para probar el canjeo",
+          "outs": 50
+        }
+      ]
+    }
+  ]
+}
