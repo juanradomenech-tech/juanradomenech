@@ -1810,7 +1810,7 @@
       ],
       "para_quien": {
         "etiqueta": "Para quién es",
-        "titulo": "Para los negocios de glamour que dan cita",
+        "titulo": "Para los negocios con glamour que dan cita",
         "texto": "Glam Date es para reservar en peluquerías, barberías, centros de estética y salones de uñas, y para que ellos lleven su agenda sin estar pendientes del teléfono.",
         "si": [
           "Peluquerías, barberías, centros de estética y uñas",
@@ -1824,12 +1824,12 @@
       },
       "precio_titulo": "Precio",
       "precio_h2": "Gratis",
-      "precio_texto": "Reservar es gratis y sin anuncios: entras con tu número de móvil y un código por SMS, sin contraseñas. Los servicios y los productos se pagan en la peluquería. ¿Tienes una peluquería? Durante el lanzamiento también es gratis para ti: dala de alta desde la propia app.",
+      "precio_texto": "Reservar es gratis y sin anuncios: entras con tu número de móvil y un código por SMS, sin contraseñas. Los servicios y los productos se pagan en la peluquería o un porcentaje en la reserva, tú eliges. ¿Tienes una peluquería? Durante el lanzamiento también es gratis para ti: dala de alta desde la propia app.",
       "cta": "Reservar desde la web",
       "cta_url": "https://juanradomenech-tech.github.io/beauty-date/bd-7k2m9x/",
       "app_store": "https://apps.apple.com/es/app/id6847127063",
       "apple_app_id": "6847127063",
-      "tiendas": "Con Android, reserva desde la web.",
+      "tiendas": "Con Android, muy pronto; mientras, reserva desde la web.",
       "aviso": "Las capturas usan datos de ejemplo.",
       "enlaces_precio": [
         [
