@@ -1747,9 +1747,9 @@
     },
     "glamdate": {
       "publicar": true,
-      "indexar": false,
+      "indexar": true,
       "ruta": "glamdate.html",
-      "menu": "",
+      "menu": "Glam Date",
       "etiqueta": "App · Gratis · iPhone y web",
       "nombre": "Glam Date",
       "lema": "Reserva en tu peluquería, sin llamar.",
@@ -1827,7 +1827,9 @@
       "precio_texto": "Reservar es gratis y sin anuncios: entras con tu número de móvil y un código por SMS, sin contraseñas. Los servicios y los productos se pagan en la peluquería. ¿Tienes una peluquería? Durante el lanzamiento también es gratis para ti: dala de alta desde la propia app.",
       "cta": "Reservar desde la web",
       "cta_url": "https://juanradomenech-tech.github.io/beauty-date/bd-7k2m9x/",
-      "tiendas": "Muy pronto en el App Store para iPhone.",
+      "app_store": "https://apps.apple.com/es/app/id6847127063",
+      "apple_app_id": "6847127063",
+      "tiendas": "Con Android, reserva desde la web.",
       "aviso": "Las capturas usan datos de ejemplo.",
       "enlaces_precio": [
         [
