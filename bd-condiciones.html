@@ -69,7 +69,8 @@
 
   <h2>5. Precios, promociones y pagos</h2>
   <ul>
-    <li>La app es gratuita. No hay pagos dentro de la app: los servicios y los productos se pagan en la peluquería.</li>
+    <li>Para las clientas, la app es gratuita. Los servicios y los productos se pagan en el centro.</li>
+    <li id="senal"><strong>Señal al reservar.</strong> Algunos centros piden pagar con tarjeta una parte del precio al reservar (el porcentaje sale antes de confirmar). El pago se hace en Stripe y el dinero va directamente a la cuenta del centro; Glam Date no se queda nada. La reserva espera el pago unos 30 minutos: si no se paga, se anula sola. Si cancelas en el plazo permitido, o si el centro rechaza, anula o elimina la cita, te devolvemos la señal entera a la misma tarjeta (tarda unos días en verse). Si no te presentas o cancelas fuera de plazo, el centro se queda la señal. El resto del precio se paga en el centro.</li>
     <li>Los descuentos, packs y cupones se aplican según sus condiciones (fechas, servicios a los que se aplican, usos máximos). Si a algo le corresponden dos descuentos, se aplica el mejor. Un cupón no se puede cambiar por dinero.</li>
     <li>Los productos se reservan para recogerlos en tu cita y dependen de que haya existencias.</li>
   </ul>
@@ -80,14 +81,15 @@
   <h2>7. Disponibilidad y responsabilidad</h2>
   <p>Intentamos que la app funcione siempre, pero puede haber interrupciones por mantenimiento o fallos técnicos. El servicio de peluquería lo presta cada peluquería, que es responsable de él. No respondemos de daños indirectos derivados del uso de la app, salvo en los casos en que la ley no permita limitar esa responsabilidad.</p>
 
-  <h2 id="peluquerias">8. Condiciones para peluquerías</h2>
+  <h2 id="peluquerias">8. Condiciones para centros (peluquerías, barberías y centros de belleza)</h2>
   <p>Si das de alta una peluquería (o una barbería, un centro de estética…) en Glam Date, además de lo anterior:</p>
   <ul>
     <li><strong>Alta y aprobación.</strong> Tienes que ser la titular de la peluquería o estar autorizada por ella, y los datos que pongas tienen que ser ciertos. La peluquería no sale en el buscador ni admite reservas hasta que Glam Date la aprueba. Podemos pedirte que lo acredites y no aprobar, o poner en pausa, una peluquería con datos falsos, que suplante a otra o que incumpla estas condiciones; te avisaremos en la app y podrás escribirnos.</li>
     <li><strong>Tu servicio.</strong> Eres responsable de los servicios, precios, horarios, productos y promociones que publicas, de cumplirlos con tus clientas y de la normativa que te aplica como negocio (precios con IVA, información al consumidor, hojas de reclamaciones…).</li>
-    <li><strong>Datos de tus clientas.</strong> Eres responsable del tratamiento de los datos de tus clientas y de sus citas contigo. Glam Date es tu encargado del tratamiento (artículo 28 del RGPD) y se compromete a: tratarlos solo para darte el servicio de reservas y avisos, y siguiendo tus instrucciones; mantenerlos en secreto y que solo accedan quienes lo necesiten; protegerlos con las medidas de seguridad descritas en la política de privacidad; usar solo los proveedores que allí se indican (Supabase, Twilio, Apple y GitHub), con las mismas obligaciones; ayudarte a atender los derechos de tus clientas y avisarte sin demora de cualquier fallo de seguridad que les afecte; y, si dejas Glam Date, borrar sus datos o devolvértelos si lo pides antes. En las notas privadas de tus clientas no apuntes datos de salud ni otros datos sensibles salvo que sea imprescindible (por ejemplo, una alergia a un tinte).</li>
+    <li><strong>Datos de tus clientas.</strong> Eres responsable del tratamiento de los datos de tus clientas y de sus citas contigo. Glam Date es tu encargado del tratamiento (artículo 28 del RGPD) y se compromete a: tratarlos solo para darte el servicio de reservas y avisos, y siguiendo tus instrucciones; mantenerlos en secreto y que solo accedan quienes lo necesiten; protegerlos con las medidas de seguridad descritas en la política de privacidad; usar solo los proveedores que allí se indican (Supabase, Twilio, Apple, GitHub y, si pides señal, Stripe), con las mismas obligaciones; ayudarte a atender los derechos de tus clientas y avisarte sin demora de cualquier fallo de seguridad que les afecte; y, si dejas Glam Date, borrar sus datos o devolvértelos si lo pides antes. En las notas privadas de tus clientas no apuntes datos de salud ni otros datos sensibles salvo que sea imprescindible (por ejemplo, una alergia a un tinte).</li>
+    <li><strong>Señal con Stripe (opcional).</strong> Puedes pedir una señal al reservar conectando tu propia cuenta de Stripe y eligiendo el porcentaje. Los cobros van a tu cuenta de Stripe, eres tú quien cobra y pagas las comisiones de Stripe según tu contrato con Stripe; Glam Date no cobra comisión. Te comprometes a respetar las reglas de devolución del punto 5 (Glam Date hace las devoluciones automáticamente desde tu cuenta cuando corresponde) y a no pedir señales por servicios que no vayas a prestar.</li>
     <li><strong>Avisos por SMS.</strong> Los avisos y recordatorios a tus clientas sin la app del iPhone se envían por SMS en nombre de tu peluquería.</li>
-    <li><strong>Precio.</strong> Durante el lanzamiento, Glam Date es gratis para las peluquerías. Si pasa a ser de pago, te avisaremos en la app y por correo o SMS con al menos 30 días de antelación, con el precio y cómo pagarlo; nada se cobrará sin que lo aceptes, y si no quieres continuar podrás darte de baja sin coste.</li>
+    <li id="suscripcion"><strong>Precio: suscripción «Glam Date para centros».</strong> Cada centro tiene 3 meses gratis desde su alta. Después, para seguir recibiendo reservas nuevas de clientas, hace falta la suscripción mensual de 14,99 € (IVA incluido), que se contrata dentro de la app del iPhone con tu cuenta de Apple (Panel → Ajustes → «Tu suscripción»). El pago lo cobra Apple al confirmar la compra y se renueva solo cada mes salvo que la canceles al menos 24 horas antes de que acabe el periodo, desde los ajustes de tu cuenta de Apple; los cobros, renovaciones y reembolsos siguen las condiciones de Apple (<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">licencia de uso estándar de Apple</a>). Sin suscripción activa, tus citas y tus datos se mantienen y puedes seguir gestionándolas, pero el centro no admite reservas nuevas de clientas hasta que la contrates. Si cambiamos el precio, te avisaremos con al menos 30 días de antelación y Apple te pedirá que lo aceptes cuando corresponda.</li>
     <li><strong>Baja.</strong> Puedes pedir la baja de tu peluquería cuando quieras escribiendo a <a href="mailto:juanra.domenech@gmail.com">juanra.domenech@gmail.com</a>.</li>
   </ul>
 
@@ -95,7 +97,7 @@
   <p>Si las cambiamos de forma importante, te avisaremos en la app antes de que se apliquen.</p>
 
   <h2>10. Ley aplicable</h2>
-  <p>Se aplica la ley española. Si eres consumidor, puedes reclamar ante los juzgados de tu domicilio. Última actualización: 17 de diciembre de 2026.</p>
+  <p>Se aplica la ley española. Si eres consumidor, puedes reclamar ante los juzgados de tu domicilio.</p>
 
   <p class="fecha">Última actualización: 21 de diciembre de 2026.</p>
 </main>
