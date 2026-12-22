@@ -1,11 +1,11 @@
 {
   "anio": 2026,
-  "hasta": "2026-12-20T10:33:06",
+  "hasta": "2026-12-22T15:09:30",
   "ids_contados_ultimo_dia": [
-    "21408363020"
+    "21433011520"
   ],
-  "metros": 9695334.599999998,
-  "segundos": 1385491,
-  "desnivel": 188706,
-  "salidas": 258
+  "metros": 9725713.399999999,
+  "segundos": 1390304,
+  "desnivel": 189409,
+  "salidas": 259
 }
