@@ -270,3 +270,64 @@
   document.addEventListener("visibilitychange", function () { if (document.hidden && !v.muted) { v.muted = true; } else if (!document.hidden) { aplicar(); } });
   boton();
 })();
+
+/* Navidad: copos de nieve y «Merry Christmas» hasta el 1 de enero incluido (se quita solo) */
+(function () {
+  var hoy = new Date(), m = hoy.getMonth(), d = hoy.getDate();
+  if (!((m === 11 && d >= 1) || (m === 0 && d <= 1))) return;
+  var quieto = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Rótulo bajo la cabecera */
+  var r = document.createElement("div");
+  r.setAttribute("role", "note");
+  r.style.cssText = "position:fixed;top:calc(var(--header-h) + 10px);left:50%;transform:translateX(-50%);z-index:45;display:flex;align-items:center;gap:12px;padding:8px 10px 8px 18px;background:rgba(0,0,0,.72);border:1px solid rgba(255,255,255,.14);border-radius:999px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-family:var(--font-condensed);font-weight:700;font-size:14px;letter-spacing:5px;text-transform:uppercase;color:#fff;white-space:nowrap;opacity:0;transition:opacity .8s;pointer-events:auto";
+  r.innerHTML = '<span aria-hidden="true" style="color:var(--orange);font-size:16px;letter-spacing:0">❄</span>Merry Christmas'
+    + '<button type="button" aria-label="Cerrar" style="border:0;background:none;color:rgba(255,255,255,.5);font-size:18px;line-height:1;cursor:pointer;padding:0 4px">×</button>';
+  var cerrado = false;
+  try { cerrado = sessionStorage.getItem("jd-navidad") === "1"; } catch (e) {}
+  if (!cerrado) {
+    document.body.appendChild(r);
+    requestAnimationFrame(function () { r.style.opacity = "1"; });
+    r.querySelector("button").addEventListener("click", function () {
+      r.style.opacity = "0";
+      setTimeout(function () { r.remove(); }, 800);
+      try { sessionStorage.setItem("jd-navidad", "1"); } catch (e) {}
+    });
+  }
+
+  /* Copos de nieve */
+  if (quieto) return;
+  var c = document.createElement("canvas");
+  c.setAttribute("aria-hidden", "true");
+  c.style.cssText = "position:fixed;inset:0;width:100%;height:100%;z-index:44;pointer-events:none";
+  document.body.appendChild(c);
+  var ctx = c.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 2), W, H, copos = [];
+  function medir() {
+    W = window.innerWidth; H = window.innerHeight;
+    c.width = W * dpr; c.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = Math.round(Math.min(110, W * H / 14000));
+    while (copos.length < n) copos.push(nuevo(true));
+    copos.length = n;
+  }
+  function nuevo(enPantalla) {
+    var r = 0.8 + Math.pow(Math.random(), 2) * 3;
+    return { x: Math.random() * W, y: enPantalla ? Math.random() * H : -10, r: r, v: 0.3 + r * 0.25, f: Math.random() * 6.28, a: 0.35 + Math.random() * 0.55 };
+  }
+  var antes = performance.now();
+  function paso(t) {
+    var dt = Math.min(50, t - antes) / 16.7; antes = t;
+    ctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < copos.length; i++) {
+      var p = copos[i];
+      p.f += 0.01 * dt; p.y += p.v * dt; p.x += Math.sin(p.f) * 0.35 * dt;
+      if (p.y > H + 10) copos[i] = p = nuevo(false);
+      ctx.globalAlpha = p.a; ctx.fillStyle = "#fff";
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.2832); ctx.fill();
+    }
+    if (!document.hidden) requestAnimationFrame(paso);
+  }
+  medir();
+  window.addEventListener("resize", medir);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) { antes = performance.now(); requestAnimationFrame(paso); } });
+  requestAnimationFrame(paso);
+})();
