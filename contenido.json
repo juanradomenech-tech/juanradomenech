@@ -1843,6 +1843,99 @@
       ],
       "cta_asunto": "Glam Date",
       "cta_cuerpo": ""
+    },
+    "tudons": {
+      "publicar": true,
+      "indexar": false,
+      "ruta": "tudons.html",
+      "menu": "",
+      "etiqueta": "App · En pruebas · iPhone y web",
+      "nombre": "Tudons",
+      "lema": "Prepara tu marcha, vívela y analízala.",
+      "entradilla": "Para ciclistas aficionados. Subes el recorrido, pones tu objetivo y sabes a qué hora pasas por cada sitio. El día de la marcha, los tuyos te siguen en directo. Y al volver, ves cómo ha ido.",
+      "descripcion": "App para ciclistas aficionados: prepara tu marcha con el GPX, deja que los tuyos te sigan en directo y analiza vatios, pulso y puertos. En pruebas.",
+      "captura_principal": {
+        "src": "media/apps/tu-tres.webp",
+        "alt": "Tres pantallas de Tudons: el perfil del recorrido con sus puntos, el aviso de diferencia con el objetivo en pleno directo y el análisis de una salida",
+        "ancho": 1600,
+        "alto": 867
+      },
+      "pregunta": {
+        "titulo": "¿Por dónde vas?",
+        "texto": "Es lo que se pregunta quien te espera en la cuneta con el bidón. Y tú, en mitad del puerto, te preguntas si vas bien de tiempo. Tudons responde a los dos: a ellos les enseña dónde estás y a qué hora llegas, y a ti, cuánto vas por delante o por detrás de tu objetivo."
+      },
+      "funciones_titulo": "Antes, durante y después de la marcha",
+      "funciones": [
+        {
+          "titulo": "Tu recorrido, punto por punto",
+          "texto": "Sube el GPX y verás el perfil, los puertos y la pendiente de cada tramo. Añade avituallamientos, controles y cortes, o busca los pueblos y puertos por los que pasas."
+        },
+        {
+          "titulo": "Tu hora de paso",
+          "texto": "Pon tu tiempo objetivo y Tudons lo reparte según la pendiente. Sabes a qué hora tocas cada punto y con cuánto margen llegas a los cortes."
+        },
+        {
+          "titulo": "Te siguen en directo",
+          "texto": "Invita por WhatsApp o SMS. Quien te sigue ve por dónde vas y a qué hora llegas, sin instalar nada: abre el enlace y entra con su móvil."
+        },
+        {
+          "titulo": "Avisos y chat",
+          "texto": "Al pasar por cada punto, Tudons te dice la diferencia con tu objetivo y se lo cuenta al grupo. Los tuyos te escriben y tú respondes con un toque."
+        },
+        {
+          "titulo": "Qué has hecho en cada salida",
+          "texto": "Importa el archivo FIT o GPX de tu ciclocomputador: vatios, pulso, cadencia, zonas y tus mejores marcas. Y cada puerto, comparado con tus subidas anteriores."
+        },
+        {
+          "titulo": "Cómo llega tu cuerpo",
+          "texto": "Sueño, pulso en reposo y VO₂ máx de tu Apple Watch, y la recuperación de WHOOP, junto a tu carga de entrenamiento. Es orientativo: no es un consejo médico."
+        }
+      ],
+      "capturas": [
+        {
+          "src": "media/apps/tu-seguir.webp",
+          "alt": "Lo que ve quien te sigue en Tudons: la hora prevista de llegada, los kilómetros recorridos y el chat con los avisos de paso",
+          "ancho": 1200,
+          "alto": 666,
+          "pie": "Quien te sigue ve por dónde vas, a qué hora llegas y el chat."
+        },
+        {
+          "src": "media/apps/tu-noche.webp",
+          "alt": "Gráfico de una noche en Tudons, con las fases de sueño minuto a minuto y la duración de cada una",
+          "ancho": 585,
+          "alto": 1050,
+          "pie": "Tu noche, minuto a minuto, con el Apple Watch."
+        }
+      ],
+      "para_quien": {
+        "etiqueta": "Para quién es",
+        "titulo": "Para quien se pone un dorsal, o un reto",
+        "texto": "La hago porque la necesito: soy ciclista aficionado y quería tener la preparación, el día de la marcha y el análisis en el mismo sitio.",
+        "si": [
+          "Cicloturistas que preparan marchas y retos propios",
+          "Familia y amigos que quieren saber por dónde vas",
+          "Quien graba con un ciclocomputador, con potenciómetro o sin él"
+        ],
+        "no": [
+          "Navegar giro a giro: para eso, tu ciclocomputador",
+          "Diagnósticos médicos ni planes de un entrenador"
+        ]
+      },
+      "precio_titulo": "Estado",
+      "precio_h2": "En pruebas",
+      "precio_texto": "La web ya funciona y la app de iPhone está en fase de prueba. Puedes ver cómo es sin registrarte, con recorridos de ejemplo.",
+      "cta": "Ver Tudons en la web",
+      "cta_url": "https://tudons.juanradomenech.com/",
+      "tiendas": "La app de iPhone llegará al App Store cuando terminen las pruebas.",
+      "aviso": "Las capturas usan datos de ejemplo.",
+      "enlaces_precio": [
+        [
+          "Condiciones y privacidad",
+          "https://tudons.juanradomenech.com/#/legal"
+        ]
+      ],
+      "cta_asunto": "Tudons",
+      "cta_cuerpo": ""
     }
   }
 }
