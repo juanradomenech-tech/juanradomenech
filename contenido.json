@@ -1855,7 +1855,7 @@
       "entradilla": "Para ciclistas aficionados. Eliges la fecha de tu marcha y Tudons te dice qué entrenar cada día para llegar en tu mejor momento. Después te la prepara kilómetro a kilómetro, deja que los tuyos te sigan en directo y te explica cómo ha ido.",
       "descripcion": "App para ciclistas aficionados: plan para llegar en forma a tu marcha, recorrido hora a hora, qué comer y beber, seguimiento en directo y análisis.",
       "captura_principal": {
-        "src": "media/apps/tu-tres.webp",
+        "src": "media/apps/tu-tres-2.webp",
         "alt": "Tres pantallas de Tudons: lo que toca entrenar hoy para llegar al pico de forma, el perfil de una marcha con la hora de beber y de comer y el tiempo de cada tramo, y lo que supuso una salida en la preparación",
         "ancho": 1600,
         "alto": 867
@@ -1919,14 +1919,14 @@
           "pie": "Qué comer y beber, antes y durante."
         },
         {
-          "src": "media/apps/tu-seguir.webp",
+          "src": "media/apps/tu-seguir-2.webp",
           "alt": "Lo que ve quien te sigue en Tudons: la hora prevista de llegada, los kilómetros recorridos y el chat con los avisos de paso",
           "ancho": 1200,
           "alto": 666,
           "pie": "Quien te sigue ve por dónde vas, a qué hora llegas y el chat."
         },
         {
-          "src": "media/apps/tu-noche.webp",
+          "src": "media/apps/tu-noche-2.webp",
           "alt": "Gráfico de una noche en Tudons, con las fases de sueño minuto a minuto y la duración de cada una",
           "ancho": 585,
           "alto": 1050,
