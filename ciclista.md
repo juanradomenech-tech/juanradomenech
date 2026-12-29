@@ -15,12 +15,12 @@ La bici no me quita tiempo de trabajo. Me lo devuelve mejor aprovechado.
 
 ## Temporada
 
-- **9.965 km** recorridos en 2026
-- **194.313 m** de desnivel positivo: más de 21 veces el Everest
-- **265** salidas en bici este año
-- **396 h** pedaleando en 2026
+- **9.988 km** recorridos en 2026
+- **194.814 m** de desnivel positivo: más de 22 veces el Everest
+- **266** salidas en bici este año
+- **397 h** pedaleando en 2026
 
-Datos de Strava del 1 de enero al 28 de diciembre de 2026.
+Datos de Strava del 1 de enero al 29 de diciembre de 2026.
 
 ## Rumbo al Mundial
 
@@ -38,11 +38,11 @@ Datos de Strava del 1 de enero al 28 de diciembre de 2026.
 
 ## Últimas salidas
 
+- 29 dic 2026 · [Test App Tudons - Día 2](https://www.strava.com/activities/21508755014): 23,0 km, 501 m de desnivel, 54 min, 25,4 km/h de media
 - 28 dic 2026 · [Tudons App Test](https://www.strava.com/activities/21496219497): 30,3 km, 664 m de desnivel, 1 h 16 min, 23,9 km/h de media
 - 27 dic 2026 · [New Postureo 🚴🏻‍♂️!](https://www.strava.com/activities/21484624395): 37,1 km, 811 m de desnivel, 1 h 31 min, 24,4 km/h de media
-- 26 dic 2026 · [Uf!](https://www.strava.com/activities/21471496322): 47,7 km, 932 m de desnivel, 1 h 55 min, 24,9 km/h de media
 
-Fuente: Strava, consultado el 28 de diciembre de 2026.
+Fuente: Strava, consultado el 29 de diciembre de 2026.
 
 ## Marcas con las que ruedo
 
