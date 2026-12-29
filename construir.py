@@ -899,6 +899,17 @@ def app_pagina(clave):
   </div>
 </section>
 ''' if pg else "")
+    # «razones» (opcional): por qué fiarse de lo que dice la app, argumento a argumento
+    rz = a.get("razones")
+    razones = (f'''<section class="parte app-razones" aria-labelledby="t-razones">
+  <div class="wrap">
+    <span class="etiqueta">{e(rz["etiqueta"])}</span>
+    <h2 class="titulo aparece" id="t-razones">{e(rz["titulo"])}</h2>
+    <p class="app-para-texto aparece">{e(rz["texto"])}</p>
+    <ul class="app-funciones">{"".join(f"<li class='aparece'><h3>{e(x['titulo'])}</h3><p>{e(x['texto'])}</p></li>" for x in rz["lista"])}</ul>
+  </div>
+</section>
+''' if rz else "")
     pq = a.get("para_quien")
     para_quien = (f'''<section class="parte app-para" aria-labelledby="t-para">
   <div class="wrap">
@@ -936,7 +947,7 @@ def app_pagina(clave):
     <div class="app-capturas">{capturas}</div>
   </div>
 </section>
-{para_quien}<section class="parte app-precio" aria-labelledby="t-precio">
+{razones}{para_quien}<section class="parte app-precio" aria-labelledby="t-precio">
   <div class="wrap app-precio-caja aparece">
     <div><span class="etiqueta">{e(a["precio_titulo"])}</span>
       <h2 class="titulo" id="t-precio">{e(a.get("precio_h2", "Sé de los primeros"))}</h2>
