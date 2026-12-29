@@ -869,22 +869,22 @@
     "revisar": true,
     "cifras": [
       {
-        "numero": "9.965",
+        "numero": "9.988",
         "sufijo": "km",
         "texto": "recorridos en 2026"
       },
       {
-        "numero": "194.313",
+        "numero": "194.814",
         "sufijo": "m",
-        "texto": "de desnivel positivo: más de 21 veces el Everest"
+        "texto": "de desnivel positivo: más de 22 veces el Everest"
       },
       {
-        "numero": "265",
+        "numero": "266",
         "sufijo": "",
         "texto": "salidas en bici este año"
       },
       {
-        "numero": "396",
+        "numero": "397",
         "sufijo": "h",
         "texto": "pedaleando en 2026"
       }
@@ -1008,9 +1008,18 @@
         "foto": ""
       }
     ],
-    "cifras_nota": "Datos de Strava del 1 de enero al 28 de diciembre de 2026.",
+    "cifras_nota": "Datos de Strava del 1 de enero al 29 de diciembre de 2026.",
     "ultimas_titulo": "Últimas salidas",
     "ultimas": [
+      {
+        "fecha": "29 dic 2026",
+        "nombre": "Test App Tudons - Día 2",
+        "km": "23,0",
+        "desnivel": "501",
+        "tiempo": "54 min",
+        "velocidad": "25,4",
+        "url": "https://www.strava.com/activities/21508755014"
+      },
       {
         "fecha": "28 dic 2026",
         "nombre": "Tudons App Test",
@@ -1028,19 +1037,10 @@
         "tiempo": "1 h 31 min",
         "velocidad": "24,4",
         "url": "https://www.strava.com/activities/21484624395"
-      },
-      {
-        "fecha": "26 dic 2026",
-        "nombre": "Uf!",
-        "km": "47,7",
-        "desnivel": "932",
-        "tiempo": "1 h 55 min",
-        "velocidad": "24,9",
-        "url": "https://www.strava.com/activities/21471496322"
       }
     ],
     "retos_titulo": "Marchas de 2026",
-    "datos_strava": "Fuente: Strava, consultado el 28 de diciembre de 2026.",
+    "datos_strava": "Fuente: Strava, consultado el 29 de diciembre de 2026.",
     "video_contacto": {
       "mp4": "media/video/rodillos.mp4",
       "poster": "media/video/rodillos.webp"
@@ -1250,7 +1250,7 @@
           "marcha",
           "marchas"
         ],
-        "texto": "La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 9.965 km y 194.313 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.",
+        "texto": "La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 9.988 km y 194.814 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.",
         "enlace": {
           "texto": "Ver la página Ciclista",
           "url": "/ciclista.html"
