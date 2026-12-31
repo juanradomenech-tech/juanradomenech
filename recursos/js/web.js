@@ -332,12 +332,12 @@
   requestAnimationFrame(paso);
 })();
 
-/* Año nuevo en la portada: globos dorados «2027» que se inflan, confeti y el logo que salta (31 dic – 4 ene) */
+/* Año nuevo en la portada: globos dorados «2027» que se inflan, confeti y el logo que salta (31 dic – 3 ene) */
 (function () {
   var portada = document.querySelector(".portada");
   if (!portada) return;
   var hoy = new Date(), m = hoy.getMonth(), d = hoy.getDate();
-  if (!((m === 11 && d >= 31) || (m === 0 && d <= 4)) && !/[?&]anonuevo/.test(location.search)) return;
+  if (!((m === 11 && d >= 31) || (m === 0 && d <= 3)) && !/[?&]anonuevo/.test(location.search)) return;
   var ano = m === 11 ? hoy.getFullYear() + 1 : hoy.getFullYear();
   var quieto = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -487,12 +487,12 @@
   if (logo) logo.addEventListener("mouseenter", repetir);
 })();
 
-/* Reyes en la portada: la estrella de Oriente cruza el cielo, tres coronas doradas y lluvia de regalos (5 y 6 de enero) */
+/* Reyes en la portada: la estrella de Oriente cruza el cielo, tres coronas doradas y lluvia de regalos (4 al 6 de enero) */
 (function () {
   var portada = document.querySelector(".portada");
   if (!portada) return;
   var hoy = new Date(), m = hoy.getMonth(), d = hoy.getDate();
-  if (!(m === 0 && d >= 5 && d <= 6) && !/[?&]reyes/.test(location.search)) return;
+  if (!(m === 0 && d >= 4 && d <= 6) && !/[?&]reyes/.test(location.search)) return;
   var quieto = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   var css = document.createElement("style");
