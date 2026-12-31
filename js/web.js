@@ -331,3 +331,158 @@
   document.addEventListener("visibilitychange", function () { if (!document.hidden) { antes = performance.now(); requestAnimationFrame(paso); } });
   requestAnimationFrame(paso);
 })();
+
+/* Año nuevo en la portada: globos dorados «2027» que se inflan, confeti y el logo que salta (31 dic – 4 ene) */
+(function () {
+  var portada = document.querySelector(".portada");
+  if (!portada) return;
+  var hoy = new Date(), m = hoy.getMonth(), d = hoy.getDate();
+  if (!((m === 11 && d >= 31) || (m === 0 && d <= 4)) && !/[?&]anonuevo/.test(location.search)) return;
+  var ano = m === 11 ? hoy.getFullYear() + 1 : hoy.getFullYear();
+  var quieto = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  var css = document.createElement("style");
+  css.textContent =
+    ".globos{position:absolute;left:50%;top:50%;z-index:6;display:flex;gap:clamp(2px,.6vw,8px);transform:translate(-50%,-62%);cursor:pointer;-webkit-tap-highlight-color:transparent;filter:drop-shadow(0 18px 24px rgba(0,0,0,.55))}" +
+    ".globo{width:clamp(50px,7.4vw,104px);transform-origin:50% 92%;transform:scale(.08) translateY(80px);opacity:0}" +
+    ".globo svg{display:block;width:100%;height:auto;overflow:visible}" +
+    ".globos.vivo .globo{animation:globo-inflar .9s cubic-bezier(.34,1.56,.64,1) forwards,globo-flotar 3.2s ease-in-out infinite;animation-delay:var(--r),calc(var(--r) + .9s)}" +
+    ".globos.desinflar .globo{animation:globo-desinflar .35s ease-in forwards;animation-delay:calc(var(--r) / 3)}" +
+    "@keyframes globo-inflar{0%{transform:scale(.08) translateY(80px) rotate(var(--g));opacity:0}35%{opacity:1}100%{transform:scale(1) translateY(0) rotate(var(--g));opacity:1}}" +
+    "@keyframes globo-flotar{0%,100%{transform:translateY(0) rotate(var(--g))}50%{transform:translateY(-9px) rotate(calc(var(--g) * -1))}}" +
+    "@keyframes globo-desinflar{to{transform:scale(.06) translateY(60px) rotate(var(--g));opacity:0}}" +
+    ".globos-rotulo{position:absolute;left:50%;top:calc(100% + 14px);transform:translateX(-50%);white-space:nowrap;font-family:var(--font-condensed);font-weight:700;font-size:clamp(13px,1.2vw,16px);letter-spacing:6px;text-transform:uppercase;color:#fff;opacity:0;transition:opacity .6s .9s;text-shadow:0 2px 12px rgba(0,0,0,.8)}" +
+    ".globos.vivo .globos-rotulo{opacity:1}" +
+    ".logo-nombre .salta{font-weight:inherit;display:inline-block;transition:transform .5s cubic-bezier(.34,1.56,.64,1)}" +
+    "@media (max-width:760px){.globos{top:calc(var(--header-h) + 118px);transform:translate(-50%,0)}.globo{width:12vw}.globos-rotulo{top:calc(100% + 8px)}}";
+  document.head.appendChild(css);
+
+  /* Números en forma de globo de papel dorado: trazo grueso redondeado + brillo */
+  var trazos = {
+    "0": "M50 22 C22 22 20 52 20 70 C20 90 24 118 50 118 C76 118 80 90 80 70 C80 52 78 22 50 22 Z",
+    "1": "M32 40 L56 22 L56 118",
+    "2": "M20 46 C20 16 80 14 80 44 C80 68 42 86 22 118 L82 118",
+    "3": "M22 32 C40 14 80 18 78 46 C76 66 52 68 46 68 C60 68 82 74 80 96 C78 122 36 124 20 106",
+    "4": "M64 118 L64 22 L18 88 L86 88",
+    "5": "M78 22 L28 22 L24 64 C44 54 80 56 80 88 C80 120 36 124 20 104",
+    "6": "M74 26 C40 16 20 46 20 80 C20 106 34 118 50 118 C70 118 80 104 80 86 C80 66 66 56 50 56 C36 56 24 64 21 78",
+    "7": "M18 22 L84 22 L44 118",
+    "8": "M50 68 C30 68 24 56 24 44 C24 28 36 20 50 20 C64 20 76 28 76 44 C76 56 70 68 50 68 C30 68 20 80 20 94 C20 110 34 120 50 120 C66 120 80 110 80 94 C80 80 70 68 50 68 Z",
+    "9": "M79 62 C76 76 64 84 50 84 C34 84 20 74 20 54 C20 34 34 22 50 22 C68 22 80 36 80 58 C80 92 62 118 26 114"
+  };
+  var n = 0;
+  function globo(c) {
+    var id = "gl" + (n++), p = trazos[c];
+    return '<svg viewBox="0 0 100 140" aria-hidden="true"><defs>' +
+      '<linearGradient id="' + id + '" x1="0" y1="0" x2=".35" y2="1">' +
+      '<stop offset="0" stop-color="#fff3c4"/><stop offset=".22" stop-color="#f3c75a"/><stop offset=".5" stop-color="#c98d1e"/>' +
+      '<stop offset=".72" stop-color="#f1c45a"/><stop offset="1" stop-color="#8d5a0c"/></linearGradient></defs>' +
+      '<path d="' + p + '" fill="none" stroke="#6f4608" stroke-width="35" stroke-linecap="round" stroke-linejoin="round"/>' +
+      '<path d="' + p + '" fill="none" stroke="url(#' + id + ')" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/>' +
+      '<path d="' + p + '" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" transform="translate(-3 -4)"/>' +
+      '<path d="' + p + '" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 26" transform="translate(-7 -8)"/>' +
+      '</svg>';
+  }
+
+  var caja = document.createElement("div");
+  caja.className = "globos";
+  caja.setAttribute("role", "img");
+  caja.setAttribute("aria-label", "Feliz " + ano);
+  String(ano).split("").forEach(function (c, i) {
+    var g = document.createElement("div");
+    g.className = "globo";
+    g.style.setProperty("--r", (i * 0.12) + "s");
+    g.style.setProperty("--g", ([-6, 4, -3, 7][i % 4]) + "deg");
+    g.innerHTML = globo(c);
+    caja.appendChild(g);
+  });
+  var rot = document.createElement("div");
+  rot.className = "globos-rotulo";
+  rot.textContent = "Feliz " + ano;
+  caja.appendChild(rot);
+  if (getComputedStyle(portada).position === "static") portada.style.position = "relative";
+  portada.appendChild(caja);
+
+  /* Letras del logo, para que salten */
+  var nombre = document.querySelector(".logo-nombre"), letras = [];
+  if (nombre && !quieto) {
+    (function envolver(nodo) {
+      Array.prototype.slice.call(nodo.childNodes).forEach(function (h) {
+        if (h.nodeType === 3) {
+          var f = document.createDocumentFragment();
+          h.textContent.split("").forEach(function (ch) {
+            var s = document.createElement("span");
+            s.className = "salta"; s.textContent = ch;
+            if (ch === " ") s.style.width = ".28em";
+            f.appendChild(s); letras.push(s);
+          });
+          nodo.replaceChild(f, h);
+        } else if (h.nodeType === 1) envolver(h);
+      });
+    })(nombre);
+  }
+  function saltar() {
+    letras.forEach(function (s, i) {
+      setTimeout(function () {
+        s.style.transform = "translateY(-" + (4 + Math.random() * 6) + "px) rotate(" + (Math.random() * 24 - 12) + "deg)";
+        setTimeout(function () { s.style.transform = ""; }, 380);
+      }, i * 35);
+    });
+  }
+
+  /* Confeti */
+  var lienzo = document.createElement("canvas"), ctx = lienzo.getContext("2d"), trozos = [], corriendo = false;
+  lienzo.setAttribute("aria-hidden", "true");
+  lienzo.style.cssText = "position:fixed;inset:0;width:100%;height:100%;z-index:46;pointer-events:none";
+  document.body.appendChild(lienzo);
+  function medir() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    lienzo.width = innerWidth * dpr; lienzo.height = innerHeight * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  medir(); addEventListener("resize", medir);
+  var colores = ["#FF671F", "#ffffff", "#f3c75a", "#c98d1e", "#ffd9c2"];
+  function estallar() {
+    if (quieto) return;
+    var r = caja.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height * 0.4;
+    for (var i = 0; i < 140; i++) {
+      var a = Math.random() * Math.PI * 2, v = 3 + Math.random() * 9;
+      trozos.push({ x: cx + (Math.random() - .5) * r.width * .8, y: cy, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 5,
+        w: 4 + Math.random() * 6, h: 3 + Math.random() * 4, g: Math.random() * 6, vg: (Math.random() - .5) * .4,
+        c: colores[i % colores.length], vida: 1 });
+    }
+    if (!corriendo) { corriendo = true; requestAnimationFrame(paso); }
+  }
+  function paso() {
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    trozos = trozos.filter(function (t) { return t.vida > 0 && t.y < innerHeight + 20; });
+    trozos.forEach(function (t) {
+      t.vx *= .985; t.vy = t.vy * .985 + .22; t.x += t.vx; t.y += t.vy; t.g += t.vg; t.vida -= .006;
+      ctx.save(); ctx.globalAlpha = Math.max(0, Math.min(1, t.vida * 2)); ctx.translate(t.x, t.y); ctx.rotate(t.g);
+      ctx.fillStyle = t.c; ctx.fillRect(-t.w / 2, -t.h / 2, t.w, t.h * Math.abs(Math.cos(t.g * 2))); ctx.restore();
+    });
+    if (trozos.length) requestAnimationFrame(paso); else { corriendo = false; ctx.clearRect(0, 0, innerWidth, innerHeight); }
+  }
+
+  /* Secuencia: se inflan al entrar; al pasar el ratón por el logo o al tocar los globos, otra vez */
+  var ocupado = false;
+  function fiesta() {
+    if (ocupado) return;
+    ocupado = true;
+    caja.classList.remove("vivo", "desinflar");
+    void caja.offsetWidth;
+    caja.classList.add("vivo");
+    setTimeout(function () { estallar(); saltar(); }, 650);
+    setTimeout(function () { ocupado = false; }, 1600);
+  }
+  function repetir() {
+    if (ocupado) return;
+    caja.classList.add("desinflar");
+    setTimeout(fiesta, 420);
+  }
+  if (quieto) { caja.querySelectorAll(".globo").forEach(function (g) { g.style.transform = "none"; g.style.opacity = "1"; }); rot.style.opacity = "1"; }
+  else setTimeout(fiesta, 700);
+  caja.addEventListener("click", repetir);
+  var logo = document.querySelector(".logo");
+  if (logo) logo.addEventListener("mouseenter", repetir);
+})();
