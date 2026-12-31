@@ -1,0 +1,3 @@
+# www -> dominio principal
+https://www.juanradomenech.com/*  https://juanradomenech.com/:splat  301!
+http://www.juanradomenech.com/*   https://juanradomenech.com/:splat  301!

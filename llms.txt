@@ -1,0 +1,23 @@
+# Juanra Doménech
+
+> AI Product Designer: mi trabajo es ganar tiempo. Concibo y diseño producto de software con IA, del diagnóstico al producto en marcha. Y cuando cierro el portátil, salgo en bici. Fundador de iLumya Technologies (https://ilumya.es).
+
+Concibo y diseño producto de software. Parto de un diagnóstico de cómo trabaja tu empresa, diseño el producto (qué resuelve, para quién, con qué pantallas y con qué datos) y dirijo su construcción, la haga la IA o un equipo de desarrollo, hasta que funciona en el día a día. Llevo 25 años haciéndolo: MKF, Klikair CRM y KlikTicket, que acabé vendiendo a un grupo de software. Hoy lo hago con IA desde iLumya, la empresa que fundé en 2026 y desde la que también trabajo como AI Officer y AI Product Designer para pymes.
+
+## Páginas
+
+- [AI Product Designer](https://juanradomenech.com/consultor) ([Markdown](https://juanradomenech.com/consultor.md)): método de trabajo, producto concebido, servicios, trayectoria, formación y preguntas frecuentes
+- [Ciclista](https://juanradomenech.com/ciclista) ([Markdown](https://juanradomenech.com/ciclista.md)): La bici es mi otra oficina. Temporada, competición, retos y últimas salidas
+
+## Apps
+
+- [Personal Finance PRO](https://juanradomenech.com/personalfinance): Tu presupuesto, al ritmo de un mensaje. Apuntas «15 € en taxi» o haces una foto al ticket, y la IA lo coloca en su sitio.
+- [Personal Memory](https://juanradomenech.com/personalmemory): Que no se te olvide nada. Dictas «llamar al gestor el jueves por la tarde», o haces una foto a una carta, y la IA lo coloca en su día.
+- [QuedApp](https://juanradomenech.com/quedapp): Quedar con tus amig@s, sin mil mensajes. Propón fechas, cada uno marca las que le van bien y QuedApp elige la que más coincide.
+- [Glam Date](https://juanradomenech.com/glamdate): Reserva en tu peluquería, sin llamar. Reserva cita en tu peluquería, barbería o centro de estética: eliges servicios, día y hora y queda confirmada al momento.
+
+## Contacto
+
+- [Reserva una reunión](https://calendar.app.google/ssXw7ezBEgn77nco7)
+- [LinkedIn](https://www.linkedin.com/in/juanradomenech/)
+- [Strava](https://www.strava.com/athletes/1790674)
