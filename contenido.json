@@ -869,74 +869,52 @@
     "revisar": true,
     "cifras": [
       {
-        "numero": "10.059",
+        "numero": "21",
         "sufijo": "km",
-        "texto": "recorridos en 2026"
+        "texto": "recorridos en 2027"
       },
       {
-        "numero": "195.901",
+        "numero": "466",
         "sufijo": "m",
-        "texto": "de desnivel positivo: más de 22 veces el Everest"
+        "texto": "de desnivel positivo en 2027"
       },
       {
-        "numero": "267",
+        "numero": "1",
         "sufijo": "",
         "texto": "salidas en bici este año"
       },
       {
-        "numero": "399",
+        "numero": "1",
         "sufijo": "h",
-        "texto": "pedaleando en 2026"
+        "texto": "pedaleando en 2027"
       }
     ],
     "retos": [
       {
-        "ano": "22 mar 2026",
+        "ano": "mar 2027",
         "nombre": "The Millars Gran Fondo",
-        "dato": "155 km",
-        "texto": "UCI Gran Fondo World Series, Castellón. 2.210 m de desnivel a 35,1 km/h de media. Clasificado para el Mundial.",
-        "polyline": "wf~rFfoE|XxaAeG|m@`tAph@vVsR~jBz@~d@pp@rdAbZn]jXtoAtZbHjl@p[xdAcYnx@{DvpAyItPNnYgVds@_AnR{a@lq@y~@xeF{d@~kAxSdCjG~Gc@lKt`BmDb`A~H`QlL}Upl@m@f]pOvn@qThjCnf@`i@nJpc@bMrMfIjh@`_@n_BqNxj@eBho@lQbg@~@xg@iNrb@_v@`_@{T`l@wI~@}ArMwAyEsFbEM~YiQzR[h_@jIjRkE_AcHtVrGaDCfQ{RzFS~g@a\\fBzBnNgImAaCxJgGkRpEo[aS|F}Joz@nBsRcIuGsIu`@aQbBg]tUqCyIkYfA{]mThCaI{CqL_NaCeCkJ}FcfAqVuVrB_OcTeDeSuh@aHeg@u\\yTqB_e@_Uu`AgQ{RkBwRqMrI_Bmj@}nAzOeUzZaUrLyZhh@tXhqAiHjZtBnh@sw@dUSrNwTbOOrScGjNqP}BwDfK{LvB]eJoL}DqZka@uNpP`IbUw[nRi[oQiYfQ{GfYrBtn@fHrUg[be@sS_L|ItDwF`SaWt[iCxTeGrAmWeMoUjN}QcCN_P_o@_RdPoNtI_DeQXrS}Ihf@{@wGySvHmGvKml@_Rp@qZjb@}Vz@aLyDQwLcJsA{@_LcJoDcRki@s\\kSoQdAc]vTmDpL_O|DcLcL?}IoMcBkHgMyf@sImD_Z{H}QrJc]bFjBlD}PvIyCzAu]|GqMeAiNoTjFsWuDcFhGmNgFmGzl@aQgb@eSsBoHfRfAuZ}IsL{HpIm_@pApAkLdXeIwUee@oJjQcOtCo[{Yal@k@cFyFw@yDvNmByKR~A_MlLoEzDkg@vIlH~^mE_WsQ`FcJToe@du@kvAsCac@`Y}a@oBeu@|CuZbYmx@zIqQl\\kM`h@pFhq@_o@xYnKvGrUlRlGxAoK~Gw@r[b]vY{TxQvAqEdk@aLfY~b@vVyCxOfQdXlJzl@bl@jf@hFbTrZdb@f\\GhKxMd`@YdE|G~LmN}CpQjp@dm@jCrVj`@rQq@}P~MwZyLkL~IoOcGm[nEab@oTeVqTrD~E_Q~OaENgKsHiO}LhGv@eRmKqB_Fw^xu@pHtAoEuEuZvWlFuKkd@aGmBlAcHcNug@dGsLlg@yJySirAbKic@mA{b@pGgP_GkfA~Ua_@nDeYcH}ZdOcDpQsj@xGam@jXcItSwu@~f@f^`u@}PeKek@vG{SrMgsBlRiZdi@}aBqp@gi@nFyYCgp@fPka@tYoU|Mur@y@oWcW}y@",
-        "url": "https://www.strava.com/activities/17818401152"
+        "texto": "UCI Gran Fondo World Series, Castellón."
       },
       {
-        "ano": "6 jun 2026",
+        "ano": "15 may 2027",
+        "nombre": "10 Picos · Sierra de Espadán",
+        "dato": "155,5 km",
+        "texto": "Recorrido largo desde Onda: 3.409 m de desnivel y 10 puertos de la Sierra de Espadán."
+      },
+      {
+        "ano": "jun 2027",
         "nombre": "Sierra de Gúdar",
-        "dato": "3.040 m",
-        "texto": "Ciclodeportiva en Alcalá de la Selva: 148 km y el día de más desnivel del año.",
-        "polyline": "wukuFptjCdFqI}XsZeQsDoI_Lq`@z@ov@mP_cBpaAog@bFoYx`@kl@l_@ci@?qU|JsSBgRvTeYoHwMfD{F_O_vA~\\{`@Py`@gEcQ|Pab@vK_MJcNmM}B|HuTdLtAaNmEkDdFgWe@_o@_EoNjKok@hJ{NqDkJc@o`@pHgYgJiNkAoW_g@uf@uRgH_H}Vkl@@kZoG_gB_hAzQo]lKNb[gUjCcf@rOiq@nj@u{@hUmKba@KbHl@fHpLnXfCcPiTwEcRmj@gYuEs|A^wm@pEcVsPaDuVsRsGqYyGcDeJaToByTkIqSnCaMpK{KkN{GtNuPvMoaAvAeYsDe`@dOct@jYov@p@qq@zRmg@~~@lI|SdPxJd`@tH`{@jObZmD|@|FhG_EZ~Ot\\lDjf@vNxZhXmMrNbF`k@uUjPzBpc@n\\ro@~Mzr@`m@~Ybw@hq@lr@~W~r@t}@tdAcC|Xwc@tu@jZeFhc@|Ib_@wXbKnImRr^kJdb@m@bNvFhDiCdLkMbC_XjVmc@zt@wLJk@vIeLfJq@`QsZbo@{IzCqKb]kPnOaFlSyGnnAvAjc@w^v`@mJ`o@^tUdOvd@i@`Rl[f@rR`Nn`@nEdZ}CxR{MzOxErYc`@rf@yE~cBsaA~u@jPj_@cAhJbLzOzChZt[wM~[iAfc@bIrVqQjR_^~LcOxc@{MjIaA~UaPrXk_@dO{`@v]}IiAkd@ji@hBzM{d@rv@}K`r@aCxi@i]vj@{G|k@_n@v`BkLtfCgVz[iStB_NxO`IbHfCrMhD[vd@rf@je@_L`\\rC`M_MxOYn\\s[de@hBdViRlk@vArn@{Mlm@iq@ZiJzW_T|Cg^kDuNxIcKz@uMdLsAdIeOtn@kb@vNwBz{ArFUbEju@yWp_@bAbZwJb[bClNjNX{KqDcIlIkLp_AoN|QgOzIqRjP{EzK}WdOgFhEiPn`@uQlCqOaCyRpEoPfRaIda@ThHiS~AwZjn@at@t`@ukAwi@~A_c@wXaIg[qS[yJiJvCaUiFoZeg@eWsXa^k^_Q{XrXiOhFkdAa@uHnGeO}UmK~BiH}HeFlNmGXiT_o@oC|QaIr@kmAch@oKy@iU~SiQzBaEyS^sQkH_Vf@}M{FiEgh@zCqCxMgU|QuN_W}@wc@eUqr@iGwIcGlBla@sqA{H~CvHmMvCk\\qDnB`AaKzIiGmJiHxYgiAdGwz@_PmG_Gy]aSiEcK{k@e\\fU",
-        "url": "https://www.strava.com/activities/18809016208"
+        "texto": "Ciclodeportiva en Alcalá de la Selva."
       },
       {
-        "ano": "18 jul 2026",
-        "nombre": "Vielha Cycling Tour",
-        "dato": "84 km",
-        "texto": "2.360 m de desnivel en el Pirineo. Séptimo de la general.",
-        "polyline": "aiscG_gzC}EzKiQxEiNQ|DdDUbBaQcD_XiM_JzCeEnVxGoHeJ|UkNfWoMlNuRpf@LfLeI~V_DpWqPbd@}Cd[nHv`@Pf_@}EjPqD`v@zRmNjXJpDnEtKuFiElYvFlH~IzQbMrGoNPmGaD{FoMmHb@{HsJkBiGuLb@oGvEkLfc@yLdR}IkAgIjG^cN{@aMaCrBoCfXyI`U[lVyAdJii@hv@iYrRqNlE_PvNkGpKyNbG{VbZep@jKiL@wI_FuGgTgL_Dj@vD~GtDtAdO|CfDpK~DlZxBuZpCsLwD_Hp@?fB`Hw@jOfJjNpB{OlAmIcGiDd@qGnDiHrMdRyKpAhEpGnFh_@vFrKd]fE~E\\fFyAdFt@jFvCdDfDAdDzS~BrAhCsCkDdKyF}EcCtF{Bp@`FrEuChE{LkEkB}Es@vEeCiGuGjBf@zT`D~I_Alw@vH}`@_@pTlJzPWxPaBtEpE_@qDbMaCpT~BnIiFpq@|A|LcBfUvCmGvFfJqFuAhBpM`AuDnAhi@aDrWaR~Q_EsCsOtJke@tOuCHOoNs[UiZeM~Apw@rPvArKgDtD|OpO_Jd@w[hi@iPvO_K~D~CxRcSbDy\\wA}c@{@zDmBoMjFbBwF_KoCpH`BsV{AmJhFur@aCqI~B}TvD}LyE\\vBaJJ}LoJgPJsU}Gza@t@sy@aDcHg@cUvFgBhDnGh@uEfB|EnLpEnDiEkFuExFiH~FvEtDmJi@sAiB~DoB{@eD_TkDGkD{Dk@_F~AsEQmEmFuHmJk[oG{CyWkBcGgFqAmE{N~FkBzC`I}MpJ}DtI`GdQiA_N_C}OqJ}GbAFeBvGe@|LzDtOcDhGnApAcB_ZgBcLgEuC{CaByOuGaDS_EyZeN}BiGi@{EoBu@~NiKhRK|I`GfEu@pNdWvEp@mFgHIqIqBwFx@aIRlHvG|IwAoYhDbNrKjNlEfAqDwDs@sExJtIoGuNfJbJnHvBn@kC_Dh@}IyKq@}NmJcYrM~K^zE`HrG|FDlK_NbCmAbGKbEwKlFkFjCmJrOG_@_GnBqP|FqK`WoHrD{DHeDd@xE{AdBfBO^cFvFsAt@ySjNwr@~DuGt@iGvCvBkA{DbCiGX}QdCqJv@sRs@qTlB~BdClOJ}SsAeMfA`CzC]jDxHWoNnC|Fj@mA_BgHpEbDgBsDqD}[`CrDmAaHpKpY}BoU|BpDNsOz@dHlCcEg@aPxEa[_RlZlMic@HgHcB`G_AsGy@bAz@uHdFsSbHyHnDwc@nCgC_B|FlAnKdCqTRzObAmQ`B`@xGwFtCeHs@|D`C}@dQ_\\dGsEpJuOrD_RvKwCnEyRtNcMtXiFll@xGjOyJ",
-        "url": "https://www.strava.com/activities/19361738810"
-      },
-      {
-        "ano": "25 jul 2026",
-        "nombre": "Tour Cervatxo",
-        "dato": "94 km",
-        "texto": "1.727 m de desnivel a 29 km/h de media.",
-        "polyline": "cwlkFrlaAkIeFtG_H|G}Zg@{LfD{DgBuLvFqIgBoPaRuKsOdEgEqNr@yI}EkIhC_LkFqNV_YiB{CdIyTcJmEcKeOwFcAfDqFbBsQeAmFoG_BaHyLyCil@kHqQcHme@eDsEtDiFeYxJkIgR}Hab@_GsJ_Kp\\gMaOc@xCuSh@eDvZpA~HkLo@cDlDgLmFuLyUyFlBkCjKiB_SeNpXeBmBuCeQ}@zJya@nEeIsGqBaO}JsAuIyK{Bmk@NiSwFaI_DyQyKmOa@sKmJa\\r@cKwDeNeFgLwEnC`C_QsCcHfCyDuHqM\\aTiLiUZmDdGwA{JwR~Lul@_Ceg@@ev@sFwViIgOkAib@}I}HrA{HwHs@\\kGbN_WkE_Ak@iGpHiPfIga@|F_NjKmBhAbHpLxFbAtHzDvD~m@fc@zPnT`Hj@tDpL~FrAj@hKdLlQ``@xU`Rv]dVzS~AnGvKqG~MxF|EyO~Lz@N{_@nCyCdJ~DnFiNq@kJdFcE}EeN|CcRvOo]zSr@nBcNfD{DqEeIA}Ut@uPfGcMGsKuOkNiEaaA_HoZ|FkTsG{g@Jgt@tKmb@b@k^nHkUlG_HgIgV|Bw`@zMyn@rRq]jIyYg@eFvFuXi@m_@vR~RxOv@xBwAfBsTzNxAxCcEhTkNoC`OzAvFcE@iBrEyCuAcAbFwFnBcBdKrHxGtFaF|DzB?bTbQ}e@jIaJOiFbFoQnEgHWkRsBmFfAiUpJbf@`RdTtHt[y@bGrFvS|DnCeAvGvKvO_B|ErGpJ_@fP`DzBhCxRlD`GiCjItApIqCnMdElIdDqIjEy@k@~LrQpSy@hOnChFb@tLdCfBd[qJ`AkNdN_KzClA|CxJvIsEt@d@eKhDcGoLqMdMxEtEeAjJ}TrHiQnO_RhAiD_LyEfAaE|Eg@zRyFjDmC~XuEtF{Dd^}@pg@jAxCwB|F_Abd@kGnh@\\ji@tBlVvL|Q{GrYdCvH_FnFxE|GmEhJ|GcBjB`DtEcDhBzUrEsAdAhGeFdYuKjRhBlK_LuImJvZmC`PiG`Gl@vW_CzIyX`E|ExFaCxNfFoBrLjVoFlF|LnISrF}CGc@tCfErAyIjBuKkHjChSlI`Py@pK_EhHeGcHdAhHkCjOaFv@_A`IwO|D{BlIfAfMcFlJzBtGiNdM}@vXpDtX_DvIj@zN}Frc@`ArQkCjd@pAr^oCbNkKl[uM`OgBfHeFtBePcJeb@wg@}LvAsDxUsDfDvHdUnL~h@`Dvl@~OnOlAdEwAnRgD|GdFh@hKfOhJlE}HbU`B|COfYbFzMiCjL|EfIs@zHfDjN~PyCpInBfGlHdBvOuFvI`BrMaDxCo@`XkEtOsG`IzH`E",
-        "url": "https://www.strava.com/activities/19456173913"
-      },
-      {
-        "ano": "19 sep 2026",
+        "ano": "sept 2027",
         "nombre": "Gran Fondo Alberto Contador",
-        "dato": "138 km",
-        "texto": "Oliva: 1.850 m de desnivel bajo la lluvia.",
-        "polyline": "chllF`vJvWlYo~@b{AsW|n@qApTsWre@rSvLd[h}@`TkMh~Ci|@~o@f[nZ~EwW_v@fUgS|vAexBh\\|E|VMiGsJMiWgLgC{CyJ~C~GnMYdr@{{@zSyGj\\xA|Yme@hOlb@rOfNlQrf@pVv[vv@tVdt@kC`|@ud@z[vOv[yZ~a@}AnB}]rBt[|JhH~XdAj\\qJjNpQhIyHzUjVlEh\\xLyTzZt[|Ov@nEcWhOfA`YeTq@xVeMbC}KtTxGvHhM{AY`Tfi@atAy@cp@nJjf@dRlTpFbc@tM`i@rH`HrDtQ[`PnM`^{Dlc@zDxHrJmKg@dMrQvSrB~c@f_@eGhAmNnO_K}LxMvEzEqAzJeg@nXsQdAkEgLoIfFkAlT_GjDgJza@kRlaDVli@tBpVvLfR{GhYbCbIaF|FbFxFwEfJzQ}AvBfV`EeBpAtGyRdl@hB`L{KcJkW~s@iAfb@wXfEpE`G}BrNbFiBrL|UiFnF|L`JyEtJhEvAaItBoLoHzM`d@_A~K}DzGcGoG}@zWsXnP}G|b@rBnHiNnMtBrr@qJ~}@F|vA{F|WlMje@pD`fArJtNMxZhFeAvMfMgNhTj\\zMgGrPyCln@|EjNzIgCbGlHhBpUsJbQDrj@sHrEdDjBaEvJlHtX}InGfMtA|Nv`AeAfS|FnSie@nq@KxNcFeMmVr]gPlD?vR{OnN{\\yHwAvMw^_CyUnE{CmQdCoGwKsF}IxKwHeIYxPwElBaIwP|AgMmD_GzJ{H_HqTa@wd@wTwNzBsTkEcPob@_Q}Sel@kPzBwH}P}BjNoAkSqDbTg^tPkEgVpGs]{F{L`AiKcFFOeQkQmOrDsIeLcVxAaRkF~F_AySgOkIxQwK{GyJiKq@h@}H{K}TpOiHvEwPzNsEpJaSMqv@uNmT~EuZaAuZoLiWwUsOeBc_AqXcl@wOidA}E{KsEtCzBcQMeNsHoMXoTgLiU~GuFuJ{R|Lwl@yBu}AaQqg@mAmb@}IyHvAwHyHw@bO{_@{FyHfZi`A}IwWiKwOuNoeAjA{d@xJxIk@kI}G}Tui@}c@rUm[qJcIkCkZeKxRdH|DaA~GoN_L~Dsb@cNol@iCrFcOa@Pf_@{FeKlA}XiH`OqAoGrDw@aHiTyNrKyI|VeBoQkE{@cAxTaKfIpFpPaBrOeb@bYwJ}@kf@mm@`@}He_BijAyTcB}g@qZq_EnfAgVg{@aTuJlWoe@tAqTbX_p@z}@_zAeXcZ",
-        "url": "https://www.strava.com/activities/20241506399"
+        "texto": "Oliva."
       },
       {
-        "ano": "7 nov 2026",
+        "ano": "oct 2027",
         "nombre": "La Nucía · UCI World Series",
-        "dato": "130 km",
-        "texto": "2.462 m de desnivel a 31,1 km/h de media.",
-        "polyline": "m`sjFvgWpIbJfC|Tfd@VbQqQtb@}Ehw@xK`MpObMm@z{@nZgg@lf@sg@`oAzCvYf\\di@`Jn_@Bh\\{GdKrOn_@_Gt@pSlnAg@rh@_HzEeCjRj@vdAqTjW@bSuLr]jBt^kZvn@Cdo@lPzV~Gh`@_RbYt@zLcRdM{UoJwOlGnKeBpb@pY`LxN{Dls@{V|E{KzPoPuA{N~u@uTtShJ`QAzf@zEjJlIrEwQsEsIxR|GjF|EhZgMFaAvWmIuNqExb@gEcJqWlESdUeQoYaLvLcAgOyH_BjBsMaToVoPx@wA}NaQiEuByHgIxFwEeM`EmLmOSY}XeN{PmIfg@aNjTfEnH{i@rHkS|S}ImG{D~I|]nx@B`IlShE}b@pYn@rMwLxF`NjXgF`PdQb\\qBvRw`@mGuZ{e@kUiIyOeWmOuG{ClJi]rMuZvz@iYpMeTtb@aGyl@uBdg@eNxStDsb@sJlWDlQcGeMnCtPaIyBqNtQ}CkFmL~X_^le@{l@pRqh@mn@}DlC}Js\\yJdG?mL{Kf@w@oQgD`PsS{_@ia@cNg^me@cJiFiFjG_S_CdBuGeZ{^NsO{O}KjOma@z@ge@pFyHcByPgRsKkO`EkEuNiDaTmDoz@|HuT}]wWxFw[_RoTgD{l@mVk~@tJk\\vKoAhq@ds@v[_]hOoi@I_wArJ_~@wB_r@rNoM}B_HrGwb@~XkQv@aXvFtGnEgHz@sK}Msc@dShGqAsGdFiEeMgK`FqGuLoV}E~BtBeO{EsEzW}HaOcE_b@~Qou@~C_e@s_AwNiIcC_RuOyD{Jkc@}@y]|FcPuEaJLe\\dIg\\y@{I_NyI}MgvA|E}[oG{e@@mt@~Kee@z@ca@zO_[aIgVxBk`@vM_o@d]ux@bDg`A~R|RbPt@nEkWbOrA~XeTs@vVeMhC}K|TjHhHzL{AE|Snh@gtAw@{o@pJhf@zQ`TnRlfAlHxUxGdK_@bPrMh^aEjb@xDnIzJgKo@pLzQhTfE|f@p\\gJdAiNzM}JtHtLdFaAaDs_@pQs[|HMzDqSnR{HiP|\\rX}FSz_@lSvR{BbDbJl`@{BrItEfI}IhKxPgGpItLdcAgu@tYxLtGsNhKs@~UjCtCnJzNxBtAhNuFlHhKlBpHhX}ArXnH`Ipa@wDdJaLxi@AnQ~[bYj@rN~p@dRj@nIhQpViVaG_PbFaQxMqAbr@zVrBe[nHP",
-        "url": "https://www.strava.com/activities/20919506039"
+        "texto": "UCI Gran Fondo World Series, La Nucía."
       }
     ],
     "proximamente": "Estoy preparando esta parte: mis marchas, mis puertos y mis kilómetros. Muy pronto.",
@@ -1008,9 +986,18 @@
         "foto": ""
       }
     ],
-    "cifras_nota": "Datos de Strava del 1 de enero al 30 de diciembre de 2026.",
+    "cifras_nota": "Datos de Strava del 1 de enero al 1 de enero de 2027.",
     "ultimas_titulo": "Últimas salidas",
     "ultimas": [
+      {
+        "fecha": "1 ene 2027",
+        "nombre": "Suave Inicio 2027",
+        "km": "21,4",
+        "desnivel": "466",
+        "tiempo": "56 min",
+        "velocidad": "23,1",
+        "url": "https://www.strava.com/activities/21543914061"
+      },
       {
         "fecha": "30 dic 2026",
         "nombre": "Bicicleta por la mañana",
@@ -1028,52 +1015,93 @@
         "tiempo": "54 min",
         "velocidad": "25,4",
         "url": "https://www.strava.com/activities/21508755014"
-      },
-      {
-        "fecha": "28 dic 2026",
-        "nombre": "Tudons App Test",
-        "km": "30,3",
-        "desnivel": "664",
-        "tiempo": "1 h 16 min",
-        "velocidad": "23,9",
-        "url": "https://www.strava.com/activities/21496219497"
       }
     ],
-    "retos_titulo": "Marchas de 2026",
-    "_ayuda_retos_siguientes": "Marchas del año que viene. actualizar_strava.py las pasa a retos con la primera salida del año nuevo (y las de este año van al historial).",
-    "retos_siguientes": [
-        {
-          "ano": "mar 2027",
-          "nombre": "The Millars Gran Fondo",
-          "texto": "UCI Gran Fondo World Series, Castellón."
-        },
-        {
-          "ano": "15 may 2027",
-          "nombre": "10 Picos · Sierra de Espadán",
-          "dato": "155,5 km",
-          "texto": "Recorrido largo desde Onda: 3.409 m de desnivel y 10 puertos de la Sierra de Espadán."
-        },
-        {
-          "ano": "jun 2027",
-          "nombre": "Sierra de Gúdar",
-          "texto": "Ciclodeportiva en Alcalá de la Selva."
-        },
-        {
-          "ano": "sept 2027",
-          "nombre": "Gran Fondo Alberto Contador",
-          "texto": "Oliva."
-        },
-        {
-          "ano": "oct 2027",
-          "nombre": "La Nucía · UCI World Series",
-          "texto": "UCI Gran Fondo World Series, La Nucía."
-        }
-      ],
-    "datos_strava": "Fuente: Strava, consultado el 30 de diciembre de 2026.",
+    "retos_titulo": "Marchas de 2027",
+    "datos_strava": "Fuente: Strava, consultado el 1 de enero de 2027.",
     "video_contacto": {
       "mp4": "media/video/rodillos.mp4",
       "poster": "media/video/rodillos.webp"
-    }
+    },
+    "historial": [
+      {
+        "anio": 2026,
+        "cifras": [
+          {
+            "numero": "10.059",
+            "sufijo": "km",
+            "texto": "recorridos en 2026"
+          },
+          {
+            "numero": "195.901",
+            "sufijo": "m",
+            "texto": "de desnivel positivo: más de 22 veces el Everest"
+          },
+          {
+            "numero": "267",
+            "sufijo": "",
+            "texto": "salidas en bici en 2026"
+          },
+          {
+            "numero": "399",
+            "sufijo": "h",
+            "texto": "pedaleando en 2026"
+          }
+        ],
+        "cifras_nota": "Datos de Strava del 1 de enero al 30 de diciembre de 2026.",
+        "retos_titulo": "Marchas de 2026",
+        "retos": [
+          {
+            "ano": "22 mar 2026",
+            "nombre": "The Millars Gran Fondo",
+            "dato": "155 km",
+            "texto": "UCI Gran Fondo World Series, Castellón. 2.210 m de desnivel a 35,1 km/h de media. Clasificado para el Mundial.",
+            "polyline": "wf~rFfoE|XxaAeG|m@`tAph@vVsR~jBz@~d@pp@rdAbZn]jXtoAtZbHjl@p[xdAcYnx@{DvpAyItPNnYgVds@_AnR{a@lq@y~@xeF{d@~kAxSdCjG~Gc@lKt`BmDb`A~H`QlL}Upl@m@f]pOvn@qThjCnf@`i@nJpc@bMrMfIjh@`_@n_BqNxj@eBho@lQbg@~@xg@iNrb@_v@`_@{T`l@wI~@}ArMwAyEsFbEM~YiQzR[h_@jIjRkE_AcHtVrGaDCfQ{RzFS~g@a\\fBzBnNgImAaCxJgGkRpEo[aS|F}Joz@nBsRcIuGsIu`@aQbBg]tUqCyIkYfA{]mThCaI{CqL_NaCeCkJ}FcfAqVuVrB_OcTeDeSuh@aHeg@u\\yTqB_e@_Uu`AgQ{RkBwRqMrI_Bmj@}nAzOeUzZaUrLyZhh@tXhqAiHjZtBnh@sw@dUSrNwTbOOrScGjNqP}BwDfK{LvB]eJoL}DqZka@uNpP`IbUw[nRi[oQiYfQ{GfYrBtn@fHrUg[be@sS_L|ItDwF`SaWt[iCxTeGrAmWeMoUjN}QcCN_P_o@_RdPoNtI_DeQXrS}Ihf@{@wGySvHmGvKml@_Rp@qZjb@}Vz@aLyDQwLcJsA{@_LcJoDcRki@s\\kSoQdAc]vTmDpL_O|DcLcL?}IoMcBkHgMyf@sImD_Z{H}QrJc]bFjBlD}PvIyCzAu]|GqMeAiNoTjFsWuDcFhGmNgFmGzl@aQgb@eSsBoHfRfAuZ}IsL{HpIm_@pApAkLdXeIwUee@oJjQcOtCo[{Yal@k@cFyFw@yDvNmByKR~A_MlLoEzDkg@vIlH~^mE_WsQ`FcJToe@du@kvAsCac@`Y}a@oBeu@|CuZbYmx@zIqQl\\kM`h@pFhq@_o@xYnKvGrUlRlGxAoK~Gw@r[b]vY{TxQvAqEdk@aLfY~b@vVyCxOfQdXlJzl@bl@jf@hFbTrZdb@f\\GhKxMd`@YdE|G~LmN}CpQjp@dm@jCrVj`@rQq@}P~MwZyLkL~IoOcGm[nEab@oTeVqTrD~E_Q~OaENgKsHiO}LhGv@eRmKqB_Fw^xu@pHtAoEuEuZvWlFuKkd@aGmBlAcHcNug@dGsLlg@yJySirAbKic@mA{b@pGgP_GkfA~Ua_@nDeYcH}ZdOcDpQsj@xGam@jXcItSwu@~f@f^`u@}PeKek@vG{SrMgsBlRiZdi@}aBqp@gi@nFyYCgp@fPka@tYoU|Mur@y@oWcW}y@",
+            "url": "https://www.strava.com/activities/17818401152"
+          },
+          {
+            "ano": "6 jun 2026",
+            "nombre": "Sierra de Gúdar",
+            "dato": "3.040 m",
+            "texto": "Ciclodeportiva en Alcalá de la Selva: 148 km y el día de más desnivel del año.",
+            "polyline": "wukuFptjCdFqI}XsZeQsDoI_Lq`@z@ov@mP_cBpaAog@bFoYx`@kl@l_@ci@?qU|JsSBgRvTeYoHwMfD{F_O_vA~\\{`@Py`@gEcQ|Pab@vK_MJcNmM}B|HuTdLtAaNmEkDdFgWe@_o@_EoNjKok@hJ{NqDkJc@o`@pHgYgJiNkAoW_g@uf@uRgH_H}Vkl@@kZoG_gB_hAzQo]lKNb[gUjCcf@rOiq@nj@u{@hUmKba@KbHl@fHpLnXfCcPiTwEcRmj@gYuEs|A^wm@pEcVsPaDuVsRsGqYyGcDeJaToByTkIqSnCaMpK{KkN{GtNuPvMoaAvAeYsDe`@dOct@jYov@p@qq@zRmg@~~@lI|SdPxJd`@tH`{@jObZmD|@|FhG_EZ~Ot\\lDjf@vNxZhXmMrNbF`k@uUjPzBpc@n\\ro@~Mzr@`m@~Ybw@hq@lr@~W~r@t}@tdAcC|Xwc@tu@jZeFhc@|Ib_@wXbKnImRr^kJdb@m@bNvFhDiCdLkMbC_XjVmc@zt@wLJk@vIeLfJq@`QsZbo@{IzCqKb]kPnOaFlSyGnnAvAjc@w^v`@mJ`o@^tUdOvd@i@`Rl[f@rR`Nn`@nEdZ}CxR{MzOxErYc`@rf@yE~cBsaA~u@jPj_@cAhJbLzOzChZt[wM~[iAfc@bIrVqQjR_^~LcOxc@{MjIaA~UaPrXk_@dO{`@v]}IiAkd@ji@hBzM{d@rv@}K`r@aCxi@i]vj@{G|k@_n@v`BkLtfCgVz[iStB_NxO`IbHfCrMhD[vd@rf@je@_L`\\rC`M_MxOYn\\s[de@hBdViRlk@vArn@{Mlm@iq@ZiJzW_T|Cg^kDuNxIcKz@uMdLsAdIeOtn@kb@vNwBz{ArFUbEju@yWp_@bAbZwJb[bClNjNX{KqDcIlIkLp_AoN|QgOzIqRjP{EzK}WdOgFhEiPn`@uQlCqOaCyRpEoPfRaIda@ThHiS~AwZjn@at@t`@ukAwi@~A_c@wXaIg[qS[yJiJvCaUiFoZeg@eWsXa^k^_Q{XrXiOhFkdAa@uHnGeO}UmK~BiH}HeFlNmGXiT_o@oC|QaIr@kmAch@oKy@iU~SiQzBaEyS^sQkH_Vf@}M{FiEgh@zCqCxMgU|QuN_W}@wc@eUqr@iGwIcGlBla@sqA{H~CvHmMvCk\\qDnB`AaKzIiGmJiHxYgiAdGwz@_PmG_Gy]aSiEcK{k@e\\fU",
+            "url": "https://www.strava.com/activities/18809016208"
+          },
+          {
+            "ano": "18 jul 2026",
+            "nombre": "Vielha Cycling Tour",
+            "dato": "84 km",
+            "texto": "2.360 m de desnivel en el Pirineo. Séptimo de la general.",
+            "polyline": "aiscG_gzC}EzKiQxEiNQ|DdDUbBaQcD_XiM_JzCeEnVxGoHeJ|UkNfWoMlNuRpf@LfLeI~V_DpWqPbd@}Cd[nHv`@Pf_@}EjPqD`v@zRmNjXJpDnEtKuFiElYvFlH~IzQbMrGoNPmGaD{FoMmHb@{HsJkBiGuLb@oGvEkLfc@yLdR}IkAgIjG^cN{@aMaCrBoCfXyI`U[lVyAdJii@hv@iYrRqNlE_PvNkGpKyNbG{VbZep@jKiL@wI_FuGgTgL_Dj@vD~GtDtAdO|CfDpK~DlZxBuZpCsLwD_Hp@?fB`Hw@jOfJjNpB{OlAmIcGiDd@qGnDiHrMdRyKpAhEpGnFh_@vFrKd]fE~E\\fFyAdFt@jFvCdDfDAdDzS~BrAhCsCkDdKyF}EcCtF{Bp@`FrEuChE{LkEkB}Es@vEeCiGuGjBf@zT`D~I_Alw@vH}`@_@pTlJzPWxPaBtEpE_@qDbMaCpT~BnIiFpq@|A|LcBfUvCmGvFfJqFuAhBpM`AuDnAhi@aDrWaR~Q_EsCsOtJke@tOuCHOoNs[UiZeM~Apw@rPvArKgDtD|OpO_Jd@w[hi@iPvO_K~D~CxRcSbDy\\wA}c@{@zDmBoMjFbBwF_KoCpH`BsV{AmJhFur@aCqI~B}TvD}LyE\\vBaJJ}LoJgPJsU}Gza@t@sy@aDcHg@cUvFgBhDnGh@uEfB|EnLpEnDiEkFuExFiH~FvEtDmJi@sAiB~DoB{@eD_TkDGkD{Dk@_F~AsEQmEmFuHmJk[oG{CyWkBcGgFqAmE{N~FkBzC`I}MpJ}DtI`GdQiA_N_C}OqJ}GbAFeBvGe@|LzDtOcDhGnApAcB_ZgBcLgEuC{CaByOuGaDS_EyZeN}BiGi@{EoBu@~NiKhRK|I`GfEu@pNdWvEp@mFgHIqIqBwFx@aIRlHvG|IwAoYhDbNrKjNlEfAqDwDs@sExJtIoGuNfJbJnHvBn@kC_Dh@}IyKq@}NmJcYrM~K^zE`HrG|FDlK_NbCmAbGKbEwKlFkFjCmJrOG_@_GnBqP|FqK`WoHrD{DHeDd@xE{AdBfBO^cFvFsAt@ySjNwr@~DuGt@iGvCvBkA{DbCiGX}QdCqJv@sRs@qTlB~BdClOJ}SsAeMfA`CzC]jDxHWoNnC|Fj@mA_BgHpEbDgBsDqD}[`CrDmAaHpKpY}BoU|BpDNsOz@dHlCcEg@aPxEa[_RlZlMic@HgHcB`G_AsGy@bAz@uHdFsSbHyHnDwc@nCgC_B|FlAnKdCqTRzObAmQ`B`@xGwFtCeHs@|D`C}@dQ_\\dGsEpJuOrD_RvKwCnEyRtNcMtXiFll@xGjOyJ",
+            "url": "https://www.strava.com/activities/19361738810"
+          },
+          {
+            "ano": "25 jul 2026",
+            "nombre": "Tour Cervatxo",
+            "dato": "94 km",
+            "texto": "1.727 m de desnivel a 29 km/h de media.",
+            "polyline": "cwlkFrlaAkIeFtG_H|G}Zg@{LfD{DgBuLvFqIgBoPaRuKsOdEgEqNr@yI}EkIhC_LkFqNV_YiB{CdIyTcJmEcKeOwFcAfDqFbBsQeAmFoG_BaHyLyCil@kHqQcHme@eDsEtDiFeYxJkIgR}Hab@_GsJ_Kp\\gMaOc@xCuSh@eDvZpA~HkLo@cDlDgLmFuLyUyFlBkCjKiB_SeNpXeBmBuCeQ}@zJya@nEeIsGqBaO}JsAuIyK{Bmk@NiSwFaI_DyQyKmOa@sKmJa\\r@cKwDeNeFgLwEnC`C_QsCcHfCyDuHqM\\aTiLiUZmDdGwA{JwR~Lul@_Ceg@@ev@sFwViIgOkAib@}I}HrA{HwHs@\\kGbN_WkE_Ak@iGpHiPfIga@|F_NjKmBhAbHpLxFbAtHzDvD~m@fc@zPnT`Hj@tDpL~FrAj@hKdLlQ``@xU`Rv]dVzS~AnGvKqG~MxF|EyO~Lz@N{_@nCyCdJ~DnFiNq@kJdFcE}EeN|CcRvOo]zSr@nBcNfD{DqEeIA}Ut@uPfGcMGsKuOkNiEaaA_HoZ|FkTsG{g@Jgt@tKmb@b@k^nHkUlG_HgIgV|Bw`@zMyn@rRq]jIyYg@eFvFuXi@m_@vR~RxOv@xBwAfBsTzNxAxCcEhTkNoC`OzAvFcE@iBrEyCuAcAbFwFnBcBdKrHxGtFaF|DzB?bTbQ}e@jIaJOiFbFoQnEgHWkRsBmFfAiUpJbf@`RdTtHt[y@bGrFvS|DnCeAvGvKvO_B|ErGpJ_@fP`DzBhCxRlD`GiCjItApIqCnMdElIdDqIjEy@k@~LrQpSy@hOnChFb@tLdCfBd[qJ`AkNdN_KzClA|CxJvIsEt@d@eKhDcGoLqMdMxEtEeAjJ}TrHiQnO_RhAiD_LyEfAaE|Eg@zRyFjDmC~XuEtF{Dd^}@pg@jAxCwB|F_Abd@kGnh@\\ji@tBlVvL|Q{GrYdCvH_FnFxE|GmEhJ|GcBjB`DtEcDhBzUrEsAdAhGeFdYuKjRhBlK_LuImJvZmC`PiG`Gl@vW_CzIyX`E|ExFaCxNfFoBrLjVoFlF|LnISrF}CGc@tCfErAyIjBuKkHjChSlI`Py@pK_EhHeGcHdAhHkCjOaFv@_A`IwO|D{BlIfAfMcFlJzBtGiNdM}@vXpDtX_DvIj@zN}Frc@`ArQkCjd@pAr^oCbNkKl[uM`OgBfHeFtBePcJeb@wg@}LvAsDxUsDfDvHdUnL~h@`Dvl@~OnOlAdEwAnRgD|GdFh@hKfOhJlE}HbU`B|COfYbFzMiCjL|EfIs@zHfDjN~PyCpInBfGlHdBvOuFvI`BrMaDxCo@`XkEtOsG`IzH`E",
+            "url": "https://www.strava.com/activities/19456173913"
+          },
+          {
+            "ano": "19 sep 2026",
+            "nombre": "Gran Fondo Alberto Contador",
+            "dato": "138 km",
+            "texto": "Oliva: 1.850 m de desnivel bajo la lluvia.",
+            "polyline": "chllF`vJvWlYo~@b{AsW|n@qApTsWre@rSvLd[h}@`TkMh~Ci|@~o@f[nZ~EwW_v@fUgS|vAexBh\\|E|VMiGsJMiWgLgC{CyJ~C~GnMYdr@{{@zSyGj\\xA|Yme@hOlb@rOfNlQrf@pVv[vv@tVdt@kC`|@ud@z[vOv[yZ~a@}AnB}]rBt[|JhH~XdAj\\qJjNpQhIyHzUjVlEh\\xLyTzZt[|Ov@nEcWhOfA`YeTq@xVeMbC}KtTxGvHhM{AY`Tfi@atAy@cp@nJjf@dRlTpFbc@tM`i@rH`HrDtQ[`PnM`^{Dlc@zDxHrJmKg@dMrQvSrB~c@f_@eGhAmNnO_K}LxMvEzEqAzJeg@nXsQdAkEgLoIfFkAlT_GjDgJza@kRlaDVli@tBpVvLfR{GhYbCbIaF|FbFxFwEfJzQ}AvBfV`EeBpAtGyRdl@hB`L{KcJkW~s@iAfb@wXfEpE`G}BrNbFiBrL|UiFnF|L`JyEtJhEvAaItBoLoHzM`d@_A~K}DzGcGoG}@zWsXnP}G|b@rBnHiNnMtBrr@qJ~}@F|vA{F|WlMje@pD`fArJtNMxZhFeAvMfMgNhTj\\zMgGrPyCln@|EjNzIgCbGlHhBpUsJbQDrj@sHrEdDjBaEvJlHtX}InGfMtA|Nv`AeAfS|FnSie@nq@KxNcFeMmVr]gPlD?vR{OnN{\\yHwAvMw^_CyUnE{CmQdCoGwKsF}IxKwHeIYxPwElBaIwP|AgMmD_GzJ{H_HqTa@wd@wTwNzBsTkEcPob@_Q}Sel@kPzBwH}P}BjNoAkSqDbTg^tPkEgVpGs]{F{L`AiKcFFOeQkQmOrDsIeLcVxAaRkF~F_AySgOkIxQwK{GyJiKq@h@}H{K}TpOiHvEwPzNsEpJaSMqv@uNmT~EuZaAuZoLiWwUsOeBc_AqXcl@wOidA}E{KsEtCzBcQMeNsHoMXoTgLiU~GuFuJ{R|Lwl@yBu}AaQqg@mAmb@}IyHvAwHyHw@bO{_@{FyHfZi`A}IwWiKwOuNoeAjA{d@xJxIk@kI}G}Tui@}c@rUm[qJcIkCkZeKxRdH|DaA~GoN_L~Dsb@cNol@iCrFcOa@Pf_@{FeKlA}XiH`OqAoGrDw@aHiTyNrKyI|VeBoQkE{@cAxTaKfIpFpPaBrOeb@bYwJ}@kf@mm@`@}He_BijAyTcB}g@qZq_EnfAgVg{@aTuJlWoe@tAqTbX_p@z}@_zAeXcZ",
+            "url": "https://www.strava.com/activities/20241506399"
+          },
+          {
+            "ano": "7 nov 2026",
+            "nombre": "La Nucía · UCI World Series",
+            "dato": "130 km",
+            "texto": "2.462 m de desnivel a 31,1 km/h de media.",
+            "polyline": "m`sjFvgWpIbJfC|Tfd@VbQqQtb@}Ehw@xK`MpObMm@z{@nZgg@lf@sg@`oAzCvYf\\di@`Jn_@Bh\\{GdKrOn_@_Gt@pSlnAg@rh@_HzEeCjRj@vdAqTjW@bSuLr]jBt^kZvn@Cdo@lPzV~Gh`@_RbYt@zLcRdM{UoJwOlGnKeBpb@pY`LxN{Dls@{V|E{KzPoPuA{N~u@uTtShJ`QAzf@zEjJlIrEwQsEsIxR|GjF|EhZgMFaAvWmIuNqExb@gEcJqWlESdUeQoYaLvLcAgOyH_BjBsMaToVoPx@wA}NaQiEuByHgIxFwEeM`EmLmOSY}XeN{PmIfg@aNjTfEnH{i@rHkS|S}ImG{D~I|]nx@B`IlShE}b@pYn@rMwLxF`NjXgF`PdQb\\qBvRw`@mGuZ{e@kUiIyOeWmOuG{ClJi]rMuZvz@iYpMeTtb@aGyl@uBdg@eNxStDsb@sJlWDlQcGeMnCtPaIyBqNtQ}CkFmL~X_^le@{l@pRqh@mn@}DlC}Js\\yJdG?mL{Kf@w@oQgD`PsS{_@ia@cNg^me@cJiFiFjG_S_CdBuGeZ{^NsO{O}KjOma@z@ge@pFyHcByPgRsKkO`EkEuNiDaTmDoz@|HuT}]wWxFw[_RoTgD{l@mVk~@tJk\\vKoAhq@ds@v[_]hOoi@I_wArJ_~@wB_r@rNoM}B_HrGwb@~XkQv@aXvFtGnEgHz@sK}Msc@dShGqAsGdFiEeMgK`FqGuLoV}E~BtBeO{EsEzW}HaOcE_b@~Qou@~C_e@s_AwNiIcC_RuOyD{Jkc@}@y]|FcPuEaJLe\\dIg\\y@{I_NyI}MgvA|E}[oG{e@@mt@~Kee@z@ca@zO_[aIgVxBk`@vM_o@d]ux@bDg`A~R|RbPt@nEkWbOrA~XeTs@vVeMhC}K|TjHhHzL{AE|Snh@gtAw@{o@pJhf@zQ`TnRlfAlHxUxGdK_@bPrMh^aEjb@xDnIzJgKo@pLzQhTfE|f@p\\gJdAiNzM}JtHtLdFaAaDs_@pQs[|HMzDqSnR{HiP|\\rX}FSz_@lSvR{BbDbJl`@{BrItEfI}IhKxPgGpItLdcAgu@tYxLtGsNhKs@~UjCtCnJzNxBtAhNuFlHhKlBpHhX}ArXnH`Ipa@wDdJaLxi@AnQ~[bYj@rN~p@dRj@nIhQpViVaG_PbFaQxMqAbr@zVrBe[nHP",
+            "url": "https://www.strava.com/activities/20919506039"
+          }
+        ]
+      }
+    ]
   },
   "cierre": {
     "titulo": "Hablemos",
@@ -1279,7 +1307,7 @@
           "marcha",
           "marchas"
         ],
-        "texto": "La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2026 llevo 10.059 km y 195.901 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.",
+        "texto": "La bici es mi otra oficina: salgo con un lío en la cabeza y vuelvo con un plan. En 2027 llevo 21 km y 466 m de desnivel, y me clasifiqué en The Millars para el Mundial UCI Gran Fondo de Japón. El próximo reto: clasificarme para Francia 2027.",
         "enlace": {
           "texto": "Ver la página Ciclista",
           "url": "/ciclista.html"
