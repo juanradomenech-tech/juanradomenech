@@ -720,7 +720,9 @@ def medias_temporada(ci):
     salidas = next((num_es(c["numero"]) for c in ci.get("cifras", []) if "salidas" in c.get("texto", "")), 0)
     if not salidas or not cf.get("km") or not cf.get("h"):
         return None
-    return {"km": cf["km"] / salidas, "desnivel": cf.get("m", 0) / salidas, "velocidad": cf["km"] / cf["h"]}
+    anio = re.search(r"\d{4}", ci.get("cifras_nota", "")) or re.search(r"\d{4}", ci["cifras"][0].get("texto", ""))
+    return {"km": cf["km"] / salidas, "desnivel": cf.get("m", 0) / salidas, "velocidad": cf["km"] / cf["h"],
+            "anio": anio.group(0) if anio else "la temporada"}
 
 
 def comparativa(u, med):
@@ -738,7 +740,7 @@ def comparativa(u, med):
           <span class="cmp-barra"><i style="width:{v / tope * 100:.1f}%"></i><b style="left:{m / tope * 100:.1f}%"></b></span>
           <span class="cmp-dif{" cmp-dif--mas" if dif >= 0 else ""}">{signo}{abs(dif):.0f}%</span></div>''')
     return f'''<div class="cmp" aria-label="Comparada con la media de la temporada">{"".join(filas)}
-        <p class="cmp-ley"><i></i> esta salida <b></b> mi media de 2026</p></div>'''
+        <p class="cmp-ley"><i></i> esta salida <b></b> mi media de {med["anio"]}</p></div>'''
 
 
 def ultimas_html(ci):

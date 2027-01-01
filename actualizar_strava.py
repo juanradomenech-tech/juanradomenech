@@ -64,7 +64,9 @@ z = c['ciclista']
 km, h, des = round(res['metros'] / 1000), round(res['segundos'] / 3600), res['desnivel']
 y = res['anio']
 z['cifras'][0].update(numero=miles(km), texto=f"recorridos en {y}")
-z['cifras'][1].update(numero=miles(des), texto=f"de desnivel positivo: más de {des // EVEREST} veces el Everest")
+veces = des // EVEREST
+everest = (f": más de {veces} veces el Everest" if veces >= 2 else ": más que el Everest" if veces == 1 else f" en {y}")
+z['cifras'][1].update(numero=miles(des), texto=f"de desnivel positivo{everest}")
 z['cifras'][2]['numero'] = miles(res['salidas'])
 z['cifras'][3].update(numero=miles(h), texto=f"pedaleando en {y}")
 hoy = dt.date.today()
