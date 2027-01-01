@@ -801,12 +801,11 @@ def hitos_html(ci):
 </section>'''
 
 
-def ciclista():
-    ci = C["ciclista"]
-    retos_vis = [r for r in ci.get("retos", []) if lleno(r.get("nombre"))]
-    retos = ""
-    if retos_vis:
-        retos = carrusel("retos", "Retos y marchas", "".join(f'''<article class="tarjeta{" tarjeta--ruta" if lleno(r.get("polyline")) else ""}">
+def retos_html(lista, titulo, id_="retos"):
+    retos_vis = [r for r in lista if lleno(r.get("nombre"))]
+    if not retos_vis:
+        return ""
+    return f'<div class="wrap cabeza-sec"><h2 class="titulo-sec">{e(titulo)}</h2></div>' + carrusel(id_, titulo, "".join(f'''<article class="tarjeta{" tarjeta--ruta" if lleno(r.get("polyline")) else ""}">
       {arte_ruta(r["polyline"], "arte-tarjeta arte-ruta") if lleno(r.get("polyline")) else arte_altimetria(200 + i, "arte-tarjeta", 700)}
       <span class="anos">{e(r.get("ano", ""))}</span>
       {f'<b class="dato">{e(r["dato"])}</b>' if lleno(r.get("dato")) else ""}
@@ -814,8 +813,42 @@ def ciclista():
       {f'<p>{e(r["texto"])}</p>' if lleno(r.get("texto")) else ""}
       {f'<a class="ver-mas tarjeta-strava" href="{e(r["url"])}" target="_blank" rel="noopener">Ver la ruta en Strava <i>↗</i></a>' if lleno(r.get("url")) else ""}
     </article>''' for i, r in enumerate(retos_vis)))
-        retos = f'<div class="wrap cabeza-sec"><h2 class="titulo-sec">{e(ci.get("retos_titulo", "Retos y marchas"))}</h2></div>' + retos
-    elif not ci.get("hitos"):
+
+
+def historial_enlaces(ci):
+    temporadas = [t for t in ci.get("historial", []) if t.get("anio")]
+    if not temporadas:
+        return ""
+    return '<p class="intro-acciones historial-enlaces aparece">' + "".join(
+        f'<a class="boton boton--linea" href="/ciclista-{t["anio"]}.html">Recordar mi temporada {t["anio"]} <i>→</i></a>'
+        for t in temporadas) + "</p>"
+
+
+def temporada_pagina(t):
+    ci = C["ciclista"]
+    y = t["anio"]
+    otras = "".join(f'<a class="boton boton--linea" href="/ciclista-{o["anio"]}.html">Temporada {o["anio"]}</a>'
+                    for o in ci.get("historial", []) if o.get("anio") and o["anio"] != y)
+    contenido = f'''<section class="parte parte--suave parte--temporada" aria-labelledby="t-temporada">
+  <span class="marca-agua" aria-hidden="true">{y}</span>
+  <div class="wrap">
+    <span class="etiqueta">02 · Ciclista · Historial</span>
+    <h1 class="titulo aparece" id="t-temporada">Mi temporada {y} en bici</h1>
+    <p class="entradilla aparece">Lo que rodé en {y}, según Strava.</p>
+    {cifras_html(t.get("cifras", []))}
+    {f'<p class="fuente">{e(t["cifras_nota"])}</p>' if lleno(t.get("cifras_nota")) else ""}
+  </div>
+  {retos_html(t.get("retos", []), t.get("retos_titulo", f"Marchas de {y}"), f"retos-{y}")}
+  <div class="wrap"><p class="intro-acciones"><a class="boton" href="/ciclista.html">← Volver a Ciclista</a>{otras}</p></div>
+</section>'''
+    return (head(f"Temporada {y} en bici · Juanra Doménech", f"Kilómetros, desnivel, salidas y marchas de Juanra Doménech en {y}, con datos de Strava.", f"/ciclista-{y}")
+            + cuerpo("ciclista", contenido))
+
+
+def ciclista():
+    ci = C["ciclista"]
+    retos = retos_html(ci.get("retos", []), ci.get("retos_titulo", "Retos y marchas"))
+    if not retos and not ci.get("hitos"):
         retos = f'<div class="wrap"><div class="proximamente aparece"><p>{e(ci["proximamente"])}</p></div></div>'
     foto = ci.get("foto_intro", "")
     foto_html = (f'<figure class="intro-foto intro-foto--bici aparece"><img src="/{e(foto)}" alt="Juanra Doménech con su bicicleta de carretera"></figure>'
@@ -842,6 +875,7 @@ def ciclista():
     {cita}
     {cifras_html(ci["cifras"])}
     {f'<p class="fuente">{e(ci["cifras_nota"])}</p>' if lleno(ci.get("cifras_nota")) else ""}
+    {historial_enlaces(ci)}
   </div>
   {retos}
 </section>
@@ -1783,6 +1817,10 @@ def ciclista_md():
         p.append(f"> {md_texto(ci['cita'])}\n")
     if ci.get("cifras"):
         p.append("## Temporada\n\n" + md_cifras(ci["cifras"]) + (f"\n{md_texto(ci['cifras_nota'])}\n" if lleno(ci.get("cifras_nota")) else ""))
+    for t in ci.get("historial", []):
+        if t.get("anio"):
+            p.append(f"## Temporada {t['anio']}\n\n" + md_cifras(t.get("cifras", [])) + (f"\n{md_texto(t['cifras_nota'])}\n" if lleno(t.get("cifras_nota")) else "")
+                     + "".join(f"- {md_texto(r.get('ano', ''))} · {md_texto(r['nombre'])}\n" for r in t.get("retos", []) if lleno(r.get("nombre"))))
     hitos = [h for h in ci.get("hitos", []) if lleno(h.get("titulo"))]
     if hitos:
         p.append(f"## {md_texto(ci.get('hitos_titulo', 'Competición'))}\n\n" + "".join(
@@ -1881,7 +1919,7 @@ def sitemap_y_robots():
     if pub and (pub / "sitemap.xml").exists():
         antes = dict(re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", (pub / "sitemap.xml").read_text(encoding="utf-8")))
     limpia = lambda t: re.sub(r"\?v=[0-9a-f]{8}", "", t)
-    urls = ["/", "/consultor", "/ciclista"] + ["/" + a["ruta"].replace(".html", "") for a in C.get("apps", {}).values() if a.get("publicar") and a.get("indexar")]
+    urls = ["/", "/consultor", "/ciclista"] + [f"/ciclista-{t['anio']}" for t in C["ciclista"].get("historial", []) if t.get("anio")] + ["/" + a["ruta"].replace(".html", "") for a in C.get("apps", {}).values() if a.get("publicar") and a.get("indexar")]
     filas = []
     for u in urls:
         archivo = "index.html" if u == "/" else u.strip("/") + ".html"
@@ -1922,6 +1960,9 @@ def main():
     for clave, a in C.get("apps", {}).items():
         if a.get("publicar"):
             paginas[a["ruta"]] = app_pagina(clave)
+    for t in C["ciclista"].get("historial", []):
+        if t.get("anio"):
+            paginas[f"ciclista-{t['anio']}.html"] = temporada_pagina(t)
     for nombre, contenido in paginas.items():
         if nombre != "404.html":  # rutas relativas: funcionan en Netlify y en cualquier carpeta
             contenido = (contenido.replace('href="/"', 'href="index.html"')

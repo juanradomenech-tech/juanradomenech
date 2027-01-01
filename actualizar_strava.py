@@ -31,7 +31,7 @@ def duracion(seg):
     m = round(seg / 60)
     return f"{m // 60} h {m % 60} min" if m >= 60 else f"{m} min"
 
-nuevas = []
+nuevas, cierre = [], None
 for a in sorted(acts, key=lambda a: a['start_local']):
     if a.get('sport_type') not in BICI:
         continue
@@ -40,7 +40,8 @@ for a in sorted(acts, key=lambda a: a['start_local']):
     if anio != res['anio']:
         if anio < res['anio']:
             continue
-        # Año nuevo: se empieza de cero
+        # Año nuevo: se guarda la temporada que acaba en el historial y se empieza de cero
+        cierre = res['anio']
         res.update(anio=anio, metros=0, segundos=0, desnivel=0, salidas=0, hasta=f"{anio}-01-01T00:00:00", ids_contados_ultimo_dia=[])
     if fecha < res['hasta'] or a['id'] in res['ids_contados_ultimo_dia']:
         continue
@@ -61,6 +62,15 @@ if not nuevas:
 
 c = json.loads(cont_p.read_text())
 z = c['ciclista']
+if cierre and not any(t.get('anio') == cierre for t in z.get('historial', [])):
+    # Foto de la temporada cerrada: cifras, nota y marchas de ese año (la página ciclista-<año>.html)
+    z.setdefault('historial', []).insert(0, {
+        'anio': cierre,
+        'cifras': [dict(x, texto=x['texto'].replace('este año', f'en {cierre}')) for x in z['cifras']],
+        'cifras_nota': z.get('cifras_nota', ''),
+        'retos_titulo': f"Marchas de {cierre}",
+        'retos': [r for r in z.get('retos', []) if str(r.get('ano', '')).strip().endswith(str(cierre))],
+    })
 km, h, des = round(res['metros'] / 1000), round(res['segundos'] / 3600), res['desnivel']
 y = res['anio']
 z['cifras'][0].update(numero=miles(km), texto=f"recorridos en {y}")
@@ -94,4 +104,6 @@ txt = json.dumps(c, ensure_ascii=False, indent=2)
 txt = re.sub(r"En \d{4} llevo [\d.]+ km y [\d.]+ m de desnivel", f"En {y} llevo {miles(km)} km y {miles(des)} m de desnivel", txt)
 cont_p.write_text(txt)
 res_p.write_text(json.dumps(res, ensure_ascii=False, indent=2))
+if cierre:
+    print(f"Temporada {cierre} guardada en el historial: /ciclista-{cierre}")
 print(f"CAMBIOS=1 · {len(nuevas)} salida(s) nueva(s) · {miles(km)} km · {miles(des)} m · {res['salidas']} salidas · {h} h")
