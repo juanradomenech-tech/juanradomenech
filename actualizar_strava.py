@@ -71,6 +71,11 @@ if cierre and not any(t.get('anio') == cierre for t in z.get('historial', [])):
         'retos_titulo': f"Marchas de {cierre}",
         'retos': [r for r in z.get('retos', []) if str(r.get('ano', '')).strip().endswith(str(cierre))],
     })
+if cierre and z.get('retos_siguientes'):
+    # Las marchas del año nuevo sustituyen a las de la temporada cerrada (que ya están en el historial)
+    z['retos'] = z.pop('retos_siguientes')
+    z['retos_titulo'] = f"Marchas de {res['anio']}"
+    z.pop('_ayuda_retos_siguientes', None)
 km, h, des = round(res['metros'] / 1000), round(res['segundos'] / 3600), res['desnivel']
 y = res['anio']
 z['cifras'][0].update(numero=miles(km), texto=f"recorridos en {y}")

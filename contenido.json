@@ -1040,6 +1040,34 @@
       }
     ],
     "retos_titulo": "Marchas de 2026",
+    "_ayuda_retos_siguientes": "Marchas del año que viene. actualizar_strava.py las pasa a retos con la primera salida del año nuevo (y las de este año van al historial).",
+    "retos_siguientes": [
+        {
+          "ano": "mar 2027",
+          "nombre": "The Millars Gran Fondo",
+          "texto": "UCI Gran Fondo World Series, Castellón."
+        },
+        {
+          "ano": "may 2027",
+          "nombre": "10 Picos · Sierra de Espadán",
+          "texto": ""
+        },
+        {
+          "ano": "jun 2027",
+          "nombre": "Sierra de Gúdar",
+          "texto": "Ciclodeportiva en Alcalá de la Selva."
+        },
+        {
+          "ano": "sept 2027",
+          "nombre": "Gran Fondo Alberto Contador",
+          "texto": "Oliva."
+        },
+        {
+          "ano": "oct 2027",
+          "nombre": "La Nucía · UCI World Series",
+          "texto": "UCI Gran Fondo World Series, La Nucía."
+        }
+      ],
     "datos_strava": "Fuente: Strava, consultado el 30 de diciembre de 2026.",
     "video_contacto": {
       "mp4": "media/video/rodillos.mp4",
