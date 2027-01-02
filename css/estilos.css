@@ -719,3 +719,7 @@ html.promo-pfp-abierta { overflow: hidden; }
 /* Historial de temporadas (ciclista-<año>.html): sin portada, deja sitio a la cabecera fija */
 .parte--temporada { padding-top: calc(var(--header-h) + 56px); }
 .historial-enlaces { margin-top: 24px; }
+.app-indice .app-para-texto + .app-para-texto { margin-top: 14px; }
+.app-indice .app-captura { margin: 48px 0 0; }
+.app-indice-nota { max-width: 760px; margin: 40px 0 0; padding-left: 18px; border-left: 3px solid var(--orange); font-size: 16px; line-height: 1.6; color: var(--white-70); }
+.app-indice .titulo + .app-para-texto, .app-razones .titulo + .app-para-texto { margin-top: 18px; }
