@@ -1644,6 +1644,105 @@
         ]
       }
     },
+    "glamdate": {
+      "publicar": true,
+      "indexar": true,
+      "ruta": "glamdate.html",
+      "menu": "Glam Date",
+      "etiqueta": "App · Gratis · iPhone y web",
+      "nombre": "Glam Date",
+      "lema": "Reserva en tu peluquería, sin llamar.",
+      "entradilla": "Buscas tu peluquería, eliges los servicios y la hora, y tu cita queda confirmada al momento. La peluquera lo gestiona todo desde su agenda y te avisa si algo cambia. Para peluquerías, barberías, centros de estética y uñas.",
+      "descripcion": "Reserva cita en tu peluquería, barbería o centro de estética: eliges servicios, día y hora y queda confirmada al momento. Gratis, en iPhone y en la web.",
+      "captura_principal": {
+        "src": "media/apps/gd-tres.webp",
+        "alt": "Tres pantallas de Glam Date: el inicio con las promociones y la próxima cita, la carta de servicios y el resumen de la cita con descuentos",
+        "ancho": 1600,
+        "alto": 867
+      },
+      "pregunta": {
+        "titulo": "¿Cuántas llamadas se pierden mientras se corta el pelo?",
+        "texto": "La peluquera no puede coger el teléfono con las tijeras en la mano, y tú no siempre puedes llamar en horario. Con Glam Date reservas cuando te va bien, a cualquier hora, y ella ve la cita en su agenda sin dejar lo que está haciendo."
+      },
+      "funciones_titulo": "De «a ver si me cogen el teléfono» a «cita confirmada»",
+      "funciones": [
+        {
+          "titulo": "Encuentra tu peluquería",
+          "texto": "Búscala por su nombre o por tu pueblo, o abre el enlace o el QR que te dé. Si vas a varias, las guardas todas."
+        },
+        {
+          "titulo": "Reserva en un minuto",
+          "texto": "Elige uno o varios servicios: la app suma el tiempo y el precio, te enseña los huecos libres y la cita queda confirmada al momento."
+        },
+        {
+          "titulo": "Productos y promociones",
+          "texto": "Añade a tu cita el champú o la mascarilla que quieras y te lo tendrán preparado. Packs, descuentos y cupones, aplicados solos."
+        },
+        {
+          "titulo": "Tus citas, a mano",
+          "texto": "Cambia o cancela desde la app, añade la cita a tu calendario y recibe un aviso si la peluquería cambia algo, y un recordatorio el día antes."
+        },
+        {
+          "titulo": "La agenda de la peluquera",
+          "texto": "Todas las reservas en lista o en planilla. Puede cambiar, rechazar o anular una cita, y la clienta recibe el aviso."
+        },
+        {
+          "titulo": "Alta en un minuto",
+          "texto": "La peluquera da de alta su peluquería y empieza con los servicios habituales ya puestos. Solo tiene que ajustar precios y compartir su enlace y su QR."
+        }
+      ],
+      "capturas": [
+        {
+          "src": "media/apps/gd-panel.webp",
+          "alt": "Glam Date: la clienta elige su peluquería y la peluquera ve las reservas del día en la planilla",
+          "ancho": 1200,
+          "alto": 666,
+          "pie": "La clienta elige su peluquería; la peluquera ve su día en planilla."
+        },
+        {
+          "src": "media/apps/gd-ficha.webp",
+          "alt": "Ficha de un producto en Glam Date, con su precio, su descuento y el botón para añadirlo a la cita",
+          "ancho": 585,
+          "alto": 1050,
+          "pie": "Cada producto, con su ficha y a tu cita."
+        }
+      ],
+      "para_quien": {
+        "etiqueta": "Para quién es",
+        "titulo": "Para los negocios con glamour que dan cita",
+        "texto": "Glam Date es para reservar en peluquerías, barberías, centros de estética y salones de uñas, y para que ellos lleven su agenda sin estar pendientes del teléfono.",
+        "si": [
+          "Peluquerías, barberías, centros de estética y uñas",
+          "Sus clientas, que reservan cuando les va bien",
+          "Negocios que quieren su agenda, sus promociones y sus productos en un sitio"
+        ],
+        "no": [
+          "Reservas de restaurantes o de actividades",
+          "Grandes cadenas con su propio sistema de citas"
+        ]
+      },
+      "precio_titulo": "Precio",
+      "precio_h2": "Gratis",
+      "precio_texto": "Reservar es gratis y sin anuncios: entras con tu número de móvil y un código por SMS, sin contraseñas. Los servicios y los productos se pagan en la peluquería o un porcentaje en la reserva, tú eliges. ¿Tienes un centro? Los 3 primeros meses son gratis y después cuesta 14,99 € al mes, sin comisiones ni permanencia: dalo de alta desde la propia app.",
+      "cta": "Reservar desde la web",
+      "cta_url": "https://juanradomenech-tech.github.io/beauty-date/bd-7k2m9x/",
+      "app_store": "https://apps.apple.com/es/app/id6847127063",
+      "apple_app_id": "6847127063",
+      "tiendas": "Con Android, muy pronto; mientras, reserva desde la web.",
+      "aviso": "Las capturas usan datos de ejemplo.",
+      "enlaces_precio": [
+        [
+          "Condiciones de uso",
+          "/bd-condiciones.html"
+        ],
+        [
+          "Privacidad",
+          "/bd-privacidad.html"
+        ]
+      ],
+      "cta_asunto": "Glam Date",
+      "cta_cuerpo": ""
+    },
     "personalfinance": {
       "publicar": true,
       "indexar": true,
@@ -2039,105 +2138,6 @@
       "cta_asunto": "QuedApp",
       "cta_cuerpo": "",
       "secundario": ""
-    },
-    "glamdate": {
-      "publicar": true,
-      "indexar": true,
-      "ruta": "glamdate.html",
-      "menu": "Glam Date",
-      "etiqueta": "App · Gratis · iPhone y web",
-      "nombre": "Glam Date",
-      "lema": "Reserva en tu peluquería, sin llamar.",
-      "entradilla": "Buscas tu peluquería, eliges los servicios y la hora, y tu cita queda confirmada al momento. La peluquera lo gestiona todo desde su agenda y te avisa si algo cambia. Para peluquerías, barberías, centros de estética y uñas.",
-      "descripcion": "Reserva cita en tu peluquería, barbería o centro de estética: eliges servicios, día y hora y queda confirmada al momento. Gratis, en iPhone y en la web.",
-      "captura_principal": {
-        "src": "media/apps/gd-tres.webp",
-        "alt": "Tres pantallas de Glam Date: el inicio con las promociones y la próxima cita, la carta de servicios y el resumen de la cita con descuentos",
-        "ancho": 1600,
-        "alto": 867
-      },
-      "pregunta": {
-        "titulo": "¿Cuántas llamadas se pierden mientras se corta el pelo?",
-        "texto": "La peluquera no puede coger el teléfono con las tijeras en la mano, y tú no siempre puedes llamar en horario. Con Glam Date reservas cuando te va bien, a cualquier hora, y ella ve la cita en su agenda sin dejar lo que está haciendo."
-      },
-      "funciones_titulo": "De «a ver si me cogen el teléfono» a «cita confirmada»",
-      "funciones": [
-        {
-          "titulo": "Encuentra tu peluquería",
-          "texto": "Búscala por su nombre o por tu pueblo, o abre el enlace o el QR que te dé. Si vas a varias, las guardas todas."
-        },
-        {
-          "titulo": "Reserva en un minuto",
-          "texto": "Elige uno o varios servicios: la app suma el tiempo y el precio, te enseña los huecos libres y la cita queda confirmada al momento."
-        },
-        {
-          "titulo": "Productos y promociones",
-          "texto": "Añade a tu cita el champú o la mascarilla que quieras y te lo tendrán preparado. Packs, descuentos y cupones, aplicados solos."
-        },
-        {
-          "titulo": "Tus citas, a mano",
-          "texto": "Cambia o cancela desde la app, añade la cita a tu calendario y recibe un aviso si la peluquería cambia algo, y un recordatorio el día antes."
-        },
-        {
-          "titulo": "La agenda de la peluquera",
-          "texto": "Todas las reservas en lista o en planilla. Puede cambiar, rechazar o anular una cita, y la clienta recibe el aviso."
-        },
-        {
-          "titulo": "Alta en un minuto",
-          "texto": "La peluquera da de alta su peluquería y empieza con los servicios habituales ya puestos. Solo tiene que ajustar precios y compartir su enlace y su QR."
-        }
-      ],
-      "capturas": [
-        {
-          "src": "media/apps/gd-panel.webp",
-          "alt": "Glam Date: la clienta elige su peluquería y la peluquera ve las reservas del día en la planilla",
-          "ancho": 1200,
-          "alto": 666,
-          "pie": "La clienta elige su peluquería; la peluquera ve su día en planilla."
-        },
-        {
-          "src": "media/apps/gd-ficha.webp",
-          "alt": "Ficha de un producto en Glam Date, con su precio, su descuento y el botón para añadirlo a la cita",
-          "ancho": 585,
-          "alto": 1050,
-          "pie": "Cada producto, con su ficha y a tu cita."
-        }
-      ],
-      "para_quien": {
-        "etiqueta": "Para quién es",
-        "titulo": "Para los negocios con glamour que dan cita",
-        "texto": "Glam Date es para reservar en peluquerías, barberías, centros de estética y salones de uñas, y para que ellos lleven su agenda sin estar pendientes del teléfono.",
-        "si": [
-          "Peluquerías, barberías, centros de estética y uñas",
-          "Sus clientas, que reservan cuando les va bien",
-          "Negocios que quieren su agenda, sus promociones y sus productos en un sitio"
-        ],
-        "no": [
-          "Reservas de restaurantes o de actividades",
-          "Grandes cadenas con su propio sistema de citas"
-        ]
-      },
-      "precio_titulo": "Precio",
-      "precio_h2": "Gratis",
-      "precio_texto": "Reservar es gratis y sin anuncios: entras con tu número de móvil y un código por SMS, sin contraseñas. Los servicios y los productos se pagan en la peluquería o un porcentaje en la reserva, tú eliges. ¿Tienes un centro? Los 3 primeros meses son gratis y después cuesta 14,99 € al mes, sin comisiones ni permanencia: dalo de alta desde la propia app.",
-      "cta": "Reservar desde la web",
-      "cta_url": "https://juanradomenech-tech.github.io/beauty-date/bd-7k2m9x/",
-      "app_store": "https://apps.apple.com/es/app/id6847127063",
-      "apple_app_id": "6847127063",
-      "tiendas": "Con Android, muy pronto; mientras, reserva desde la web.",
-      "aviso": "Las capturas usan datos de ejemplo.",
-      "enlaces_precio": [
-        [
-          "Condiciones de uso",
-          "/bd-condiciones.html"
-        ],
-        [
-          "Privacidad",
-          "/bd-privacidad.html"
-        ]
-      ],
-      "cta_asunto": "Glam Date",
-      "cta_cuerpo": ""
     }
   }
 }
