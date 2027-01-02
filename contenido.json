@@ -1970,6 +1970,18 @@
         {
           "titulo": "Tu día, resumido por la noche",
           "texto": "Si quieres, el iPhone te avisa a las 21:00 con cómo ha ido el día y qué te toca mañana."
+        },
+        {
+          "titulo": "Garmin, Wahoo y los demás",
+          "texto": "Importa el archivo de cada salida, FIT o GPX, de Garmin, Wahoo, Hammerhead, Polar, Suunto, COROS o cualquier otro. Con sus vatios, su pulso y su cadencia, si los grabó."
+        },
+        {
+          "titulo": "Tu historial de Strava",
+          "texto": "Pides a Strava el archivo con todas tus salidas y Tudons lo lee de una vez, sin duplicar las que ya tenías."
+        },
+        {
+          "titulo": "Apple Salud y WHOOP",
+          "texto": "Apple Salud trae los datos de tu Apple Watch y de las pulseras, anillos o relojes que guarden ahí los suyos. WHOOP se conecta directamente, con plazas limitadas por ahora."
         }
       ],
       "capturas": [
