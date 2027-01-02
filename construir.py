@@ -935,19 +935,26 @@ def app_pagina(clave):
   </div>
 </section>
 ''' if pg else "")
-    # «indice» (opcional): un apartado propio para lo más característico de la app, con su captura y lo que mira
-    ix = a.get("indice")
-    indice = (f'''<section class="parte app-indice" aria-labelledby="t-indice">
+    # «centro» e «indice» (opcionales): apartados propios, con captura y nota si las hay
+    def bloque(k):
+        x = a.get(k)
+        if not x:
+            return ""
+        foto = f'''<figure class="app-captura aparece">{img(x["captura"])}<figcaption>{e(x["captura"]["pie"])}</figcaption></figure>''' if x.get("captura") else ""
+        nota = f'''<p class="app-indice-nota aparece">{e(x["nota"])}</p>''' if lleno(x.get("nota")) else ""
+        textos = "".join(f'''<p class="app-para-texto aparece">{e(y)}</p>''' for y in x["texto"])
+        lista = "".join(f'''<li class="aparece"><h3>{e(y["titulo"])}</h3><p>{e(y["texto"])}</p></li>''' for y in x["lista"])
+        return f'''<section class="parte app-indice" aria-labelledby="t-{k}">
   <div class="wrap">
-    <span class="etiqueta">{e(ix["etiqueta"])}</span>
-    <h2 class="titulo aparece" id="t-indice">{e(ix["titulo"])}</h2>
-    {"".join(f"<p class='app-para-texto aparece'>{e(x)}</p>" for x in ix["texto"])}
-    <figure class="app-captura aparece">{img(ix["captura"])}<figcaption>{e(ix["captura"]["pie"])}</figcaption></figure>
-    <ul class="app-funciones">{"".join(f"<li class='aparece'><h3>{e(x['titulo'])}</h3><p>{e(x['texto'])}</p></li>" for x in ix["lista"])}</ul>
-    <p class="app-indice-nota aparece">{e(ix["nota"])}</p>
+    <span class="etiqueta">{e(x["etiqueta"])}</span>
+    <h2 class="titulo aparece" id="t-{k}">{e(x["titulo"])}</h2>
+    {textos}
+    {foto}
+    <ul class="app-funciones">{lista}</ul>
+    {nota}
   </div>
 </section>
-''' if ix else "")
+'''
     # «razones» (opcional): por qué fiarse de lo que dice la app, argumento a argumento
     rz = a.get("razones")
     razones = (f'''<section class="parte app-razones" aria-labelledby="t-razones">
@@ -988,7 +995,7 @@ def app_pagina(clave):
     <p class="app-aviso">{e(a["aviso"])}</p>
   </div>
 </section>
-{pregunta}{indice}<section class="parte parte--suave" aria-labelledby="t-funciones">
+{pregunta}{bloque("centro")}{bloque("indice")}<section class="parte parte--suave" aria-labelledby="t-funciones">
   <div class="wrap">
     <span class="etiqueta">Qué hace</span>
     <h2 class="titulo aparece" id="t-funciones">{e(a.get("funciones_titulo", "Menos apuntar, más decidir"))}</h2>

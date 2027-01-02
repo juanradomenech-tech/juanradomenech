@@ -1909,8 +1909,8 @@
       "etiqueta": "App · iPhone y web",
       "nombre": "Tudons",
       "lema": "Llega en forma al día que importa.",
-      "entradilla": "Para ciclistas aficionados. El Índice Tudons te dice cada mañana cómo estás y el plan, qué entrenar para llegar en tu mejor momento. Después te prepara la marcha kilómetro a kilómetro, deja que los tuyos te sigan en directo y te explica cómo ha ido.",
-      "descripcion": "App para ciclistas aficionados: Índice Tudons, plan para llegar en forma a tu marcha, recorrido hora a hora, tiempo, comida, seguimiento en directo y análisis.",
+      "entradilla": "El centro de datos del ciclista aficionado. Reúne lo que miden tus aparatos y te dice cómo estás, qué entrenar para llegar en tu mejor momento y cómo llevar tu marcha, kilómetro a kilómetro. Con los tuyos siguiéndote en directo.",
+      "descripcion": "El centro de datos del ciclista aficionado: junta Garmin, Wahoo, Strava, Apple Salud y WHOOP para llegar en forma a tu marcha. Con el Índice Tudons.",
       "captura_principal": {
         "src": "media/apps/tu-tres-3.webp",
         "alt": "Tres pantallas de Tudons: el Índice Tudons del día, el perfil de una marcha con la hora de paso por cada kilómetro y la respuesta a un plan de dos días",
@@ -1919,7 +1919,7 @@
       },
       "pregunta": {
         "titulo": "¿Llegaré bien?",
-        "texto": "Es la pregunta de las semanas antes de una marcha, y casi siempre se contesta a ojo. Los datos para responderla ya los tienes, pero repartidos: los vatios en el ciclocomputador, el sueño en la pulsera, el recorrido en un archivo y el tiempo en otra app. Tudons los junta y los convierte en decisiones: qué entreno hoy, a qué hora paso por el puerto, cuándo como."
+        "texto": "Es la pregunta de las semanas antes de una marcha, y casi siempre se contesta a ojo. Tudons la contesta con tus datos: qué entreno hoy, a qué hora paso por el puerto, cuándo como."
       },
       "funciones_titulo": "De hoy a la meta, y de vuelta",
       "funciones": [
@@ -1970,18 +1970,6 @@
         {
           "titulo": "Tu día, resumido por la noche",
           "texto": "Si quieres, el iPhone te avisa a las 21:00 con cómo ha ido el día y qué te toca mañana."
-        },
-        {
-          "titulo": "Garmin, Wahoo y los demás",
-          "texto": "Importa el archivo de cada salida, FIT o GPX, de Garmin, Wahoo, Hammerhead, Polar, Suunto, COROS o cualquier otro. Con sus vatios, su pulso y su cadencia, si los grabó."
-        },
-        {
-          "titulo": "Tu historial de Strava",
-          "texto": "Pides a Strava el archivo con todas tus salidas y Tudons lo lee de una vez, sin duplicar las que ya tenías."
-        },
-        {
-          "titulo": "Apple Salud y WHOOP",
-          "texto": "Apple Salud trae los datos de tu Apple Watch y de las pulseras, anillos o relojes que guarden ahí los suyos. WHOOP se conecta directamente, con plazas limitadas por ahora."
         }
       ],
       "capturas": [
@@ -2115,6 +2103,40 @@
           }
         ],
         "nota": "El Índice Tudons necesita una pulsera WHOOP y 10 noches para conocerte. Por ahora, las plazas para conectarla son limitadas. El resto de Tudons funciona sin ella. Es orientativo y no es un consejo médico."
+      },
+      "centro": {
+        "etiqueta": "Tu centro de datos",
+        "titulo": "Todos tus datos, para rendir mejor",
+        "texto": [
+          "Los vatios están en el ciclocomputador, el sueño en la pulsera, tu historial en Strava y el tiempo en otra app. Cada una ve un trozo de ti. Tudons reúne las fuentes que conectes, quita lo repetido y lo cruza todo.",
+          "De ahí sale lo que importa: cuánto exigirte hoy, según tu carga, tu sueño y tu recuperación. Cuándo salir, según tu plan y el tiempo. Y qué ritmo llevar y qué comer, según el recorrido, tus fuerzas y el calor."
+        ],
+        "lista": [
+          {
+            "titulo": "Garmin, Wahoo y los demás",
+            "texto": "Importas el archivo de cada salida, FIT o GPX. También de Hammerhead, Polar, Suunto, COROS o cualquier otro ciclocomputador."
+          },
+          {
+            "titulo": "Potenciómetro y sensores",
+            "texto": "Vatios, pulso y cadencia llegan dentro de cada salida, segundo a segundo. No hay que conectar nada más."
+          },
+          {
+            "titulo": "Strava",
+            "texto": "Pides a Strava el archivo con todas tus salidas y Tudons lee tu historial de una vez, sin duplicar las que ya tenías."
+          },
+          {
+            "titulo": "Apple Salud",
+            "texto": "El sueño, el pulso en reposo y las medidas de tu Apple Watch, y de las pulseras, anillos o relojes que guarden ahí sus datos."
+          },
+          {
+            "titulo": "WHOOP",
+            "texto": "Recuperación, sueño y esfuerzo, conectado directamente. Por ahora, con plazas limitadas."
+          },
+          {
+            "titulo": "El recorrido y el tiempo",
+            "texto": "Cada puerto y cada rampa de tu marcha, con la previsión del sitio y de la hora a la que pasarás."
+          }
+        ]
       }
     }
   }
