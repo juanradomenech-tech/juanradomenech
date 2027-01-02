@@ -1903,9 +1903,9 @@
     },
     "tudons": {
       "publicar": true,
-      "indexar": false,
+      "indexar": true,
       "ruta": "tudons.html",
-      "menu": "",
+      "menu": "Tudons",
       "etiqueta": "App · iPhone y web",
       "nombre": "Tudons",
       "lema": "Llega en forma al día que importa.",
