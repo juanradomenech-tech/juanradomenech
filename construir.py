@@ -935,6 +935,19 @@ def app_pagina(clave):
   </div>
 </section>
 ''' if pg else "")
+    # «indice» (opcional): un apartado propio para lo más característico de la app, con su captura y lo que mira
+    ix = a.get("indice")
+    indice = (f'''<section class="parte app-indice" aria-labelledby="t-indice">
+  <div class="wrap">
+    <span class="etiqueta">{e(ix["etiqueta"])}</span>
+    <h2 class="titulo aparece" id="t-indice">{e(ix["titulo"])}</h2>
+    {"".join(f"<p class='app-para-texto aparece'>{e(x)}</p>" for x in ix["texto"])}
+    <figure class="app-captura aparece">{img(ix["captura"])}<figcaption>{e(ix["captura"]["pie"])}</figcaption></figure>
+    <ul class="app-funciones">{"".join(f"<li class='aparece'><h3>{e(x['titulo'])}</h3><p>{e(x['texto'])}</p></li>" for x in ix["lista"])}</ul>
+    <p class="app-indice-nota aparece">{e(ix["nota"])}</p>
+  </div>
+</section>
+''' if ix else "")
     # «razones» (opcional): por qué fiarse de lo que dice la app, argumento a argumento
     rz = a.get("razones")
     razones = (f'''<section class="parte app-razones" aria-labelledby="t-razones">
@@ -975,7 +988,7 @@ def app_pagina(clave):
     <p class="app-aviso">{e(a["aviso"])}</p>
   </div>
 </section>
-{pregunta}<section class="parte parte--suave" aria-labelledby="t-funciones">
+{pregunta}{indice}<section class="parte parte--suave" aria-labelledby="t-funciones">
   <div class="wrap">
     <span class="etiqueta">Qué hace</span>
     <h2 class="titulo aparece" id="t-funciones">{e(a.get("funciones_titulo", "Menos apuntar, más decidir"))}</h2>

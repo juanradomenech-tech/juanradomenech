@@ -1906,16 +1906,16 @@
       "indexar": false,
       "ruta": "tudons.html",
       "menu": "",
-      "etiqueta": "App · En pruebas · iPhone y web",
+      "etiqueta": "App · iPhone y web",
       "nombre": "Tudons",
       "lema": "Llega en forma al día que importa.",
-      "entradilla": "Para ciclistas aficionados. Eliges la fecha de tu marcha y Tudons te dice qué entrenar cada día para llegar en tu mejor momento. Después te la prepara kilómetro a kilómetro, deja que los tuyos te sigan en directo y te explica cómo ha ido.",
-      "descripcion": "App para ciclistas aficionados: plan para llegar en forma a tu marcha, recorrido hora a hora, qué comer y beber, seguimiento en directo y análisis.",
+      "entradilla": "Para ciclistas aficionados. El Índice Tudons te dice cada mañana cómo estás y el plan, qué entrenar para llegar en tu mejor momento. Después te prepara la marcha kilómetro a kilómetro, deja que los tuyos te sigan en directo y te explica cómo ha ido.",
+      "descripcion": "App para ciclistas aficionados: Índice Tudons, plan para llegar en forma a tu marcha, recorrido hora a hora, tiempo, comida, seguimiento en directo y análisis.",
       "captura_principal": {
-        "src": "media/apps/tu-tres-2.webp",
-        "alt": "Tres pantallas de Tudons: lo que toca entrenar hoy para llegar al pico de forma, el perfil de una marcha con la hora de beber y de comer y el tiempo de cada tramo, y lo que supuso una salida en la preparación",
+        "src": "media/apps/tu-tres-3.webp",
+        "alt": "Tres pantallas de Tudons: el Índice Tudons del día, el perfil de una marcha con la hora de paso por cada kilómetro y la respuesta a un plan de dos días",
         "ancho": 1600,
-        "alto": 867
+        "alto": 868
       },
       "pregunta": {
         "titulo": "¿Llegaré bien?",
@@ -1957,33 +1957,45 @@
         },
         {
           "titulo": "Cómo está tu cuerpo",
-          "texto": "Sueño, pulso en reposo y variabilidad de Apple Salud o de WHOOP, siempre al lado de tu media. Si algo no va bien, el plan de ese día afloja."
+          "texto": "Sueño, pulso en reposo y variabilidad de Apple Salud o de WHOOP, siempre al lado de lo que es normal en ti. Si algo no va bien, el plan de ese día afloja."
+        },
+        {
+          "titulo": "Le preguntas y te responde",
+          "texto": "Escribe o dile tu plan: «Mañana 80 km con 1.200 m y el martes descanso». Calcula cómo lo llevaría tu cuerpo, mira el tiempo y, si hace falta, te propone otra cosa."
+        },
+        {
+          "titulo": "Qué tiempo hará, cada día",
+          "texto": "Cielo, lluvia, viento y radiación solar donde estás, hora a hora y para los próximos días. Con un aviso si no conviene salir."
+        },
+        {
+          "titulo": "Tu día, resumido por la noche",
+          "texto": "Si quieres, el iPhone te avisa a las 21:00 con cómo ha ido el día y qué te toca mañana."
         }
       ],
       "capturas": [
         {
-          "src": "media/apps/tu-plan.webp",
+          "src": "media/apps/tu-plan-2.webp",
           "alt": "Dos pantallas del plan de Tudons: el gráfico de la forma hasta el día de la marcha, con la carga de cada día, y lo que toca en los próximos siete días",
           "ancho": 1200,
           "alto": 666,
           "pie": "Tu forma pasada, la que viene y lo que toca cada día."
         },
         {
-          "src": "media/apps/tu-comer.webp",
+          "src": "media/apps/tu-comer-2.webp",
           "alt": "Pantalla de Tudons con los hidratos, la bebida y el sodio por hora para una marcha, y qué comer los días de antes",
           "ancho": 585,
           "alto": 1050,
           "pie": "Qué comer y beber, antes y durante."
         },
         {
-          "src": "media/apps/tu-seguir-2.webp",
+          "src": "media/apps/tu-seguir-3.webp",
           "alt": "Lo que ve quien te sigue en Tudons: la hora prevista de llegada, los kilómetros recorridos y el chat con los avisos de paso",
           "ancho": 1200,
           "alto": 666,
           "pie": "Quien te sigue ve por dónde vas, a qué hora llegas y el chat."
         },
         {
-          "src": "media/apps/tu-noche-2.webp",
+          "src": "media/apps/tu-noche-3.webp",
           "alt": "Gráfico de una noche en Tudons, con las fases de sueño minuto a minuto y la duración de cada una",
           "ancho": 585,
           "alto": 1050,
@@ -2004,12 +2016,12 @@
           "Sustituir a tu médico, a tu entrenador o a tu nutricionista"
         ]
       },
-      "precio_titulo": "Estado",
-      "precio_h2": "En pruebas",
-      "precio_texto": "La web ya funciona y la app de iPhone está en fase de prueba. Puedes ver cómo es sin registrarte, con recorridos y salidas de ejemplo. Para usarla con lo tuyo basta con los archivos GPX o FIT de tu ciclocomputador. Las conexiones automáticas, como WHOOP, tienen plazas limitadas durante las pruebas.",
-      "cta": "Ver Tudons en la web",
+      "precio_titulo": "Precio",
+      "precio_h2": "30 días gratis con todo",
+      "precio_texto": "Te registras y lo pruebas entero, sin tarjeta. Después, 2,99 € al mes o 29,99 € al año, con la suscripción de la app para iPhone. Si no sigues, conservas tus eventos, tus salidas y tus análisis. Quien te sigue en directo no paga nada. Para empezar basta con los archivos GPX o FIT de tu ciclocomputador.",
+      "cta": "Probar Tudons en la web",
       "cta_url": "https://tudons.juanradomenech.com/",
-      "tiendas": "La app de iPhone llegará al App Store cuando terminen las pruebas.",
+      "tiendas": "Muy pronto en el App Store, en España.",
       "aviso": "Las capturas usan datos de ejemplo.",
       "enlaces_precio": [
         [
@@ -2049,6 +2061,48 @@
             "texto": "Es una ayuda para decidir, no un consejo médico. Si te encuentras mal, manda lo que notas tú, aunque el plan diga que hoy toca."
           }
         ]
+      },
+      "indice": {
+        "etiqueta": "Índice Tudons",
+        "titulo": "Cómo estás hoy, en un número",
+        "texto": [
+          "Un número del 0 al 100 que resume cómo llegas hoy a la bici. No te compara con nadie, solo contigo: 70 es tu día habitual. Por encima, estás mejor que de costumbre; por debajo, conviene mirar por qué.",
+          "Lo verás dentro de la bola 8, con tus últimos 30 días al lado. Y debajo, lo que lo explica."
+        ],
+        "captura": {
+          "src": "media/apps/tu-indice.webp",
+          "alt": "Dos pantallas de Tudons: el Índice Tudons del día, 67, con los últimos 30 días, y la recuperación de cada mañana junto al esfuerzo de cada día",
+          "ancho": 1200,
+          "alto": 720,
+          "pie": "Tu índice de hoy y, al lado, cómo te levantas y cuánto te esfuerzas cada día."
+        },
+        "lista": [
+          {
+            "titulo": "Corazón",
+            "texto": "Tu variabilidad y tu pulso en reposo, frente a los tuyos de siempre."
+          },
+          {
+            "titulo": "Recuperación",
+            "texto": "Cómo te levantas después de lo que hiciste ayer."
+          },
+          {
+            "titulo": "Constantes",
+            "texto": "Respiración, oxígeno y temperatura de la piel mientras duermes."
+          },
+          {
+            "titulo": "Sueño",
+            "texto": "Cuánto has dormido y cómo ha sido la noche."
+          },
+          {
+            "titulo": "Carga",
+            "texto": "Lo que llevas en las piernas: forma, fatiga y frescura."
+          },
+          {
+            "titulo": "La receta, en casa",
+            "texto": "Te decimos qué mira y qué parte te ayuda o te frena. Cuánto cuenta cada una es nuestro secreto."
+          }
+        ],
+        "nota": "El Índice Tudons necesita una pulsera WHOOP y 10 noches para conocerte. Por ahora, las plazas para conectarla son limitadas. El resto de Tudons funciona sin ella. Es orientativo y no es un consejo médico."
       }
     }
   }
