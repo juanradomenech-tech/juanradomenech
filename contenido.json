@@ -1406,6 +1406,244 @@
     "destacado": "Mi trabajo es recuperarlo."
   },
   "apps": {
+    "tudons": {
+      "publicar": true,
+      "indexar": true,
+      "ruta": "tudons.html",
+      "menu": "Tudons",
+      "etiqueta": "App · iPhone y web",
+      "nombre": "Tudons",
+      "lema": "Llega en forma al día que importa.",
+      "entradilla": "El centro de datos del ciclista aficionado. Reúne lo que miden tus aparatos y te dice cómo estás, qué entrenar para llegar en tu mejor momento y cómo llevar tu marcha, kilómetro a kilómetro. Con los tuyos siguiéndote en directo.",
+      "descripcion": "El centro de datos del ciclista aficionado: junta Garmin, Wahoo, Strava, Apple Salud y WHOOP para llegar en forma a tu marcha. Con el Índice Tudons.",
+      "captura_principal": {
+        "src": "media/apps/tu-tres-3.webp",
+        "alt": "Tres pantallas de Tudons: el Índice Tudons del día, el perfil de una marcha con la hora de paso por cada kilómetro y la respuesta a un plan de dos días",
+        "ancho": 1600,
+        "alto": 868
+      },
+      "pregunta": {
+        "titulo": "¿Llegaré bien?",
+        "texto": "Es la pregunta de las semanas antes de una marcha, y casi siempre se contesta a ojo. Tudons la contesta con tus datos: qué entreno hoy, a qué hora paso por el puerto, cuándo como."
+      },
+      "funciones_titulo": "De hoy a la meta, y de vuelta",
+      "funciones": [
+        {
+          "titulo": "Tu pico, en tu fecha",
+          "texto": "Eliges el día y Tudons reparte la carga en semanas de subir y semanas de descansar. Cada mañana ves qué toca, y si ayer hiciste más o menos de lo previsto, lo recalcula."
+        },
+        {
+          "titulo": "Forma, fatiga y frescura",
+          "texto": "Ves cuánto has construido, cuánto cansancio arrastras y con qué margen llegas a cada fecha. Y si este año vas mejor o peor que los anteriores."
+        },
+        {
+          "titulo": "Tu recorrido, hora a hora",
+          "texto": "Subes el GPX y pones tu objetivo. Tudons lo reparte según la pendiente: sabes a qué hora pasas por cada puerto y con cuánto margen llegas a los cortes."
+        },
+        {
+          "titulo": "El tiempo de cada tramo",
+          "texto": "Temperatura, lluvia y viento en el sitio y a la hora en que pasarás, con una flecha que te dice si lo llevarás de cara o a favor."
+        },
+        {
+          "titulo": "Qué comer y beber, y cuándo",
+          "texto": "Los días de antes, esa mañana y en marcha. Hidratos, líquido y sales según tu peso, la duración y el calor, con la hora de cada toma y dónde rellenar los bidones."
+        },
+        {
+          "titulo": "Te siguen en directo",
+          "texto": "Invitas por WhatsApp o SMS. Quien te sigue abre un enlace, sin instalar nada, y ve por dónde vas y a qué hora llegas. Podéis hablar por el chat."
+        },
+        {
+          "titulo": "Cómo fue",
+          "texto": "Al volver, compara lo previsto con lo real: en qué tramo perdiste tiempo, en cuál lo ganaste, y cada puerto frente a tus subidas anteriores."
+        },
+        {
+          "titulo": "Cada salida, en contexto",
+          "texto": "Cómo llegabas ese día, qué tocaba y qué hiciste, y si fue más o menos dura de lo que sueles hacer."
+        },
+        {
+          "titulo": "Cómo está tu cuerpo",
+          "texto": "Sueño, pulso en reposo y variabilidad de Apple Salud o de WHOOP, siempre al lado de lo que es normal en ti. Si algo no va bien, el plan de ese día afloja."
+        },
+        {
+          "titulo": "Le preguntas y te responde",
+          "texto": "Escribe o dile tu plan: «Mañana 80 km con 1.200 m y el martes descanso». Calcula cómo lo llevaría tu cuerpo, mira el tiempo y, si hace falta, te propone otra cosa."
+        },
+        {
+          "titulo": "Qué tiempo hará, cada día",
+          "texto": "Cielo, lluvia, viento y radiación solar donde estás, hora a hora y para los próximos días. Con un aviso si no conviene salir."
+        },
+        {
+          "titulo": "Tu día, resumido por la noche",
+          "texto": "Si quieres, el iPhone te avisa a las 21:00 con cómo ha ido el día y qué te toca mañana."
+        }
+      ],
+      "capturas": [
+        {
+          "src": "media/apps/tu-plan-2.webp",
+          "alt": "Dos pantallas del plan de Tudons: el gráfico de la forma hasta el día de la marcha, con la carga de cada día, y lo que toca en los próximos siete días",
+          "ancho": 1200,
+          "alto": 666,
+          "pie": "Tu forma pasada, la que viene y lo que toca cada día."
+        },
+        {
+          "src": "media/apps/tu-comer-2.webp",
+          "alt": "Pantalla de Tudons con los hidratos, la bebida y el sodio por hora para una marcha, y qué comer los días de antes",
+          "ancho": 585,
+          "alto": 1050,
+          "pie": "Qué comer y beber, antes y durante."
+        },
+        {
+          "src": "media/apps/tu-seguir-3.webp",
+          "alt": "Lo que ve quien te sigue en Tudons: la hora prevista de llegada, los kilómetros recorridos y el chat con los avisos de paso",
+          "ancho": 1200,
+          "alto": 666,
+          "pie": "Quien te sigue ve por dónde vas, a qué hora llegas y el chat."
+        },
+        {
+          "src": "media/apps/tu-noche-3.webp",
+          "alt": "Gráfico de una noche en Tudons, con las fases de sueño minuto a minuto y la duración de cada una",
+          "ancho": 585,
+          "alto": 1050,
+          "pie": "Tu noche, minuto a minuto, con el Apple Watch."
+        }
+      ],
+      "para_quien": {
+        "etiqueta": "Para quién es",
+        "titulo": "Para quien tiene una fecha marcada",
+        "texto": "La hago porque la necesito: soy ciclista aficionado, preparo marchas y quería tener el plan, el día y el análisis en el mismo sitio, sin saltar entre cinco apps.",
+        "si": [
+          "Cicloturistas que preparan una marcha o un reto propio",
+          "Quien sale con ciclocomputador, con potenciómetro o sin él",
+          "Familia y amigos que quieren saber por dónde vas"
+        ],
+        "no": [
+          "Navegar giro a giro: para eso, tu ciclocomputador",
+          "Sustituir a tu médico, a tu entrenador o a tu nutricionista"
+        ]
+      },
+      "precio_titulo": "Precio",
+      "precio_h2": "30 días gratis con todo",
+      "precio_texto": "Te registras y lo pruebas entero, sin tarjeta. Después, 2,99 € al mes o 29,99 € al año, con la suscripción de la app para iPhone. Si no sigues, conservas tus eventos, tus salidas y tus análisis. Quien te sigue en directo no paga nada. Para empezar basta con los archivos GPX o FIT de tu ciclocomputador.",
+      "cta": "Probar Tudons en la web",
+      "cta_url": "https://tudons.juanradomenech.com/",
+      "tiendas": "Muy pronto en el App Store, en España.",
+      "aviso": "Las capturas usan datos de ejemplo.",
+      "enlaces_precio": [
+        [
+          "Condiciones y privacidad",
+          "https://tudons.juanradomenech.com/#/legal"
+        ]
+      ],
+      "cta_asunto": "Tudons",
+      "cta_cuerpo": "",
+      "razones": {
+        "etiqueta": "Por qué",
+        "titulo": "Cada consejo lleva su porqué",
+        "texto": "Un número sin explicación obliga a creérselo. En Tudons puedes ver de dónde sale cada uno, y también qué es lo que no sabe.",
+        "lista": [
+          {
+            "titulo": "El plan pone límites",
+            "texto": "La forma se gana al recuperar, y subir demasiado rápido acaba pasando factura. Por eso, si no le dices otra cosa, no pide más de un 15 % de horas sobre las que ya haces, y mete semanas de descarga y un afinado antes del día."
+          },
+          {
+            "titulo": "Aprende de ti",
+            "texto": "Parte de un modelo clásico del entrenamiento: la forma se mide en unas seis semanas y la fatiga, en una. Con cuatro tests de 20 minutos empieza a ajustarlo a cómo respondes tú."
+          },
+          {
+            "titulo": "La comida tiene fuentes",
+            "texto": "Las cantidades salen de guías y estudios de nutrición deportiva, enlazados en la propia app. Y tienen techo: beber de más también es peligroso, así que nunca pide más de 800 ml por hora."
+          },
+          {
+            "titulo": "Dice cuándo estima",
+            "texto": "Si una salida no trae vatios, calcula la carga por la duración y lo avisa. Si faltan datos para dar un consejo, te lo dice en vez de rellenar el hueco."
+          },
+          {
+            "titulo": "Tus datos de salud son tuyos",
+            "texto": "Los de Apple Salud no salen de tu iPhone. Y quien te sigue en directo ve tu posición y tu hora de llegada, no cómo has dormido ni tu recuperación."
+          },
+          {
+            "titulo": "Sabe hasta dónde llega",
+            "texto": "Es una ayuda para decidir, no un consejo médico. Si te encuentras mal, manda lo que notas tú, aunque el plan diga que hoy toca."
+          }
+        ]
+      },
+      "indice": {
+        "etiqueta": "Índice Tudons",
+        "titulo": "Cómo estás hoy, en un número",
+        "texto": [
+          "Un número del 0 al 100 que resume cómo llegas hoy a la bici. No te compara con nadie, solo contigo: 70 es tu día habitual. Por encima, estás mejor que de costumbre; por debajo, conviene mirar por qué.",
+          "Lo verás dentro de la bola 8, con tus últimos 30 días al lado. Y debajo, lo que lo explica."
+        ],
+        "captura": {
+          "src": "media/apps/tu-indice.webp",
+          "alt": "Dos pantallas de Tudons: el Índice Tudons del día, 67, con los últimos 30 días, y la recuperación de cada mañana junto al esfuerzo de cada día",
+          "ancho": 1200,
+          "alto": 720,
+          "pie": "Tu índice de hoy y, al lado, cómo te levantas y cuánto te esfuerzas cada día."
+        },
+        "lista": [
+          {
+            "titulo": "Corazón",
+            "texto": "Tu variabilidad y tu pulso en reposo, frente a los tuyos de siempre."
+          },
+          {
+            "titulo": "Recuperación",
+            "texto": "Cómo te levantas después de lo que hiciste ayer."
+          },
+          {
+            "titulo": "Constantes",
+            "texto": "Respiración, oxígeno y temperatura de la piel mientras duermes."
+          },
+          {
+            "titulo": "Sueño",
+            "texto": "Cuánto has dormido y cómo ha sido la noche."
+          },
+          {
+            "titulo": "Carga",
+            "texto": "Lo que llevas en las piernas: forma, fatiga y frescura."
+          },
+          {
+            "titulo": "La receta, en casa",
+            "texto": "Te decimos qué mira y qué parte te ayuda o te frena. Cuánto cuenta cada una es nuestro secreto."
+          }
+        ],
+        "nota": "El Índice Tudons necesita una pulsera WHOOP y 10 noches para conocerte. Por ahora, las plazas para conectarla son limitadas. El resto de Tudons funciona sin ella. Es orientativo y no es un consejo médico."
+      },
+      "centro": {
+        "etiqueta": "Tu centro de datos",
+        "titulo": "Todos tus datos, para rendir mejor",
+        "texto": [
+          "Los vatios están en el ciclocomputador, el sueño en la pulsera, tu historial en Strava y el tiempo en otra app. Cada una ve un trozo de ti. Tudons reúne las fuentes que conectes, quita lo repetido y lo cruza todo.",
+          "De ahí sale lo que importa: cuánto exigirte hoy, según tu carga, tu sueño y tu recuperación. Cuándo salir, según tu plan y el tiempo. Y qué ritmo llevar y qué comer, según el recorrido, tus fuerzas y el calor."
+        ],
+        "lista": [
+          {
+            "titulo": "Garmin, Wahoo y los demás",
+            "texto": "Importas el archivo de cada salida, FIT o GPX. También de Hammerhead, Polar, Suunto, COROS o cualquier otro ciclocomputador."
+          },
+          {
+            "titulo": "Potenciómetro y sensores",
+            "texto": "Vatios, pulso y cadencia llegan dentro de cada salida, segundo a segundo. No hay que conectar nada más."
+          },
+          {
+            "titulo": "Strava",
+            "texto": "Pides a Strava el archivo con todas tus salidas y Tudons lee tu historial de una vez, sin duplicar las que ya tenías."
+          },
+          {
+            "titulo": "Apple Salud",
+            "texto": "El sueño, el pulso en reposo y las medidas de tu Apple Watch, y de las pulseras, anillos o relojes que guarden ahí sus datos."
+          },
+          {
+            "titulo": "WHOOP",
+            "texto": "Recuperación, sueño y esfuerzo, conectado directamente. Por ahora, con plazas limitadas."
+          },
+          {
+            "titulo": "El recorrido y el tiempo",
+            "texto": "Cada puerto y cada rampa de tu marcha, con la previsión del sitio y de la hora a la que pasarás."
+          }
+        ]
+      }
+    },
     "personalfinance": {
       "publicar": true,
       "indexar": true,
@@ -1900,244 +2138,6 @@
       ],
       "cta_asunto": "Glam Date",
       "cta_cuerpo": ""
-    },
-    "tudons": {
-      "publicar": true,
-      "indexar": true,
-      "ruta": "tudons.html",
-      "menu": "Tudons",
-      "etiqueta": "App · iPhone y web",
-      "nombre": "Tudons",
-      "lema": "Llega en forma al día que importa.",
-      "entradilla": "El centro de datos del ciclista aficionado. Reúne lo que miden tus aparatos y te dice cómo estás, qué entrenar para llegar en tu mejor momento y cómo llevar tu marcha, kilómetro a kilómetro. Con los tuyos siguiéndote en directo.",
-      "descripcion": "El centro de datos del ciclista aficionado: junta Garmin, Wahoo, Strava, Apple Salud y WHOOP para llegar en forma a tu marcha. Con el Índice Tudons.",
-      "captura_principal": {
-        "src": "media/apps/tu-tres-3.webp",
-        "alt": "Tres pantallas de Tudons: el Índice Tudons del día, el perfil de una marcha con la hora de paso por cada kilómetro y la respuesta a un plan de dos días",
-        "ancho": 1600,
-        "alto": 868
-      },
-      "pregunta": {
-        "titulo": "¿Llegaré bien?",
-        "texto": "Es la pregunta de las semanas antes de una marcha, y casi siempre se contesta a ojo. Tudons la contesta con tus datos: qué entreno hoy, a qué hora paso por el puerto, cuándo como."
-      },
-      "funciones_titulo": "De hoy a la meta, y de vuelta",
-      "funciones": [
-        {
-          "titulo": "Tu pico, en tu fecha",
-          "texto": "Eliges el día y Tudons reparte la carga en semanas de subir y semanas de descansar. Cada mañana ves qué toca, y si ayer hiciste más o menos de lo previsto, lo recalcula."
-        },
-        {
-          "titulo": "Forma, fatiga y frescura",
-          "texto": "Ves cuánto has construido, cuánto cansancio arrastras y con qué margen llegas a cada fecha. Y si este año vas mejor o peor que los anteriores."
-        },
-        {
-          "titulo": "Tu recorrido, hora a hora",
-          "texto": "Subes el GPX y pones tu objetivo. Tudons lo reparte según la pendiente: sabes a qué hora pasas por cada puerto y con cuánto margen llegas a los cortes."
-        },
-        {
-          "titulo": "El tiempo de cada tramo",
-          "texto": "Temperatura, lluvia y viento en el sitio y a la hora en que pasarás, con una flecha que te dice si lo llevarás de cara o a favor."
-        },
-        {
-          "titulo": "Qué comer y beber, y cuándo",
-          "texto": "Los días de antes, esa mañana y en marcha. Hidratos, líquido y sales según tu peso, la duración y el calor, con la hora de cada toma y dónde rellenar los bidones."
-        },
-        {
-          "titulo": "Te siguen en directo",
-          "texto": "Invitas por WhatsApp o SMS. Quien te sigue abre un enlace, sin instalar nada, y ve por dónde vas y a qué hora llegas. Podéis hablar por el chat."
-        },
-        {
-          "titulo": "Cómo fue",
-          "texto": "Al volver, compara lo previsto con lo real: en qué tramo perdiste tiempo, en cuál lo ganaste, y cada puerto frente a tus subidas anteriores."
-        },
-        {
-          "titulo": "Cada salida, en contexto",
-          "texto": "Cómo llegabas ese día, qué tocaba y qué hiciste, y si fue más o menos dura de lo que sueles hacer."
-        },
-        {
-          "titulo": "Cómo está tu cuerpo",
-          "texto": "Sueño, pulso en reposo y variabilidad de Apple Salud o de WHOOP, siempre al lado de lo que es normal en ti. Si algo no va bien, el plan de ese día afloja."
-        },
-        {
-          "titulo": "Le preguntas y te responde",
-          "texto": "Escribe o dile tu plan: «Mañana 80 km con 1.200 m y el martes descanso». Calcula cómo lo llevaría tu cuerpo, mira el tiempo y, si hace falta, te propone otra cosa."
-        },
-        {
-          "titulo": "Qué tiempo hará, cada día",
-          "texto": "Cielo, lluvia, viento y radiación solar donde estás, hora a hora y para los próximos días. Con un aviso si no conviene salir."
-        },
-        {
-          "titulo": "Tu día, resumido por la noche",
-          "texto": "Si quieres, el iPhone te avisa a las 21:00 con cómo ha ido el día y qué te toca mañana."
-        }
-      ],
-      "capturas": [
-        {
-          "src": "media/apps/tu-plan-2.webp",
-          "alt": "Dos pantallas del plan de Tudons: el gráfico de la forma hasta el día de la marcha, con la carga de cada día, y lo que toca en los próximos siete días",
-          "ancho": 1200,
-          "alto": 666,
-          "pie": "Tu forma pasada, la que viene y lo que toca cada día."
-        },
-        {
-          "src": "media/apps/tu-comer-2.webp",
-          "alt": "Pantalla de Tudons con los hidratos, la bebida y el sodio por hora para una marcha, y qué comer los días de antes",
-          "ancho": 585,
-          "alto": 1050,
-          "pie": "Qué comer y beber, antes y durante."
-        },
-        {
-          "src": "media/apps/tu-seguir-3.webp",
-          "alt": "Lo que ve quien te sigue en Tudons: la hora prevista de llegada, los kilómetros recorridos y el chat con los avisos de paso",
-          "ancho": 1200,
-          "alto": 666,
-          "pie": "Quien te sigue ve por dónde vas, a qué hora llegas y el chat."
-        },
-        {
-          "src": "media/apps/tu-noche-3.webp",
-          "alt": "Gráfico de una noche en Tudons, con las fases de sueño minuto a minuto y la duración de cada una",
-          "ancho": 585,
-          "alto": 1050,
-          "pie": "Tu noche, minuto a minuto, con el Apple Watch."
-        }
-      ],
-      "para_quien": {
-        "etiqueta": "Para quién es",
-        "titulo": "Para quien tiene una fecha marcada",
-        "texto": "La hago porque la necesito: soy ciclista aficionado, preparo marchas y quería tener el plan, el día y el análisis en el mismo sitio, sin saltar entre cinco apps.",
-        "si": [
-          "Cicloturistas que preparan una marcha o un reto propio",
-          "Quien sale con ciclocomputador, con potenciómetro o sin él",
-          "Familia y amigos que quieren saber por dónde vas"
-        ],
-        "no": [
-          "Navegar giro a giro: para eso, tu ciclocomputador",
-          "Sustituir a tu médico, a tu entrenador o a tu nutricionista"
-        ]
-      },
-      "precio_titulo": "Precio",
-      "precio_h2": "30 días gratis con todo",
-      "precio_texto": "Te registras y lo pruebas entero, sin tarjeta. Después, 2,99 € al mes o 29,99 € al año, con la suscripción de la app para iPhone. Si no sigues, conservas tus eventos, tus salidas y tus análisis. Quien te sigue en directo no paga nada. Para empezar basta con los archivos GPX o FIT de tu ciclocomputador.",
-      "cta": "Probar Tudons en la web",
-      "cta_url": "https://tudons.juanradomenech.com/",
-      "tiendas": "Muy pronto en el App Store, en España.",
-      "aviso": "Las capturas usan datos de ejemplo.",
-      "enlaces_precio": [
-        [
-          "Condiciones y privacidad",
-          "https://tudons.juanradomenech.com/#/legal"
-        ]
-      ],
-      "cta_asunto": "Tudons",
-      "cta_cuerpo": "",
-      "razones": {
-        "etiqueta": "Por qué",
-        "titulo": "Cada consejo lleva su porqué",
-        "texto": "Un número sin explicación obliga a creérselo. En Tudons puedes ver de dónde sale cada uno, y también qué es lo que no sabe.",
-        "lista": [
-          {
-            "titulo": "El plan pone límites",
-            "texto": "La forma se gana al recuperar, y subir demasiado rápido acaba pasando factura. Por eso, si no le dices otra cosa, no pide más de un 15 % de horas sobre las que ya haces, y mete semanas de descarga y un afinado antes del día."
-          },
-          {
-            "titulo": "Aprende de ti",
-            "texto": "Parte de un modelo clásico del entrenamiento: la forma se mide en unas seis semanas y la fatiga, en una. Con cuatro tests de 20 minutos empieza a ajustarlo a cómo respondes tú."
-          },
-          {
-            "titulo": "La comida tiene fuentes",
-            "texto": "Las cantidades salen de guías y estudios de nutrición deportiva, enlazados en la propia app. Y tienen techo: beber de más también es peligroso, así que nunca pide más de 800 ml por hora."
-          },
-          {
-            "titulo": "Dice cuándo estima",
-            "texto": "Si una salida no trae vatios, calcula la carga por la duración y lo avisa. Si faltan datos para dar un consejo, te lo dice en vez de rellenar el hueco."
-          },
-          {
-            "titulo": "Tus datos de salud son tuyos",
-            "texto": "Los de Apple Salud no salen de tu iPhone. Y quien te sigue en directo ve tu posición y tu hora de llegada, no cómo has dormido ni tu recuperación."
-          },
-          {
-            "titulo": "Sabe hasta dónde llega",
-            "texto": "Es una ayuda para decidir, no un consejo médico. Si te encuentras mal, manda lo que notas tú, aunque el plan diga que hoy toca."
-          }
-        ]
-      },
-      "indice": {
-        "etiqueta": "Índice Tudons",
-        "titulo": "Cómo estás hoy, en un número",
-        "texto": [
-          "Un número del 0 al 100 que resume cómo llegas hoy a la bici. No te compara con nadie, solo contigo: 70 es tu día habitual. Por encima, estás mejor que de costumbre; por debajo, conviene mirar por qué.",
-          "Lo verás dentro de la bola 8, con tus últimos 30 días al lado. Y debajo, lo que lo explica."
-        ],
-        "captura": {
-          "src": "media/apps/tu-indice.webp",
-          "alt": "Dos pantallas de Tudons: el Índice Tudons del día, 67, con los últimos 30 días, y la recuperación de cada mañana junto al esfuerzo de cada día",
-          "ancho": 1200,
-          "alto": 720,
-          "pie": "Tu índice de hoy y, al lado, cómo te levantas y cuánto te esfuerzas cada día."
-        },
-        "lista": [
-          {
-            "titulo": "Corazón",
-            "texto": "Tu variabilidad y tu pulso en reposo, frente a los tuyos de siempre."
-          },
-          {
-            "titulo": "Recuperación",
-            "texto": "Cómo te levantas después de lo que hiciste ayer."
-          },
-          {
-            "titulo": "Constantes",
-            "texto": "Respiración, oxígeno y temperatura de la piel mientras duermes."
-          },
-          {
-            "titulo": "Sueño",
-            "texto": "Cuánto has dormido y cómo ha sido la noche."
-          },
-          {
-            "titulo": "Carga",
-            "texto": "Lo que llevas en las piernas: forma, fatiga y frescura."
-          },
-          {
-            "titulo": "La receta, en casa",
-            "texto": "Te decimos qué mira y qué parte te ayuda o te frena. Cuánto cuenta cada una es nuestro secreto."
-          }
-        ],
-        "nota": "El Índice Tudons necesita una pulsera WHOOP y 10 noches para conocerte. Por ahora, las plazas para conectarla son limitadas. El resto de Tudons funciona sin ella. Es orientativo y no es un consejo médico."
-      },
-      "centro": {
-        "etiqueta": "Tu centro de datos",
-        "titulo": "Todos tus datos, para rendir mejor",
-        "texto": [
-          "Los vatios están en el ciclocomputador, el sueño en la pulsera, tu historial en Strava y el tiempo en otra app. Cada una ve un trozo de ti. Tudons reúne las fuentes que conectes, quita lo repetido y lo cruza todo.",
-          "De ahí sale lo que importa: cuánto exigirte hoy, según tu carga, tu sueño y tu recuperación. Cuándo salir, según tu plan y el tiempo. Y qué ritmo llevar y qué comer, según el recorrido, tus fuerzas y el calor."
-        ],
-        "lista": [
-          {
-            "titulo": "Garmin, Wahoo y los demás",
-            "texto": "Importas el archivo de cada salida, FIT o GPX. También de Hammerhead, Polar, Suunto, COROS o cualquier otro ciclocomputador."
-          },
-          {
-            "titulo": "Potenciómetro y sensores",
-            "texto": "Vatios, pulso y cadencia llegan dentro de cada salida, segundo a segundo. No hay que conectar nada más."
-          },
-          {
-            "titulo": "Strava",
-            "texto": "Pides a Strava el archivo con todas tus salidas y Tudons lee tu historial de una vez, sin duplicar las que ya tenías."
-          },
-          {
-            "titulo": "Apple Salud",
-            "texto": "El sueño, el pulso en reposo y las medidas de tu Apple Watch, y de las pulseras, anillos o relojes que guarden ahí sus datos."
-          },
-          {
-            "titulo": "WHOOP",
-            "texto": "Recuperación, sueño y esfuerzo, conectado directamente. Por ahora, con plazas limitadas."
-          },
-          {
-            "titulo": "El recorrido y el tiempo",
-            "texto": "Cada puerto y cada rampa de tu marcha, con la previsión del sitio y de la hora a la que pasarás."
-          }
-        ]
-      }
     }
   }
 }
